@@ -1,11 +1,6 @@
-name: Refresh full TV guide
+name: Manual EPG fallback
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '17 * * * *'
-  push:
-    paths:
-      - '.github/workflows/refresh-guide.yml'
 permissions:
   contents: write
 concurrency:
