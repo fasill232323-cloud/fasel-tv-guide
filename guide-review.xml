@@ -7613,10 +7613,6 @@
   <programme start="20261206000000 +0000" stop="20261206235959 +0000" channel="AlSunnahAlNabawiyahTV.sa@SD">
     <title lang="ar">جدول البرامج غير متاح</title>
   </programme>
-  <programme start="20261205060000 +0000" stop="20261205062500 +0000" channel="Alarabiya.ae@SD">
-    <title lang="fr">Al Arabiya News</title>
-    <desc lang="fr">Be at the forefront of top stories, breaking news, current affairs and all there is to know in the Arab region and around the world.</desc>
-  </programme>
   <programme start="20261205062500 +0000" stop="20261205070000 +0000" channel="Alarabiya.ae@SD">
     <title lang="fr">Le Guide TV n'es pas disponible</title>
   </programme>
@@ -11715,15 +11711,6 @@
     <category lang="ar">أخبار</category>
     <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-PR1220107750/00c3f613721e50689e445acc7007cb26.jpg</image>
   </programme>
-  <programme start="20261205054610 +0000" stop="20261205062809 +0000" channel="BabAlHara.sa@SD">
-    <title lang="ar">باب الحارة موسم 9 حلقة 17</title>
-    <desc lang="ar">تفتح الحارة أبوابها للتصدي لأساليب الاستعمار الملتوية فضلا عن الغلاء والمجاعة التي تجتاح البلاد، وتستقبل أحداثاً غير متوقعة تشهدها عائلة أبي عصام</desc>
-    <category lang="ar">دراما</category>
-    <category lang="ar">اجتماعي</category>
-    <episode-num system="xmltv_ns">8.16.0/1</episode-num>
-    <episode-num system="onscreen">S09E17</episode-num>
-    <image>https://shahid.mbc.net/mediaObject/Curation_2022/Bab-Alhara/Bab%20al%20hara%202/Thump_BAB_s9_ar/original/Thump_BAB_s9_ar.jpg</image>
-  </programme>
   <programme start="20261205062809 +0000" stop="20261205071542 +0000" channel="BabAlHara.sa@SD">
     <title lang="ar">باب الحارة موسم 9 حلقة 18</title>
     <desc lang="ar">تفتح الحارة أبوابها للتصدي لأساليب الاستعمار الملتوية فضلا عن الغلاء والمجاعة التي تجتاح البلاد، وتستقبل أحداثاً غير متوقعة تشهدها عائلة أبي عصام</desc>
@@ -12422,12 +12409,6 @@
     <category lang="fr">Magazine d'information</category>
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/6/5/15185560.jpg" />
     <image>http://static-cdn.tv.sfr.net/data/img/pl/0/6/5/15185560.jpg</image>
-  </programme>
-  <programme start="20261205062000 +0000" stop="20261205062700 +0000" channel="BahrainTV.bh@SD">
-    <title lang="ar">أغاني وطنية</title>
-    <desc lang="ar">مجموعة من الأغاني الوطنية والشعبية التي يؤديها مغنون مشهورون.</desc>
-    <category lang="ar">ترفيه</category>
-    <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-PR506109809/e7c56f0682a053dfada6f987c2e2876f.jpg</image>
   </programme>
   <programme start="20261205062700 +0000" stop="20261205072400 +0000" channel="BahrainTV.bh@SD">
     <title lang="ar">غابة العجائب</title>
@@ -13444,10 +13425,6 @@
   <programme start="20261205195100 +0000" stop="20261205200000 +0000" channel="Baraem.qa@SD">
     <title lang="en">Am Mosleh S3 EP 8 - The Bear and Honey</title>
     <category lang="en">Entertainment</category>
-  </programme>
-  <programme start="20261205061500 +0000" stop="20261205062500 +0000" channel="BeJunior.qa@SD">
-    <title lang="en">Bluey - The Creek</title>
-    <category lang="en">Kids</category>
   </programme>
   <programme start="20261205062500 +0000" stop="20261205063000 +0000" channel="BeJunior.qa@SD">
     <title lang="en">Bluey - Fairies</title>
@@ -15070,13 +15047,6 @@
     <desc lang="en">The story follows a group of characters facing major problems, led by Heba, a working-class teacher who faces overwhelming odds. Heba fights for her family's life, caring for her disabled brother and fighting time to save her mother.</desc>
     <category lang="en">Series - Normal</category>
     <image>https://media0110.elcinema.com/uploads/_150x200_ddaf907c9e20d60e38fba096f258322ea3a7ad6de34463fa710cd77c4212f826.jpg</image>
-  </programme>
-  <programme start="20261205062000 +0000" stop="20261205062500 +0000" channel="CBeebiesMiddleEast.uk@SD">
-    <title lang="en">Hey Duggee</title>
-    <desc lang="en">It’s the Carrot Solstice. The Squirrels need to protect the carrots from impatient guests.</desc>
-    <episode-num system="xmltv_ns">4.0.0/1</episode-num>
-    <episode-num system="onscreen">S05E01</episode-num>
-    <image>https://androme.melitacable.com/media/images/epg/4c/34/100bd07f1c00a8328c6e65d21a5c57f4?form=epg-card-6</image>
   </programme>
   <programme start="20261205062500 +0000" stop="20261205064000 +0000" channel="CBeebiesMiddleEast.uk@SD">
     <title lang="en">Ranger Hamza's Eco Quest</title>
@@ -18433,17 +18403,6 @@
     <episode-num system="xmltv_ns">2.6.0/1</episode-num>
     <episode-num system="onscreen">S03E07</episode-num>
     <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-SN20207/efbeb238aa00f087f71247decdaff205.jpg</image>
-  </programme>
-  <programme start="20261205061500 +0000" stop="20261205062500 +0000" channel="CartoonNetworkMENA.uk@SD">
-    <title lang="ar">تين تايتنز، غو!</title>
-    <sub-title lang="ar">سنوت أند تيرز</sub-title>
-    <desc lang="ar">يُعلِمُ روبن أعضاء فريق التايتانز بضرورة التوقف عن التهور.</desc>
-    <date>20190101</date>
-    <category lang="ar">رسوم متحركة</category>
-    <category lang="ar">أكشن</category>
-    <episode-num system="xmltv_ns">4.41.0/1</episode-num>
-    <episode-num system="onscreen">S05E42</episode-num>
-    <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-SN19821/c8c7bfc452aedaa0af8e271357378a1e.jpg</image>
   </programme>
   <programme start="20261205062500 +0000" stop="20261205063500 +0000" channel="CartoonNetworkMENA.uk@SD">
     <title lang="ar">تين تايتنز، غو!</title>
@@ -27301,15 +27260,6 @@
   </programme>
   <programme start="20261206000000 +0000" stop="20261206235959 +0000" channel="FIFAPlus.uk">
     <title lang="ar">جدول البرامج غير متاح</title>
-  </programme>
-  <programme start="20261205061918 +0000" stop="20261205062246 +0000" channel="Fairuz.sa@HD">
-    <title lang="ar">هالسيارة مش عم تمشي</title>
-    <category lang="ar">CONCERT</category>
-    <category lang="ar">Musical</category>
-  </programme>
-  <programme start="20261205062246 +0000" stop="20261205062817 +0000" channel="Fairuz.sa@HD">
-    <title lang="ar">احكيلي</title>
-    <category lang="ar">CONCERT</category>
   </programme>
   <programme start="20261205062817 +0000" stop="20261205063055 +0000" channel="Fairuz.sa@HD">
     <title lang="ar">في قهوة عالمفرق</title>
@@ -40961,10 +40911,6 @@
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/6/1/15193162.jpg" />
     <image>http://static-cdn.tv.sfr.net/data/img/pl/2/6/1/15193162.jpg</image>
   </programme>
-  <programme start="20261205061700 +0000" stop="20261205062400 +0000" channel="JeemTV.qa@SD">
-    <title lang="en">The Jungle Book - Teacher for the Day</title>
-    <category lang="en">Kids</category>
-  </programme>
   <programme start="20261205062400 +0000" stop="20261205062900 +0000" channel="JeemTV.qa@SD">
     <title lang="en">Ahoy Pirates - Blowfish Puzzle</title>
     <category lang="en">Kids</category>
@@ -49683,17 +49629,6 @@
     <episode-num system="onscreen">S01E08</episode-num>
     <image>https://shahid.mbc.net/mediaObject/2021/Amr/Ramadan-Program/untitled/jun-2/Souwlou-Dmouii-thumbnailnew_en0/original/Souwlou-Dmouii-thumbnailnew_en0.jpg</image>
   </programme>
-  <programme start="20261205060000 +0000" stop="20261205062400 +0000" channel="MBCAction.ae@SD">
-    <title lang="fr">Sword Of The Demon Hunter: Kijin Gentosho Season 1 Episode 6</title>
-    <desc lang="fr">Dans le Kadono de l’ère Edo, Jinta affronte un démon qui prédit la venue d’un Dieu-Démon. Plongé dans une bataille ancestrale, il manie son épée pour combattre, mais aussi pour remettre en question sa propre destinée.</desc>
-    <category lang="fr">Anime d'action</category>
-    <category lang="fr">Anime d'aventure</category>
-    <category lang="fr">Anime</category>
-    <category lang="fr">Anime fantastique</category>
-    <episode-num system="xmltv_ns">0.5.0/1</episode-num>
-    <episode-num system="onscreen">S01E06</episode-num>
-    <image>https://shahid.mbc.net/mediaObject/70b5b01c-8f52-4e33-ab39-70f27990a804</image>
-  </programme>
   <programme start="20261205062400 +0000" stop="20261205063000 +0000" channel="MBCAction.ae@SD">
     <title lang="fr">Le Guide TV n'es pas disponible</title>
   </programme>
@@ -54570,12 +54505,6 @@
     <episode-num system="xmltv_ns">2.75.0/1</episode-num>
     <episode-num system="onscreen">S03E76</episode-num>
   </programme>
-  <programme start="20261205054000 +0000" stop="20261205062500 +0000" channel="MCMTop.fr@SD">
-    <title lang="ar">تحدي جي تي العالمي في أميركا 2026</title>
-    <desc lang="ar">يُعتبر موسم 2026 الموسم العشرين من سلسلة تحدي جي تي العالمي، ويتضمن سبع جولات في أنحاء أميركا الشمالية، حيث يتم اعتماد صيغة جديدة لسباقات تمتد لثلاث ساعات تركز على الاستراتيجية والعمل الجماعي ومهارات السباق.</desc>
-    <category lang="ar">رياضة</category>
-    <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-PR1214229860/3df31840a8893eb816a3074f9b3563a5.jpg</image>
-  </programme>
   <programme start="20261205062500 +0000" stop="20261205071000 +0000" channel="MCMTop.fr@SD">
     <title lang="ar">سباق القوارب الأسترالية 2025</title>
     <desc lang="ar">تقدم سباقات القوارب الأسترالية إثارة فائقة السرعة على الماء، حيث تُحسم السباقات الشديدة على مسارات صعبة بالدقة والسرعة. وتجذب هذه المنافسات المذهلة عشاق رياضة السيارات في جميع أنحاء أستراليا.</desc>
@@ -55896,14 +55825,6 @@
   </programme>
   <programme start="20261206000000 +0000" stop="20261206235959 +0000" channel="MajidAlMohandis.sa@SD">
     <title lang="ar">جدول البرامج غير متاح</title>
-  </programme>
-  <programme start="20261205053157 +0000" stop="20261205062543 +0000" channel="Maraya.sa@HD">
-    <title lang="ar">عشنا وشفنا الحلقة 15</title>
-    <desc lang="ar">شو بدي سميه</desc>
-    <category lang="ar">كوميدي</category>
-    <episode-num system="xmltv_ns">6.14.0/1</episode-num>
-    <episode-num system="onscreen">S07E15</episode-num>
-    <image>https://shahid.mbc.net/mediaObject/54184450-f453-4064-971b-1724de60ba35</image>
   </programme>
   <programme start="20261205062543 +0000" stop="20261205071237 +0000" channel="Maraya.sa@HD">
     <title lang="ar">حكايا المرايا الحلقة 19</title>
@@ -57521,17 +57442,6 @@
     <category lang="ar">جريمة</category>
     <category lang="ar">أجنبي</category>
     <image>https://shahid.mbc.net/mediaObject/2023/Hanin/Thump_16_BLOCKS/original/Thump_16_BLOCKS.jpg</image>
-  </programme>
-  <programme start="20261205044150 +0000" stop="20261205062650 +0000" channel="MoviesThriller.sa@SD">
-    <title lang="ar">Chaos Walking</title>
-    <desc lang="ar">تهبط امرأة اضطراريا على كوكب يسكنه فقط رجال، قادرون على معرفة أفكار واحدهم الآخر. من أجل حمايتها، يتوجب على أحدهم اكتشاف القوة الكامنة داخله وأسرار المكان.</desc>
-    <category lang="ar">خيالي</category>
-    <category lang="ar">أكشن</category>
-    <category lang="ar">أجنبي</category>
-    <category lang="ar">خيالي علمي</category>
-    <category lang="ar">مغامرة</category>
-    <category lang="ar">خيالي</category>
-    <image>https://shahid.mbc.net/mediaObject/2023/Hanin/Thump_Chaos_Walking/original/Thump_Chaos_Walking.jpg</image>
   </programme>
   <programme start="20261205062650 +0000" stop="20261205080150 +0000" channel="MoviesThriller.sa@SD">
     <title lang="ar">The Winter Lake</title>
@@ -69075,10 +68985,6 @@
     <episode-num system="xmltv_ns">0.0.0/1</episode-num>
     <episode-num system="onscreen">S01E01</episode-num>
     <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-PR1306112187/e2b2ffed4a089ccb58662330eaf47c40.jpg</image>
-  </programme>
-  <programme start="20261205061812 +0000" stop="20261205062725 +0000" channel="RabehSaqer.sa@HD">
-    <title lang="ar">عشر أشياء</title>
-    <category lang="ar">CONCERT</category>
   </programme>
   <programme start="20261205062725 +0000" stop="20261205063428 +0000" channel="RabehSaqer.sa@HD">
     <title lang="ar">شاب الشعر</title>
