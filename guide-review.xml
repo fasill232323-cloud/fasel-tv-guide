@@ -52502,16 +52502,6 @@
   <programme start="20261206000000 +0000" stop="20261206235959 +0000" channel="MBCMasrDrama.sa@SD">
     <title lang="ar">جدول البرامج غير متاح</title>
   </programme>
-  <programme start="20261205060000 +0000" stop="20261205063300 +0000" channel="MBCMasrUSA.us@SD">
-    <title lang="ar">اللعبة: الكلاسيكو موسم 5 حلقة 29</title>
-    <desc lang="ar">تظهر اللعبة بشكل جديد بمهمة تربك لاعبي الفريقين، وتضع حياة وسيم ومازو على المحك.</desc>
-    <category lang="ar">كوميدي</category>
-    <category lang="ar">عائلي</category>
-    <category lang="ar">مصري</category>
-    <episode-num system="xmltv_ns">4.28.0/1</episode-num>
-    <episode-num system="onscreen">S05E29</episode-num>
-    <image>https://shahid.mbc.net/mediaObject/4e05187d-55bf-4083-8a01-41631bdbe606</image>
-  </programme>
   <programme start="20261205063300 +0000" stop="20261205070600 +0000" channel="MBCMasrUSA.us@SD">
     <title lang="ar">اللعبة: الكلاسيكو موسم 5 حلقة 30</title>
     <desc lang="ar">الحلقة الأخيرة: يستمر استجواب وسيم ومازو للفريقين لينقذا حياتيهما والفوز بالجائزة الثمينة!</desc>
@@ -74846,10 +74836,6 @@
   <programme start="20261206180000 +0000" stop="20261206192000 +0000" channel="StarMoviesMiddleEast.ae@SD">
     <title lang="ar">ترانسبورتر</title>
     <category lang="ar">أفلام</category>
-  </programme>
-  <programme start="20261205062200 +0000" stop="20261205063300 +0000" channel="StarWorldMiddleEast.ae@SD">
-    <title lang="ar">PIRATA AND CAPITANO S2 S2 | E20</title>
-    <category lang="ar">ترفيه</category>
   </programme>
   <programme start="20261205063300 +0000" stop="20261205063700 +0000" channel="StarWorldMiddleEast.ae@SD">
     <title lang="ar">Monskey EP 10 - The Marching Army</title>
