@@ -3442,11 +3442,6 @@
   <programme start="20261206000000 +0000" stop="20261206235959 +0000" channel="AlEkhbariya.sa@SD">
     <title lang="ar">جدول البرامج غير متاح</title>
   </programme>
-  <programme start="20261205060000 +0000" stop="20261205064900 +0000" channel="AlHadath.sa@SD">
-    <title lang="en">03-10-2022</title>
-    <desc lang="en">03-10-2022</desc>
-    <category lang="en">News</category>
-  </programme>
   <programme start="20261205064900 +0000" stop="20261205070000 +0000" channel="AlHadath.sa@SD">
     <title lang="en">TV guide is not available</title>
   </programme>
@@ -10177,10 +10172,6 @@
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/7/2/15994275.jpg" />
     <image>http://static-cdn.tv.sfr.net/data/img/pl/5/7/2/15994275.jpg</image>
   </programme>
-  <programme start="20261205062105 +0000" stop="20261205064755 +0000" channel="AsharqDiscovery.sa@SD">
-    <title lang="fr">Kitchen Tales S3: Flavors of The Gulf - Episode 26</title>
-    <desc lang="fr">This episode celebrates Gers Ogaily, the iconic Gulf sponge cake from Kuwaiti heritage, followed by a modern dessert that captures its distinctive flavors in a buttery cake creation.</desc>
-  </programme>
   <programme start="20261205064755 +0000" stop="20261205074936 +0000" channel="AsharqDiscovery.sa@SD">
     <title lang="fr">Solar System: New Frontiers - Episode 5</title>
     <desc lang="fr">Discover the weirdest worlds in our solar system – the misfits and oddballs with freakish shapes and sizes. Visit an egg-shaped dwarf planet that shouldn't really exist, a tiny moon that looks like a UFO, a tortured patchwork moon, and an eerie ocean world in orbit around Jupiter.</desc>
@@ -10636,10 +10627,6 @@
   <programme start="20261207000000 +0000" stop="20261207005000 +0000" channel="AsharqDocumentary.sa@SD">
     <title lang="ar">السباق مع الوقت</title>
     <desc lang="ar">في هذه الحلقة، نستكشف كيف أصبحت الخدمة الذاتية الحل العصري لمواجهة تحديات الوقت في حياتنا اليومية، من آلات البيع البسيطة إلى أنظمة الدفع الذاتي المتطورة في المتاجر والمطاعم. نغوص في تاريخ هذه الابتكارات التي غيّرت مفهوم السرعة والكفاءة، وكيف ساهمت في تقليل طوابير الانتظار وتسهيل تجربة المستهلك. لكن القصة لا تتوقف عند الراحة؛ فالوثائقي يطرح تساؤلات جوهرية حول تأثير هذه الثورة التقنية على التفاعل البشري، والعلاقات الاجتماعية، وفرص العمل في المستقبل. وبين وعود الراحة المطلقة ومخاوف فقدان التواصل الإنساني، تكشف الحلقة أن السباق مع الزمن لا يتعلق فقط بالسرعة، بل بإعادة تعريف معنى الراحة والاعتماد على التكنولوجيا في كل تفاصيل حياتنا. إنها رحلة لفهم كيف يغيّر الابتكار أسلوب عيشنا، وما الثمن الذي قد ندفعه مقابل هذه السهولة.</desc>
-  </programme>
-  <programme start="20261205060500 +0000" stop="20261205065000 +0000" channel="AsharqNews.sa@SD">
-    <title lang="ar">تقرير واشنطن</title>
-    <desc lang="ar">تطلق الشرق أحدث برامجها السياسية من العاصمة الأميركية واشنطن تحت عنوان "تقرير واشنطن" الذي تقدّمه كبيرة مراسلي صحيفة "الشرق الأوسط" في الكونجرس رنا أبتر. نظرة من داخل المؤسسات الأميركية ومراكز صنع القرار إلى قضايا الولايات المتحدة والعالم على مدار ساعة تلفزيونية الثامنة مساء بتوقيت الرياض كل يوم سبت.</desc>
   </programme>
   <programme start="20261205065000 +0000" stop="20261205070000 +0000" channel="AsharqNews.sa@SD">
     <title lang="ar">جدول البرامج غير متاح</title>
@@ -14789,9 +14776,6 @@
   <programme start="20261205180500 +0000" stop="20261205190000 +0000" channel="BloombergTV.us@MiddleEast">
     <title lang="ar">ذا إنترفيو</title>
     <category lang="ar">أخبار</category>
-  </programme>
-  <programme start="20261205060000 +0000" stop="20261205065000 +0000" channel="CBC.eg@SD">
-    <title lang="ru">Актуально сегодня</title>
   </programme>
   <programme start="20261205065000 +0000" stop="20261205070000 +0000" channel="CBC.eg@SD">
     <title lang="ru">Это важно</title>
@@ -27075,14 +27059,6 @@
   </programme>
   <programme start="20261206000000 +0000" stop="20261206235959 +0000" channel="FIFAPlus.uk">
     <title lang="ar">جدول البرامج غير متاح</title>
-  </programme>
-  <programme start="20261205064329 +0000" stop="20261205064906 +0000" channel="Fairuz.sa@HD">
-    <title lang="ar">سألتك حبيبي</title>
-    <category lang="ar">CONCERT</category>
-  </programme>
-  <programme start="20261205064906 +0000" stop="20261205065232 +0000" channel="Fairuz.sa@HD">
-    <title lang="ar">تبقى ميل</title>
-    <category lang="ar">CONCERT</category>
   </programme>
   <programme start="20261205065232 +0000" stop="20261205065853 +0000" channel="Fairuz.sa@HD">
     <title lang="ar">ع هدير البوسطة</title>
@@ -40648,10 +40624,6 @@
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/6/1/15193162.jpg" />
     <image>http://static-cdn.tv.sfr.net/data/img/pl/2/6/1/15193162.jpg</image>
   </programme>
-  <programme start="20261205064300 +0000" stop="20261205064900 +0000" channel="JeemTV.qa@SD">
-    <title lang="en">Travelers - Surprise Party</title>
-    <category lang="en">Kids</category>
-  </programme>
   <programme start="20261205064900 +0000" stop="20261205065400 +0000" channel="JeemTV.qa@SD">
     <title lang="en">Pix and Leo - Flowers</title>
     <category lang="en">Kids</category>
@@ -44899,12 +44871,6 @@
     <episode-num system="xmltv_ns">5.50.0/1</episode-num>
     <episode-num system="onscreen">S06E51</episode-num>
   </programme>
-  <programme start="20261205064500 +0000" stop="20261205065200 +0000" channel="MBC3.ae@SD">
-    <title lang="fr">Hey Duggee</title>
-    <desc lang="fr">Meet Duggee, a big lovable dog who runs a club for pre-schoolers that inspires children to have fun, be energetic, and – most of all – to do things!</desc>
-    <episode-num system="xmltv_ns">2.18.0/1</episode-num>
-    <episode-num system="onscreen">S03E19</episode-num>
-  </programme>
   <programme start="20261205065200 +0000" stop="20261205070000 +0000" channel="MBC3.ae@SD">
     <title lang="fr">Hey Duggee</title>
     <desc lang="fr">Meet Duggee, a big lovable dog who runs a club for pre-schoolers that inspires children to have fun, be energetic, and – most of all – to do things!</desc>
@@ -46382,17 +46348,6 @@
     <episode-num system="xmltv_ns">0.0.0/1</episode-num>
     <episode-num system="onscreen">S01E01</episode-num>
     <image>https://shahid.mbc.net/mediaObject/fcf95655-fbe9-4b1a-93a7-b58eeabdbe56</image>
-  </programme>
-  <programme start="20261205063000 +0000" stop="20261205065000 +0000" channel="MBC3USA.us@SD">
-    <title lang="en">Iyanu Season 1 Episode 1</title>
-    <desc lang="en">The Chosen</desc>
-    <category lang="en">Adventure</category>
-    <category lang="en">Fantasy</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Action</category>
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <image>https://shahid.mbc.net/mediaObject/d12ea4dc-f281-44f1-96b4-67036073d8c9</image>
   </programme>
   <programme start="20261205065000 +0000" stop="20261205070000 +0000" channel="MBC3USA.us@SD">
     <title lang="en">TV guide is not available</title>
@@ -48102,15 +48057,6 @@
     <episode-num system="xmltv_ns">0.0.0/1</episode-num>
     <episode-num system="onscreen">S01E01</episode-num>
     <image>https://shahid.mbc.net/mediaObject/96d87523-2e22-4d08-a980-bb6446f7ed9b</image>
-  </programme>
-  <programme start="20261205061000 +0000" stop="20261205064800 +0000" channel="MBC4.ae@SD">
-    <title lang="en">Horoub Season 1 Episode 5</title>
-    <desc lang="en">My Father</desc>
-    <category lang="en">Drama</category>
-    <category lang="en">Suspense</category>
-    <episode-num system="xmltv_ns">0.4.0/1</episode-num>
-    <episode-num system="onscreen">S01E05</episode-num>
-    <image>https://shahid.mbc.net/mediaObject/2023/Hanin/Aug/Thump_ESCAPE_en/original/Thump_ESCAPE_en.jpg</image>
   </programme>
   <programme start="20261205064800 +0000" stop="20261205070000 +0000" channel="MBC4.ae@SD">
     <title lang="en">TV guide is not available</title>
@@ -50158,14 +50104,6 @@
     <desc lang="fr">Abandoned at birth, Mannat grows into a gifted chef—unaware that her boss is actually her birth mother. As love and ambition simmer in a world of secrets, her past quietly seasons the future she’s chasing…</desc>
     <episode-num system="xmltv_ns">0.204.0/1</episode-num>
     <episode-num system="onscreen">S01E205</episode-num>
-  </programme>
-  <programme start="20261205060000 +0000" stop="20261205065100 +0000" channel="MBCDrama.ae@SD">
-    <title lang="ar">باب الحارة</title>
-    <desc lang="ar">بعد وفاة ناديا زوجة أبي عصام الثانية، وانكشاف قصة تجنيدها في الجيش الفرنسي، تتوالى المشاكل على رأس أبي عصام، وخصوصاً بعد ظهور قصة حب بين شاب وفتاة والتي من شأنها أن تشعل فتيل الصراعات، ترى هل سيتمكن أبو عصام من الصمود في وجه تلك التحديات؟</desc>
-    <category lang="ar">دراما</category>
-    <category lang="ar">اجتماعي</category>
-    <episode-num system="xmltv_ns">6.16.0/1</episode-num>
-    <episode-num system="onscreen">S07E17</episode-num>
   </programme>
   <programme start="20261205065100 +0000" stop="20261205070000 +0000" channel="MBCDrama.ae@SD">
     <title lang="ar">جدول البرامج غير متاح</title>
@@ -56035,15 +55973,6 @@
   <programme start="20261206000000 +0000" stop="20261206235959 +0000" channel="MohammedAbdo.sa@SD">
     <title lang="ar">جدول البرامج غير متاح</title>
   </programme>
-  <programme start="20261205062200 +0000" stop="20261205064700 +0000" channel="MoonbugKids.uk@SD">
-    <title lang="ar">نظرية الانفجار الكبير - ذا بيغ بانغ ثيوري</title>
-    <sub-title lang="ar">سرّ اليوسفي</sub-title>
-    <desc lang="ar">يحفز انفصال بيني، ليونارد لكي يستجمع شجاعته ويطلب منها الخروج معه، بينما يتوجه الاثنان إلى شيلدون من أجل نصحهما بخصوص موعدهما القادم.</desc>
-    <date>20070101</date>
-    <category lang="ar">كوميدي</category>
-    <episode-num system="xmltv_ns">0.16.0/1</episode-num>
-    <episode-num system="onscreen">S01E17</episode-num>
-  </programme>
   <programme start="20261205064700 +0000" stop="20261205071200 +0000" channel="MoonbugKids.uk@SD">
     <title lang="ar">نظرية الانفجار الكبير - ذا بيغ بانغ ثيوري</title>
     <sub-title lang="ar">نظرية السمكة الفاسدة</sub-title>
@@ -59916,17 +59845,6 @@
     <episode-num system="onscreen">S01E04</episode-num>
     <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-PR1604001688/de6b455bed128249e90c429af4e3046d.jpg</image>
   </programme>
-  <programme start="20261205063000 +0000" stop="20261205065000 +0000" channel="NicktoonsArabia.ae@SD">
-    <title lang="ar">ذا باتريك ستار شو</title>
-    <sub-title lang="ar">ذا ستيري أواردز/ بيوربسغيفينغ</sub-title>
-    <desc lang="ar">يستضيف باتريك حفل توزيع الجوائز. يلتقي الكابتن دوغ كوازار بعائلة الروبوتات بات ترون.</desc>
-    <date>20210101</date>
-    <category lang="ar">أطفال</category>
-    <category lang="ar">رسوم متحركة</category>
-    <episode-num system="xmltv_ns">0.22.0/1</episode-num>
-    <episode-num system="onscreen">S01E23</episode-num>
-    <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-PR1669586759/3a4ade13a48883d2bcf5e211aaaad69e.jpg</image>
-  </programme>
   <programme start="20261205065000 +0000" stop="20261205071500 +0000" channel="NicktoonsArabia.ae@SD">
     <title lang="ar">سبونجبوب سكويربانتس</title>
     <sub-title lang="ar">تانغو تانغل</sub-title>
@@ -61726,15 +61644,6 @@
     <date>19990101</date>
     <category lang="ar">كلاسيكي</category>
     <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-PR862731904/05fa6864c610b4835553a2c9056d89cc.jpg</image>
-  </programme>
-  <programme start="20261205060400 +0000" stop="20261205064900 +0000" channel="OSNMezze.ae@SD">
-    <title lang="ar">ويلر ديلرز</title>
-    <sub-title lang="ar">1963 سنبيم ألبين</sub-title>
-    <desc lang="ar">يبحث مايك عن أول سيارة بوند على الإطلاق - سنبيم ألباين من طراز 1963، ويجد محركاً خالياً من الصدأ وجاهزاً للسباق. أما إيد، فيجب عليه التعامل مع بعض المفاجآت في المحرك.</desc>
-    <category lang="ar">وثائقي</category>
-    <episode-num system="xmltv_ns">12.13.0/1</episode-num>
-    <episode-num system="onscreen">S13E14</episode-num>
-    <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-SR717656074/96c823b14b07d5fc14347a6b6c655e7a.jpg</image>
   </programme>
   <programme start="20261205064900 +0000" stop="20261205073400 +0000" channel="OSNMezze.ae@SD">
     <title lang="ar">ويلر ديلرز</title>
@@ -65924,9 +65833,6 @@
     <category lang="ar">ترفيه</category>
     <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-PR250903914/7b7c869345d515f039bf08752e8c80d1.jpg</image>
   </programme>
-  <programme start="20261205060000 +0000" stop="20261205065000 +0000" channel="OmanTVCultural.om">
-    <title lang="ar">برنامج مساءات ثقافية - الحلقة 33</title>
-  </programme>
   <programme start="20261205065000 +0000" stop="20261205070000 +0000" channel="OmanTVCultural.om">
     <title lang="ar">البرنامج الثقافي - إرث حضارة</title>
   </programme>
@@ -67274,15 +67180,6 @@
     <episode-num system="onscreen">S01E01</episode-num>
     <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-PR538078420/4e6c488f4b3d22389a8afff7a4bbefd1.jpg</image>
   </programme>
-  <programme start="20261205064100 +0000" stop="20261205065100 +0000" channel="RTArabic.ru@SD">
-    <title lang="ar">لماذا روسيا؟</title>
-    <sub-title lang="ar">لماذا روسيا؟</sub-title>
-    <desc lang="ar">برنامج أسبوعي يكشف عن حياة أشخاص مختلفين في روسيا. نرى روسيا من وجهة نظرهم في البحث عن إجابة لسؤال: "لماذا روسيا؟"</desc>
-    <category lang="ar">أخبار</category>
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-SN665956216/99b674992076a453b181bfcaec9876c1.jpg</image>
-  </programme>
   <programme start="20261205065100 +0000" stop="20261205065800 +0000" channel="RTArabic.ru@SD">
     <title lang="ar">أفضل ما في برنامج فن الحياة</title>
     <sub-title lang="ar">أفضل ما في برنامج فن الحياة</sub-title>
@@ -68527,14 +68424,6 @@
     <episode-num system="xmltv_ns">0.0.0/1</episode-num>
     <episode-num system="onscreen">S01E01</episode-num>
     <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-PR1306112187/e2b2ffed4a089ccb58662330eaf47c40.jpg</image>
-  </programme>
-  <programme start="20261205064053 +0000" stop="20261205064655 +0000" channel="RabehSaqer.sa@HD">
-    <title lang="ar">أزعل عليك</title>
-    <category lang="ar">CONCERT</category>
-  </programme>
-  <programme start="20261205064655 +0000" stop="20261205065226 +0000" channel="RabehSaqer.sa@HD">
-    <title lang="ar">اوجه المعنى</title>
-    <category lang="ar">CONCERT</category>
   </programme>
   <programme start="20261205065226 +0000" stop="20261205065652 +0000" channel="RabehSaqer.sa@HD">
     <title lang="ar">يحق لك</title>
@@ -72483,11 +72372,6 @@
     <desc lang="ar">الثعلب المخترع يبتكر اختراعات يومياً له ولأصدقائه الحيوانات في الحي، ويعيشون قصصاً ومغامرات ممتعة وتعليمية.</desc>
     <image>https://img.roya.tv/imagechanger/Size03Q40R169/storage/app/public/images/programs/1407/9FyFmXj926WsS8u.webp</image>
   </programme>
-  <programme start="20261205063715 +0000" stop="20261205064726 +0000" channel="RoyaKitchen.jo@SD">
-    <title lang="ar">مطبخ رؤيا مع نبيل - موسم 2022</title>
-    <desc lang="ar">برنامج طبخ حي من تقديم الشيف نضال البريحي يتضمن عرض لاشهر الوصفات المحلية والعربيه و العالميه بالاضافة الى الوصفات الرمضانية، يحتوي على عدة فقرات مرتبطة بالمطبخ وبعض التقارير المميزة</desc>
-    <image>https://img.roya.tv/imagechanger/Size03Q40R169/storage/app/public/images/programs/1280/8vwxAZGPnPgXW7E.webp</image>
-  </programme>
   <programme start="20261205064726 +0000" stop="20261205070455 +0000" channel="RoyaKitchen.jo@SD">
     <title lang="ar">مطبخ رؤيا - سلطات</title>
     <desc lang="ar">انواع سلطات مختلفة ولذيذة ضمن مطبخ رؤيا.</desc>
@@ -73836,10 +73720,6 @@
   <programme start="20261206000000 +0000" stop="20261206235959 +0000" channel="SaudiThaqafiyaTV.sa@SD">
     <title lang="ar">جدول البرامج غير متاح</title>
   </programme>
-  <programme start="20261205060000 +0000" stop="20261205065000 +0000" channel="SharjahTV.ae@SD">
-    <title lang="ar">برنامج معا أصدقاء</title>
-    <image>https://media0110.elcinema.com/blank_photos/150x200.jpg</image>
-  </programme>
   <programme start="20261205065000 +0000" stop="20261205073000 +0000" channel="SharjahTV.ae@SD">
     <title lang="ar">تحت الوصاية</title>
     <desc lang="ar">في إطار درامي، تدور أحداث المسلسل حول امرأة تقوم بإعالة أسرتها من خلال امتلاكها مركب صيد وتعمل في توريد السمك والجمبري، ثم تواجه عدة مشاكل وخلافات في محيطها الأسري والعملي فتسعى للتصدي لها.</desc>
@@ -74606,10 +74486,6 @@
   <programme start="20261206180000 +0000" stop="20261206192000 +0000" channel="StarMoviesMiddleEast.ae@SD">
     <title lang="ar">ترانسبورتر</title>
     <category lang="ar">أفلام</category>
-  </programme>
-  <programme start="20261205064400 +0000" stop="20261205064900 +0000" channel="StarWorldMiddleEast.ae@SD">
-    <title lang="ar">Blue noses S1 | E19</title>
-    <category lang="ar">ترفيه</category>
   </programme>
   <programme start="20261205064900 +0000" stop="20261205065500 +0000" channel="StarWorldMiddleEast.ae@SD">
     <title lang="ar">Blue noses S1 | E20</title>
