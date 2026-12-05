@@ -1,0 +1,57 @@
+name: Refresh full TV guide
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 * * * *'
+  push:
+    paths:
+      - '.github/workflows/refresh-guide.yml'
+permissions:
+  contents: write
+concurrency:
+  group: guide-refresh
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download and validate complete guide
+        run: |
+          python - <<'PY'
+          import urllib.request, gzip, io, xml.etree.ElementTree as ET
+          from datetime import datetime, timezone
+          url='https://raw.githubusercontent.com/iimnm/arabic-epg/output/guide.xml.gz'
+          with urllib.request.urlopen(url,timeout=90) as r:
+              data=r.read(30000001)
+          assert len(data)<=30000000
+          with gzip.GzipFile(fileobj=io.BytesIO(data)) as f:
+              raw=f.read(100000001)
+          assert len(raw)<=100000000
+          root=ET.fromstring(raw)
+          assert root.tag=='tv'
+          channels={c.get('id') for c in root.findall('channel')}
+          now=datetime.now(timezone.utc)
+          count=0
+          for p in list(root.findall('programme')):
+              try:
+                  start=datetime.strptime(p.get('start'),'%Y%m%d%H%M%S %z')
+                  stop=datetime.strptime(p.get('stop'),'%Y%m%d%H%M%S %z')
+                  valid=p.get('channel') in channels and stop>start and stop>now and bool(p.findtext('title'))
+              except (ValueError,TypeError):
+                  valid=False
+              if not valid: root.remove(p)
+              else: count+=1
+          assert count>=1000 and len(channels)>=100, 'Incomplete feed; retaining previous snapshot'
+          print('Channels:',len(channels),'Programmes:',count)
+          ET.ElementTree(root).write('guide-review.xml',encoding='utf-8',xml_declaration=True)
+          PY
+      - name: Publish validated snapshot
+        run: |
+          git config user.name 'fasel-guide-bot'
+          git config user.email 'fasel-guide-bot@users.noreply.github.com'
+          git add guide-review.xml
+          if ! git diff --cached --quiet; then
+            git commit -m 'Refresh TV guide'
+            git push
+          fi
