@@ -1216,12 +1216,6 @@
     <display-name>آي فيلم</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/b/b9/IFILM.png" />
   </channel>
-  <programme start="20261205050000 +0000" stop="20261205052500 +0000" channel="2MMonde.ma@SD">
-    <title lang="en">Chhiwat Bladi</title>
-    <desc lang="en">The host travels to various places in Morocco to prepare delicious recipes and highlight the region's most popular dishes.</desc>
-    <icon src="https://services.sg101.prd.sctv.ch/content/imagestv/program/p18643142ih10ab_Iconic_w1920.webp" />
-    <image>https://services.sg101.prd.sctv.ch/content/imagestv/program/p18643142ih10ab_Iconic_w1920.webp</image>
-  </programme>
   <programme start="20261205052500 +0000" stop="20261205073000 +0000" channel="2MMonde.ma@SD">
     <title lang="en">Shatha Al Alhan</title>
     <desc lang="en">The host invites a number of vocalists to engage in an array of segments in which they showcase their talents and discuss interesting topics related to their lives and careers.</desc>
@@ -3492,11 +3486,6 @@
   </programme>
   <programme start="20261206000000 +0000" stop="20261206235959 +0000" channel="AlEkhbariya.sa@SD">
     <title lang="ar">جدول البرامج غير متاح</title>
-  </programme>
-  <programme start="20261205050000 +0000" stop="20261205052500 +0000" channel="AlHadath.sa@SD">
-    <title lang="en">Al Hadath News</title>
-    <desc lang="en">Be at the forefront of top stories, breaking news, current affairs and all there is to know in the Arab region and around the world.</desc>
-    <category lang="en">News</category>
   </programme>
   <programme start="20261205052500 +0000" stop="20261205053000 +0000" channel="AlHadath.sa@SD">
     <title lang="en">TV guide is not available</title>
@@ -7785,10 +7774,6 @@
   </programme>
   <programme start="20261206000000 +0000" stop="20261206235959 +0000" channel="AlSunnahAlNabawiyahTV.sa@SD">
     <title lang="ar">جدول البرامج غير متاح</title>
-  </programme>
-  <programme start="20261205050000 +0000" stop="20261205052500 +0000" channel="Alarabiya.ae@SD">
-    <title lang="fr">Al Arabiya News</title>
-    <desc lang="fr">Be at the forefront of top stories, breaking news, current affairs and all there is to know in the Arab region and around the world.</desc>
   </programme>
   <programme start="20261205052500 +0000" stop="20261205053000 +0000" channel="Alarabiya.ae@SD">
     <title lang="fr">Le Guide TV n'es pas disponible</title>
@@ -13790,10 +13775,6 @@
     <title lang="en">Am Mosleh S3 EP 8 - The Bear and Honey</title>
     <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20261205050000 +0000" stop="20261205052500 +0000" channel="BeJunior.qa@SD">
-    <title lang="en">Mickey Mouse Clubhouse - Goofy Pizza</title>
-    <category lang="en">Kids</category>
-  </programme>
   <programme start="20261205052500 +0000" stop="20261205055000 +0000" channel="BeJunior.qa@SD">
     <title lang="en">Sofia the First - Royal Family Picnic, A/ Royal Playdate, The</title>
     <category lang="en">Kids</category>
@@ -15473,13 +15454,6 @@
     <desc lang="en">The story follows a group of characters facing major problems, led by Heba, a working-class teacher who faces overwhelming odds. Heba fights for her family's life, caring for her disabled brother and fighting time to save her mother.</desc>
     <category lang="en">Series - Normal</category>
     <image>https://media0110.elcinema.com/uploads/_150x200_ddaf907c9e20d60e38fba096f258322ea3a7ad6de34463fa710cd77c4212f826.jpg</image>
-  </programme>
-  <programme start="20261205051500 +0000" stop="20261205052500 +0000" channel="CBeebiesMiddleEast.uk@SD">
-    <title lang="en">JoJo &amp; Gran Gran</title>
-    <desc lang="en">The internet goes down before JoJo can show Great Gran Gran a picture she's drawn.</desc>
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <image>https://androme.melitacable.com/media/images/epg/a7/90/c66bb9b55a0c22a5af62f7d3f0eeb4c9?form=epg-card-6</image>
   </programme>
   <programme start="20261205052500 +0000" stop="20261205054000 +0000" channel="CBeebiesMiddleEast.uk@SD">
     <title lang="en">JoJo &amp; Gran Gran</title>
@@ -18906,17 +18880,6 @@
     <episode-num system="xmltv_ns">2.6.0/1</episode-num>
     <episode-num system="onscreen">S03E07</episode-num>
     <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-SN20207/efbeb238aa00f087f71247decdaff205.jpg</image>
-  </programme>
-  <programme start="20261205051500 +0000" stop="20261205052500 +0000" channel="CartoonNetworkMENA.uk@SD">
-    <title lang="ar">تين تايتنز، غو!</title>
-    <sub-title lang="ar">ستوكتون، كاليفورنيا!</sub-title>
-    <desc lang="ar">يحاول ذا تايتنز منع السكان من الانتقال إلى ستوكتون.</desc>
-    <date>20180101</date>
-    <category lang="ar">رسوم متحركة</category>
-    <category lang="ar">أكشن</category>
-    <episode-num system="xmltv_ns">4.29.0/1</episode-num>
-    <episode-num system="onscreen">S05E30</episode-num>
-    <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-PR693489/d902f797ab53897d3303056c8d1bfcea.jpg</image>
   </programme>
   <programme start="20261205052500 +0000" stop="20261205053500 +0000" channel="CartoonNetworkMENA.uk@SD">
     <title lang="ar">تين تايتنز، غو!</title>
@@ -28021,10 +27984,6 @@
   <programme start="20261206000000 +0000" stop="20261206235959 +0000" channel="FIFAPlus.uk">
     <title lang="ar">جدول البرامج غير متاح</title>
   </programme>
-  <programme start="20261205052057 +0000" stop="20261205052634 +0000" channel="Fairuz.sa@HD">
-    <title lang="ar">سألتك حبيبي</title>
-    <category lang="ar">CONCERT</category>
-  </programme>
   <programme start="20261205052634 +0000" stop="20261205053000 +0000" channel="Fairuz.sa@HD">
     <title lang="ar">تبقى ميل</title>
     <category lang="ar">CONCERT</category>
@@ -30960,12 +30919,6 @@
   <programme start="20261206195500 +0000" stop="20261206204500 +0000" channel="Fatafeat.ae@SD">
     <title lang="en">Al Qabd A'ala Al Moharbin - Carry</title>
     <category lang="en">Factual</category>
-  </programme>
-  <programme start="20261205051200 +0000" stop="20261205052500 +0000" channel="FixFoxi.de@SD">
-    <title lang="de">Drone Cats</title>
-    <desc lang="de">In Meowpolis sorgen vier Hightech-Kätzchen und ihre Freunde Arlo und Dotty für Sicherheit.</desc>
-    <icon src="https://services.sg101.prd.sctv.ch/content/imagestv/program/p30601700ih10aa_Iconic_w1920.webp" />
-    <image>https://services.sg101.prd.sctv.ch/content/imagestv/program/p30601700ih10aa_Iconic_w1920.webp</image>
   </programme>
   <programme start="20261205052500 +0000" stop="20261205060000 +0000" channel="FixFoxi.de@SD">
     <title lang="de">Dragon Hunters: Die Drachenjäger</title>
@@ -60759,15 +60712,6 @@
     <episode-num system="onscreen">S04E09</episode-num>
     <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-SR8401/96155b6890b22a1542c142ef4ca18641.jpg</image>
   </programme>
-  <programme start="20261205050000 +0000" stop="20261205052500 +0000" channel="NickelodeonArabia.ae@SD">
-    <title lang="ar">سبونجبوب سكويربانتس</title>
-    <sub-title lang="ar">هوت كروسد ناتس/ سير أورشين أند سنايل فايل</sub-title>
-    <desc lang="ar">من يعيش في أناناس تحت البحر؟ سبونجبوب سكوير! تابع مغامرات هذا الإسفنجة المتفائلة والمتحمسة التي تؤدي نواياها الحسنة حتماً هو وأصدقائه إلى الوقوع في المتاعب.</desc>
-    <category lang="ar">عائلي</category>
-    <episode-num system="xmltv_ns">12.5.0/1</episode-num>
-    <episode-num system="onscreen">S13E06</episode-num>
-    <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-PR185957965/709fcd0d977b39e437737b72cb28b6c0.jpg</image>
-  </programme>
   <programme start="20261205052500 +0000" stop="20261205054500 +0000" channel="NickelodeonArabia.ae@SD">
     <title lang="ar">سبونجبوب سكويربانتس</title>
     <sub-title lang="ar">لايتهاوس لوي/ هايكوب بلاغ</sub-title>
@@ -65148,16 +65092,6 @@
     <category lang="ar">دراما</category>
     <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-PR658953/90574a6d41c4f92489ce9468b75ecd58.jpg</image>
   </programme>
-  <programme start="20261205044500 +0000" stop="20261205052500 +0000" channel="OSNShowcase.ae@SD">
-    <title lang="ar">اكبح حماسك - كيرب يور إنثوزيازم</title>
-    <sub-title lang="ar">بيب بانيك</sub-title>
-    <desc lang="ar">يضع موكا جو خطة للتغلب على خصمه. يطور لاري عادة ضعيفة ويشفق على نادلة. يستعد ريتشارد للعب دور تحديد المسار الوظيفي.</desc>
-    <date>20200101</date>
-    <category lang="ar">كوميدي</category>
-    <episode-num system="xmltv_ns">9.8.0/1</episode-num>
-    <episode-num system="onscreen">S10E09</episode-num>
-    <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-PR622948/4cf7c350376a99db948bcd152a52ceba.jpg</image>
-  </programme>
   <programme start="20261205052500 +0000" stop="20261205061000 +0000" channel="OSNShowcase.ae@SD">
     <title lang="ar">اكبح حماسك - كيرب يور إنثوزيازم</title>
     <sub-title lang="ar">ذا سبايت ستور</sub-title>
@@ -66508,17 +66442,6 @@
     <category lang="ar">كوميدي</category>
     <category lang="ar">رومانسي</category>
     <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-PR692504/db3c8547899d13b3772ca15a36787de0.jpg</image>
-  </programme>
-  <programme start="20261205044000 +0000" stop="20261205052500 +0000" channel="OSNYahalaBilArabi.ae@SD">
-    <title lang="ar">التفاح الحرام</title>
-    <sub-title lang="ar">الحلقة 45</sub-title>
-    <desc lang="ar">مرت ستة أشهر على الانفجار ولم يعد هناك شيء على حاله. بينما تتطور حياة يلدز في اتجاه مختلف تماماً، ستتدخل جارتها الجديدة، كومرو، في حياة الجميع وتغير جميع الموازين.</desc>
-    <date>20220101</date>
-    <category lang="ar">دراما</category>
-    <category lang="ar">رومانسي</category>
-    <episode-num system="xmltv_ns">4.44.0/1</episode-num>
-    <episode-num system="onscreen">S05E45</episode-num>
-    <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-PR670439/4b0309848d3c7e7e730319c3811b5606.jpg</image>
   </programme>
   <programme start="20261205052500 +0000" stop="20261205061000 +0000" channel="OSNYahalaBilArabi.ae@SD">
     <title lang="ar">التفاح الحرام</title>
@@ -70761,9 +70684,6 @@
     <episode-num system="onscreen">S01E01</episode-num>
     <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-PR1306112187/e2b2ffed4a089ccb58662330eaf47c40.jpg</image>
   </programme>
-  <programme start="20261205052120 +0000" stop="20261205052724 +0000" channel="RabehSaqer.sa@HD">
-    <title lang="ar">عين الشمس</title>
-  </programme>
   <programme start="20261205052724 +0000" stop="20261205053303 +0000" channel="RabehSaqer.sa@HD">
     <title lang="ar">طلابتك</title>
     <category lang="ar">CONCERT</category>
@@ -74106,11 +74026,6 @@
     <category lang="fr">Programme indéterminé</category>
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/0/0/15180008.jpg" />
     <image>http://static-cdn.tv.sfr.net/data/img/pl/8/0/0/15180008.jpg</image>
-  </programme>
-  <programme start="20261205050444 +0000" stop="20261205052715 +0000" channel="RoyaComedy.jo@SD">
-    <title lang="ar">الجار قبل الدار - الموسم الثاني</title>
-    <desc lang="ar">يدور المسلسل، حول عائلة أبو طراد، والشخصية الرئيسة هو طراد الشاب الحالم والمشاغب بآن معا مما يُدخله في مواقف طريفة مع عائلته ومحيطه الاجتماعي ومع صديقه الأمريكي، المسلسل يعكس الى حد ما كبير صورة العائلة الأردنية العصرية والتحديات التي تواجه في إطار كوميدي مما سجل علامة مميزة على صعيد الكوميديا الأردنية.</desc>
-    <image>https://img.roya.tv/imagechanger/Size03Q40R169/storage/app/public/images/programs/219/kYadMief24h7AR2.jpg</image>
   </programme>
   <programme start="20261205052715 +0000" stop="20261205061609 +0000" channel="RoyaComedy.jo@SD">
     <title lang="ar">يوميات مدير عام</title>
@@ -79484,12 +79399,6 @@
     <desc lang="en">In a small town, childhood sweethearts Bahri and Merve face family feuds and unexpected obstacles as they fight to be together, including house arrest and strict conditions for marriage.</desc>
     <category lang="en">Film</category>
     <image>https://akamaividz2.zee5.com/image/upload/resources/0-10-CHN-000050069-20261206223000/list/ZeeAflamMeantToBe1996835dd9bbc4dec2d4377be6162c17e136257.jpg</image>
-  </programme>
-  <programme start="20261205043000 +0000" stop="20261205052500 +0000" channel="ZeeAlwan.ae@Egypt">
-    <title lang="en">Al Khaenah Aljamilah</title>
-    <desc lang="en">A dramatic story of love and betrayal where beauty masks secrets, relationships are tested by trust issues, and emotional conflicts reshape lives and loyalties forever.</desc>
-    <category lang="en">Entertainment</category>
-    <image>https://akamaividz2.zee5.com/image/upload/resources/0-10-CHN-000050089-20261205100000/list/ZeeAlwanHDAlKhaenahAljamilah1998289713fba790fec478f94615be0a7824451.jpg</image>
   </programme>
   <programme start="20261205052500 +0000" stop="20261205062000 +0000" channel="ZeeAlwan.ae@Egypt">
     <title lang="en">Al Khaenah Aljamilah</title>
