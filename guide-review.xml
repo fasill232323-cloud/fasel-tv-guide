@@ -53163,7 +53163,7 @@
     <category lang="ar">رعب</category>
     <episode-num system="xmltv_ns">5.8.0/1</episode-num>
     <episode-num system="onscreen">S06E09</episode-num>
-  </programme>
+  <title lang="ar">المداح 6</title></programme>
   <programme start="20261205075100 +0000" stop="20261205080000 +0000" channel="MBCDrama.ae@SD">
     <title lang="ar">جدول البرامج غير متاح</title>
   </programme>
@@ -53375,7 +53375,7 @@
     <category lang="ar">رعب</category>
     <episode-num system="xmltv_ns">5.9.0/1</episode-num>
     <episode-num system="onscreen">S06E10</episode-num>
-  </programme>
+  <title lang="ar">المداح 6</title></programme>
   <programme start="20261206025000 +0000" stop="20261206030000 +0000" channel="MBCDrama.ae@SD">
     <title lang="ar">جدول البرامج غير متاح</title>
   </programme>
@@ -53427,7 +53427,7 @@
     <category lang="ar">رعب</category>
     <episode-num system="xmltv_ns">5.9.0/1</episode-num>
     <episode-num system="onscreen">S06E10</episode-num>
-  </programme>
+  <title lang="ar">المداح 6</title></programme>
   <programme start="20261206080000 +0000" stop="20261206090000 +0000" channel="MBCDrama.ae@SD">
     <title lang="ar">الحفرة موسم 4 حلقة 359</title>
     <desc lang="ar">بينما تزداد حدة الصراع بين العائلتين من أجل التحكم بالحي، يغير وافد جديد قوانين اللعبة.</desc>
@@ -71204,15 +71204,6 @@
     <episode-num system="onscreen">S01E01</episode-num>
     <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-PR538078420/4e6c488f4b3d22389a8afff7a4bbefd1.jpg</image>
   </programme>
-  <programme start="20261205040000 +0000" stop="20261205042600 +0000" channel="RTArabic.ru@SD">
-    <title lang="ar">أبعاد روسية</title>
-    <sub-title lang="ar">أبعاد روسية</sub-title>
-    <desc lang="ar">برنامج حواري سياسي يقدمه أرتيوم كابشوك، المعروف بأنه مؤلف برنامج "بانوراما"، لكنه هذه المرة يقرب المشاهدين من فهم دور موسكو في القضايا الدولية والإقليمية.</desc>
-    <category lang="ar">أخبار</category>
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-SN1170865398/e2a6659383716081214e354e90a155e8.jpg</image>
-  </programme>
   <programme start="20261205042600 +0000" stop="20261205042900 +0000" channel="RTArabic.ru@SD">
     <title lang="ar">إعلانات</title>
     <sub-title lang="ar">إعلانات</sub-title>
@@ -78952,10 +78943,6 @@
   <programme start="20261206180000 +0000" stop="20261206192000 +0000" channel="StarMoviesMiddleEast.ae@SD">
     <title lang="ar">ترانسبورتر</title>
     <category lang="ar">أفلام</category>
-  </programme>
-  <programme start="20261205041500 +0000" stop="20261205042700 +0000" channel="StarWorldMiddleEast.ae@SD">
-    <title lang="ar">The Wild Adventures Of Blinky Bill EP 19 - Roberts Sound</title>
-    <category lang="ar">ترفيه</category>
   </programme>
   <programme start="20261205042700 +0000" stop="20261205044000 +0000" channel="StarWorldMiddleEast.ae@SD">
     <title lang="ar">The Wild Adventures Of Blinky Bill EP 20 - The Escape</title>
