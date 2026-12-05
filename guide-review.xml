@@ -1984,9 +1984,6 @@
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/0/5/15178500.jpg" />
     <image>http://static-cdn.tv.sfr.net/data/img/pl/0/0/5/15178500.jpg</image>
   </programme>
-  <programme start="20261205040000 +0000" stop="20261205043000 +0000" channel="ARTAmerica.sa@SD">
-    <title lang="fr">Tarab Slot</title>
-  </programme>
   <programme start="20261205050000 +0000" stop="20261205060000 +0000" channel="ARTAmerica.sa@SD">
     <title lang="fr">Kayfa Takhsar Milion Geneh</title>
   </programme>
@@ -3520,9 +3517,6 @@
   <programme start="20261206000000 +0000" stop="20261206235959 +0000" channel="AlEkhbariya.sa@SD">
     <title lang="ar">جدول البرامج غير متاح</title>
   </programme>
-  <programme start="20261205042500 +0000" stop="20261205043000 +0000" channel="AlHadath.sa@SD">
-    <title lang="en">TV guide is not available</title>
-  </programme>
   <programme start="20261205043000 +0000" stop="20261205045500 +0000" channel="AlHadath.sa@SD">
     <title lang="en">Al Hadath News</title>
     <desc lang="en">Be at the forefront of top stories, breaking news, current affairs and all there is to know in the Arab region and around the world.</desc>
@@ -4332,27 +4326,6 @@
   <programme start="20261206230000 +0000" stop="20261207050000 +0000" channel="AlJazeera.qa@ArabicHD">
     <title lang="it">Al Jazeera HD</title>
     <desc lang="it">Il primo canale all news del Medio Oriente. In lingua araba</desc>
-  </programme>
-  <programme start="20261205040000 +0000" stop="20261205043000 +0000" channel="AlJazeera.qa@English">
-    <title lang="en">News Live</title>
-    <desc lang="en">Up-to-date news and analysis from around the world.</desc>
-    <category lang="en">News</category>
-    <icon src="https://images.skyone.co.nz/mac/479214/DAM/93DF9CAC-656A-4B35-A96BE5E690FA2AAA.jpg" />
-    <episode-num system="dd_progid">EPmac_sh_ptc1037923899.mac_ptc1487221325</episode-num>
-    <episode-num system="original-air-date">2026-11-27 11:21:17</episode-num>
-    <video>
-      <present>yes</present>
-      <quality>SDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <rating system="NZ">
-      <value>G</value>
-    </rating>
-    <image type="poster" size="3" orient="P">https://images.skyone.co.nz/mac/479214/DAM/93DF9CAC-656A-4B35-A96BE5E690FA2AAA.jpg</image>
-    <image type="still" size="3" orient="L">https://images.skyone.co.nz/mac/479214/DAM/47F76E30-03EB-463C-B99341FBE5A3990A.jpg</image>
   </programme>
   <programme start="20261205043000 +0000" stop="20261205050000 +0000" channel="AlJazeera.qa@English">
     <title lang="en">Witness</title>
@@ -6059,13 +6032,6 @@
     </rating>
     <image type="poster" size="3" orient="P">https://images.skyone.co.nz/mac/479214/DAM/93DF9CAC-656A-4B35-A96BE5E690FA2AAA.jpg</image>
     <image type="still" size="3" orient="L">https://images.skyone.co.nz/mac/479214/DAM/47F76E30-03EB-463C-B99341FBE5A3990A.jpg</image>
-  </programme>
-  <programme start="20261205040000 +0000" stop="20261205043000 +0000" channel="AlJazeera.qa@EnglishHD">
-    <title lang="en">News Live</title>
-    <desc lang="en">Up-to-date news and analysis from around the world.</desc>
-    <category lang="en">Informazione/Notiziario</category>
-    <url>https://guidatv.sky.it/programmi-tv/notiziario/news-live/a0f97e1b-7742-4a1c-a2d3-77537f075fad</url>
-    <image>https://guidatv.sky.it/uuid/News_Cover_HavWCIHQw.png</image>
   </programme>
   <programme start="20261205043000 +0000" stop="20261205050000 +0000" channel="AlJazeera.qa@EnglishHD">
     <title lang="en">Witness</title>
@@ -8357,10 +8323,6 @@
     <title lang="fr">Al Arabiya News</title>
     <desc lang="fr">Be at the forefront of top stories, breaking news, current affairs and all there is to know in the Arab region and around the world.</desc>
   </programme>
-  <programme start="20261205030000 +0000" stop="20261205043000 +0000" channel="AlkassFive.qa@SD">
-    <title lang="ar">MARBAT ALFARAS</title>
-    <category lang="ar">الرياضة العام</category>
-  </programme>
   <programme start="20261205043000 +0000" stop="20261205050000 +0000" channel="AlkassFive.qa@SD">
     <title lang="ar">FOOTBALL REVIEW</title>
     <category lang="ar">الرياضة العام</category>
@@ -8471,10 +8433,6 @@
   </programme>
   <programme start="20261206183000 +0000" stop="20261206203000 +0000" channel="AlkassFive.qa@SD">
     <title lang="ar">ديربي العراق</title>
-    <category lang="ar">الرياضة العام</category>
-  </programme>
-  <programme start="20261204203000 +0000" stop="20261205043000 +0000" channel="AlkassFour.qa@SD">
-    <title lang="ar">جولمانيا</title>
     <category lang="ar">الرياضة العام</category>
   </programme>
   <programme start="20261205043000 +0000" stop="20261205061500 +0000" channel="AlkassFour.qa@SD">
@@ -8616,10 +8574,6 @@
   <programme start="20261206193000 +0000" stop="20261206203000 +0000" channel="AlkassFour.qa@SD">
     <title lang="ar">الحصاد</title>
     <category lang="ar">الرياضة العام</category>
-  </programme>
-  <programme start="20261205030000 +0000" stop="20261205043000 +0000" channel="AlkassOne.qa@SD">
-    <title lang="ar">90 دقيقة</title>
-    <category lang="ar">ترفيه</category>
   </programme>
   <programme start="20261205033000 +0000" stop="20261205050000 +0000" channel="AlkassOne.qa@SD">
     <title lang="ar">دوري الدرجة الثانية القطري</title>
@@ -8857,10 +8811,6 @@
     <title lang="ar">الحصاد</title>
     <category lang="ar">الرياضة العام</category>
   </programme>
-  <programme start="20261205024500 +0000" stop="20261205043000 +0000" channel="AlkassSix.qa@SD">
-    <title lang="ar">DERBY KUWAIT / Kazma VS Qadsia</title>
-    <category lang="ar">الرياضة العام</category>
-  </programme>
   <programme start="20261205043000 +0000" stop="20261205051500 +0000" channel="AlkassSix.qa@SD">
     <title lang="ar">Beach Volleyball Championship</title>
     <category lang="ar">الرياضة العام</category>
@@ -8969,10 +8919,6 @@
     <title lang="ar">سيفنث دوميستك كاميل ريس</title>
     <category lang="ar">الرياضة العام</category>
   </programme>
-  <programme start="20261205041500 +0000" stop="20261205043000 +0000" channel="AlkassThree.qa@SD">
-    <title lang="ar">أوتو مونديال</title>
-    <category lang="ar">ترفيه</category>
-  </programme>
   <programme start="20261205043000 +0000" stop="20261205050000 +0000" channel="AlkassThree.qa@SD">
     <title lang="ar">كينج أوف ذا كورت بيتش فوليبول تشامبيونشيب</title>
     <category lang="ar">الرياضة العام</category>
@@ -9077,10 +9023,6 @@
     <title lang="ar">فيفا يو 17 وورلد كاب</title>
     <category lang="ar">الرياضة العام</category>
   </programme>
-  <programme start="20261205040000 +0000" stop="20261205043000 +0000" channel="AlkassTwo.qa@SD">
-    <title lang="ar">جولمانيا</title>
-    <category lang="ar">ترفيه</category>
-  </programme>
   <programme start="20261205043000 +0000" stop="20261205061500 +0000" channel="AlkassTwo.qa@SD">
     <title lang="ar">استوديو لونجين للقفز على الحواجز</title>
     <category lang="ar">ترفيه</category>
@@ -9178,12 +9120,6 @@
   </programme>
   <programme start="20261206000000 +0000" stop="20261206235959 +0000" channel="AlkhuzamaRadio.sa@SD">
     <title lang="ar">جدول البرامج غير متاح</title>
-  </programme>
-  <programme start="20261205040000 +0000" stop="20261205043000 +0000" channel="AlraiTV.kw@SD">
-    <title lang="ar">سيُعلن لاحقًا</title>
-    <desc lang="ar">لم يتم بعد تحديد البرامج المقررة لهذه الفترة الزمنية، وجاري العمل على تأكيدها.</desc>
-    <category lang="ar">ترفيه</category>
-    <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-PR607273303/096c3a3069d4d7b1fc7ee8aebbe4279e.jpg</image>
   </programme>
   <programme start="20261205043000 +0000" stop="20261205050000 +0000" channel="AlraiTV.kw@SD">
     <title lang="ar">سيُعلن لاحقًا</title>
@@ -10396,9 +10332,6 @@
     <episode-num system="onscreen">S03E12</episode-num>
     <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-SR231682534/5fd5876d5998e43519d972be9f6f3a2b.jpg</image>
   </programme>
-  <programme start="20261205040000 +0000" stop="20261205043000 +0000" channel="ArirangWorld.kr@SD">
-    <title lang="en">Arirang Special , odc. 240</title>
-  </programme>
   <programme start="20261205043000 +0000" stop="20261205050000 +0000" channel="ArirangWorld.kr@SD">
     <title lang="en">Smartbiz Accelerators , odc. 263</title>
   </programme>
@@ -11023,10 +10956,6 @@
   <programme start="20261207000000 +0000" stop="20261207004949 +0000" channel="AsharqDiscovery.sa@SD">
     <title lang="fr">Alaskan Bush People S4 - Episode 6</title>
     <desc lang="fr">Barn construction is all hands on deck, but the family must confront Bam when he chooses to pay more attention to his own projects.</desc>
-  </programme>
-  <programme start="20261205033603 +0000" stop="20261205042903 +0000" channel="AsharqDocumentary.sa@SD">
-    <title lang="ar">السباق مع الوقت</title>
-    <desc lang="ar">من أول فأس حجري وصولاً إلى العصر الرقمي، تأخذنا هذه الحلقة في رحلة عبر التاريخ لتكشف كيف تحولت الأدوات إلى أولى استراتيجيات الإنسان للسيطرة على الوقت. فمن خلال ابتكار وسائل تساعده على إنجاز المهام بسرعة وكفاءة، استطاع الإنسان أن يختصر خطوات البقاء ويؤسس لنهضة معرفية وتقنية غيّرت مسار الحضارة. نستعرض كيف انطلقت الشرارة الأولى من أدوات بسيطة لتفتح الباب أمام سلسلة من الابتكارات التي أعادت تشكيل طبيعة العمل، ورفعت الإنتاجية، وغيرت إيقاع الحياة، لتصبح السرعة والكفاءة جزءاً لا يتجزأ من تطور البشرية.</desc>
   </programme>
   <programme start="20261205042903 +0000" stop="20261205060000 +0000" channel="AsharqDocumentary.sa@SD">
     <title lang="ar">جدول البرامج غير متاح</title>
@@ -11835,12 +11764,6 @@
     <category lang="fr">Divertissement</category>
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/3/2/15178238.jpg" />
     <image>http://static-cdn.tv.sfr.net/data/img/pl/8/3/2/15178238.jpg</image>
-  </programme>
-  <programme start="20261205040000 +0000" stop="20261205043000 +0000" channel="BBCArabic.uk@SD">
-    <title lang="ar">بي بي سي نيوز</title>
-    <desc lang="ar">قم بإلقاء نظرة على جوانب متنوعة من الأخبار الدولية الهامة من مختلف المجالات.</desc>
-    <category lang="ar">أخبار</category>
-    <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-PR1427137043/e4922db52c0840367ef47565a7f3fc84.jpg</image>
   </programme>
   <programme start="20261205043000 +0000" stop="20261205050000 +0000" channel="BBCArabic.uk@SD">
     <title lang="ar">غارديينز أوف كريت</title>
@@ -15046,12 +14969,6 @@
   <programme start="20261206000000 +0000" stop="20261206235959 +0000" channel="BigTimePlus.sa@SD">
     <title lang="ar">جدول البرامج غير متاح</title>
   </programme>
-  <programme start="20261205040000 +0000" stop="20261205043000 +0000" channel="BloombergOriginals.us@SD">
-    <title lang="ar">كيف حوّلت ماتيل الألعاب القديمة إلى ملكية فكرية</title>
-    <desc lang="ar">تطلق علامة الألعاب نفسها لتتجاوز رفوف المتاجر وتصل إلى شاشة السينما.</desc>
-    <category lang="ar">أخبار</category>
-    <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-PR2111236218/d9be9a5cc1262e3c00d6eaac9848653f.jpg</image>
-  </programme>
   <programme start="20261205043000 +0000" stop="20261205050000 +0000" channel="BloombergOriginals.us@SD">
     <title lang="ar">كيف يدير رئيس شركة ماكلارين أفضل سباقات فورمولا 1</title>
     <desc lang="ar">التكنولوجيا والبيانات والجهد المطلوب لدفع علامة ماكلارين التجارية إلى مرحلة الفورمولا 1 الحديثة.</desc>
@@ -17889,10 +17806,6 @@
     <episode-num system="onscreen">S01E06</episode-num>
     <image>https://androme.melitacable.com/media/images/epg/04/fa/c999f766e252518307a1b296cb892aab?form=epg-card-6</image>
   </programme>
-  <programme start="20261205041000 +0000" stop="20261205043000 +0000" channel="CNNArabic.ae@SD">
-    <title lang="ar">مراسلون</title>
-    <category lang="ar">ترفيه</category>
-  </programme>
   <programme start="20261205043000 +0000" stop="20261205044000 +0000" channel="CNNArabic.ae@SD">
     <title lang="ar">نشرة النشرات</title>
     <category lang="ar">أخبار</category>
@@ -19401,17 +19314,6 @@
     <episode-num system="xmltv_ns">2.6.0/1</episode-num>
     <episode-num system="onscreen">S03E07</episode-num>
     <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-SN20207/efbeb238aa00f087f71247decdaff205.jpg</image>
-  </programme>
-  <programme start="20261205042500 +0000" stop="20261205043000 +0000" channel="CartoonNetworkMENA.uk@SD">
-    <title lang="ar">تين تايتنز، غو!</title>
-    <sub-title lang="ar">آي يوزد تو بي إي بيبولز</sub-title>
-    <desc lang="ar">يشعر روبن بأن التايتنز يقضون الكثير من الوقت معاً.</desc>
-    <date>20180101</date>
-    <category lang="ar">رسوم متحركة</category>
-    <category lang="ar">أكشن</category>
-    <episode-num system="xmltv_ns">4.23.0/1</episode-num>
-    <episode-num system="onscreen">S05E24</episode-num>
-    <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-PR693489/d902f797ab53897d3303056c8d1bfcea.jpg</image>
   </programme>
   <programme start="20261205043000 +0000" stop="20261205044500 +0000" channel="CartoonNetworkMENA.uk@SD">
     <title lang="ar">تين تايتنز، غو!</title>
@@ -22113,9 +22015,6 @@
     <episode-num system="onscreen">S03E38</episode-num>
     <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-PR693489/d902f797ab53897d3303056c8d1bfcea.jpg</image>
   </programme>
-  <programme start="20261205002000 +0000" stop="20261205043000 +0000" channel="CartoonitoMENA.uk@SD">
-    <title lang="de">Teleshoppingsendung</title>
-  </programme>
   <programme start="20261205043000 +0000" stop="20261205044000 +0000" channel="CartoonitoMENA.uk@SD">
     <title lang="de">Milo (4)</title>
     <date>20210101</date>
@@ -23434,11 +23333,6 @@
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/0/5/15178500.jpg" />
     <image>http://static-cdn.tv.sfr.net/data/img/pl/0/0/5/15178500.jpg</image>
   </programme>
-  <programme start="20261205041500 +0000" stop="20261205043000 +0000" channel="DW.de@Deutsch">
-    <title lang="en">Shift : Living in the Digital Age</title>
-    <desc lang="en">Discover the ideas and technologies transforming the way we live, work and connect. The program explores digital...</desc>
-    <category lang="en">Magazin</category>
-  </programme>
   <programme start="20261205043000 +0000" stop="20261205050000 +0000" channel="DW.de@Deutsch">
     <title lang="en">Euromaxx : Leben und Kultur in Europa</title>
     <desc lang="en">In starken Bildern und spannenden Geschichten berichtet "Euromaxx" über Europa: Architektur und Abenteuer, Kunst,...</desc>
@@ -24165,13 +24059,6 @@
     <title lang="en">DW News : The German Election 2025</title>
     <desc lang="en">DW News is news and information channel from a German international broadcaster Deutsche Well (German Wall). It...</desc>
     <category lang="en">Magazin</category>
-  </programme>
-  <programme start="20261205041500 +0000" stop="20261205043000 +0000" channel="DW.de@English">
-    <title lang="en">Shift</title>
-    <desc lang="en">social/political</desc>
-    <date>20260101</date>
-    <category lang="en">Aktuálne záležitosti</category>
-    <category lang="en">Politika</category>
   </programme>
   <programme start="20261205043000 +0000" stop="20261205050000 +0000" channel="DW.de@English">
     <title lang="en">Euromaxx</title>
@@ -25042,14 +24929,6 @@
     <desc lang="en">news</desc>
     <date>20260101</date>
     <category lang="en">Novinky</category>
-  </programme>
-  <programme start="20261205041500 +0000" stop="20261205043000 +0000" channel="DW.de@Espanol">
-    <title lang="es">Shift Living in the Digital Age</title>
-    <desc lang="es">El programa se centra en un solo tema, en profundidad y en detalle. Hablamos con expertos, presentamos los hechos clave y explicamos temas complicados de forma sencilla. SHIFT: sustancial, nunca superficial.</desc>
-    <category lang="es">Documental</category>
-    <category lang="es">Tecnología</category>
-    <category lang="es">Otros</category>
-    <icon src="https://pc.orangetv.orange.es/pc/api/rtv/v1/images/epg/COVER/COVER_3566378.jpg" />
   </programme>
   <programme start="20261205043000 +0000" stop="20261205050000 +0000" channel="DW.de@Espanol">
     <title lang="es">Euromaxx Lifestyle Europe</title>
@@ -28471,10 +28350,6 @@
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/3/2/15178239.jpg" />
     <image>http://static-cdn.tv.sfr.net/data/img/pl/9/3/2/15178239.jpg</image>
   </programme>
-  <programme start="20261205041500 +0000" stop="20261205043000 +0000" channel="EuronewsEnglish.fr@SD">
-    <title lang="ar">دخول اّسيا</title>
-    <category lang="ar">ترفيه</category>
-  </programme>
   <programme start="20261205043000 +0000" stop="20261205044500 +0000" channel="EuronewsEnglish.fr@SD">
     <title lang="ar">نشرة النشرات</title>
     <category lang="ar">أخبار</category>
@@ -28764,10 +28639,6 @@
   </programme>
   <programme start="20261206000000 +0000" stop="20261206235959 +0000" channel="FIFAPlus.uk">
     <title lang="ar">جدول البرامج غير متاح</title>
-  </programme>
-  <programme start="20261205042529 +0000" stop="20261205042811 +0000" channel="Fairuz.sa@HD">
-    <title lang="ar">شتي يادنيا</title>
-    <category lang="ar">CONCERT</category>
   </programme>
   <programme start="20261205042811 +0000" stop="20261205043124 +0000" channel="Fairuz.sa@HD">
     <title lang="ar">وطني</title>
@@ -31771,12 +31642,6 @@
     <title lang="en">Al Qabd A'ala Al Moharbin - Carry</title>
     <category lang="en">Factual</category>
   </programme>
-  <programme start="20261205041800 +0000" stop="20261205043000 +0000" channel="FixFoxi.de@SD">
-    <title lang="de">Die Fixies</title>
-    <desc lang="de">Die Fixies sind winzige, menschenähnliche Wesen, die heimlich Geräte und Maschinen reparieren. Gemeinsam mit Tom Thomas erleben Simka und Nolik spannende Abenteuer und lösen jedes technische Problem.</desc>
-    <icon src="https://services.sg101.prd.sctv.ch/content/imagestv/program/p33892473ih8aa_Iconic_w1920.webp" />
-    <image>https://services.sg101.prd.sctv.ch/content/imagestv/program/p33892473ih8aa_Iconic_w1920.webp</image>
-  </programme>
   <programme start="20261205043000 +0000" stop="20261205050000 +0000" channel="FixFoxi.de@SD">
     <title lang="de">Rupert, der Bär</title>
     <desc lang="de">Der liebenswürdige und tollpatschige Bär Rupert erlebt viele spannende Abenteuer.</desc>
@@ -34706,11 +34571,6 @@
     <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202611/20261130/6/000615883102e87f1bca.jpg" />
     <image>https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202611/20261130/20/000615883101e87f1bca.jpg</image>
   </programme>
-  <programme start="20261205041500 +0000" stop="20261205043000 +0000" channel="France24.fr@English">
-    <title lang="en">Eye On Africa</title>
-    <desc lang="en">Join Georja Calvin-Smith for all the news from Africa and the Maghreb, with FRANCE 24's correspondents and our guests on set.</desc>
-    <image>https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/PROGRAM/LIVETV_PROGRAM_FRANCE_24_311004_05DEC094500_05DEC100000/images/LANDSCAPE_169/1719431837000_FRANCE24_EyeOnAfrica_311004.jpg</image>
-  </programme>
   <programme start="20261205043000 +0000" stop="20261205044500 +0000" channel="France24.fr@English">
     <title lang="en">Bulletin</title>
     <desc lang="en">Join our lively host as they break down the latest political news and more, delivering a quick and easy-to-understand summary of today's top headlines you won't want to miss!</desc>
@@ -35890,13 +35750,6 @@
     <title lang="en">News</title>
     <desc lang="en">Join our lively host as they break down the latest political news and more, delivering a quick and easy-to-understand summary of today's top headlines you won't want to miss!</desc>
     <image>https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/PROGRAM/LIVETV_PROGRAM_FRANCE_24_311024_07DEC083000_07DEC084000/images/LANDSCAPE_169/1719439424000_FRANCE24_News_311024.jpg</image>
-  </programme>
-  <programme start="20261205041500 +0000" stop="20261205043000 +0000" channel="France24.fr@EnglishHD">
-    <title lang="en">Eye on Africa</title>
-    <desc lang="en">All the day's news from Africa, with France 24's correspondents and guests on set.</desc>
-    <category lang="en">Informazione/Notiziario</category>
-    <url>https://guidatv.sky.it/programmi-tv/notiziario/eye-on-africa/35f6d14b-6618-4356-92f1-5b81b559a870</url>
-    <image>https://guidatv.sky.it/uuid/News_Cover_HavWCIHQw.png</image>
   </programme>
   <programme start="20261205043000 +0000" stop="20261205044500 +0000" channel="France24.fr@EnglishHD">
     <title lang="en">News</title>
@@ -37452,12 +37305,6 @@
     <url>https://guidatv.sky.it/programmi-tv/economia/people-and-profit/e79a79b4-eef1-4821-b2cc-97a5d3acb4a4</url>
     <image>https://guidatv.sky.it/uuid/News_Cover_HavWCIHQw.png</image>
   </programme>
-  <programme start="20261205041500 +0000" stop="20261205043000 +0000" channel="France24.fr@French">
-    <title lang="de">Actuelles</title>
-    <desc lang="de">Actuelles - Le journal de celles qui font l'actualité internationale et de ceux qui font bouger le monde, encore largement dominé par les hommes.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/7491f2b8-14b3-45de-8de4-80e349dfe269/16-9/640" />
-    <image>https://images.metadata.sky.com/pd-image/7491f2b8-14b3-45de-8de4-80e349dfe269/16-9/640</image>
-  </programme>
   <programme start="20261205043000 +0000" stop="20261205044400 +0000" channel="France24.fr@French">
     <title lang="de">Le journal</title>
     <desc lang="de">Le journal - Toutes les heures, 24 h sur 24, un journal de 10 minutes est présenté en direct de la salle de rédaction.</desc>
@@ -38501,13 +38348,6 @@
     <desc lang="de">Actuelles - Le journal de celles qui font l'actualité internationale et de ceux qui font bouger le monde, encore largement dominé par les hommes.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/7491f2b8-14b3-45de-8de4-80e349dfe269/16-9/640" />
     <image>https://images.metadata.sky.com/pd-image/7491f2b8-14b3-45de-8de4-80e349dfe269/16-9/640</image>
-  </programme>
-  <programme start="20261205041500 +0000" stop="20261205043000 +0000" channel="France24.fr@FrenchHD">
-    <title lang="fr">Actuelles</title>
-    <desc lang="fr">Le journal des femmes qui font l'actualite internationale et de celles qui font bouger et changer le monde, encore largement domine par les hommes.</desc>
-    <category lang="fr">Mondo e Tendenze/Arte e Cultura</category>
-    <url>https://guidatv.sky.it/programmi-tv/arte-e-cultura/actuelles/5a1221ef-ca29-4988-8f32-ab63735a5ec1</url>
-    <image>https://guidatv.sky.it/uuid/News_Cover_HavWCIHQw.png</image>
   </programme>
   <programme start="20261205043000 +0000" stop="20261205044500 +0000" channel="France24.fr@FrenchHD">
     <title lang="fr">L'edition de nuit : le journal</title>
@@ -39726,13 +39566,6 @@
     <category lang="fr">Mondo e Tendenze/Arte e Cultura</category>
     <url>https://guidatv.sky.it/programmi-tv/arte-e-cultura/actuelles/5a1221ef-ca29-4988-8f32-ab63735a5ec1</url>
     <image>https://guidatv.sky.it/uuid/News_Cover_HavWCIHQw.png</image>
-  </programme>
-  <programme start="20261205041500 +0000" stop="20261205043000 +0000" channel="France24.fr@Spanish">
-    <title lang="es">Eye on Africa</title>
-    <desc lang="es">Todas las noticias de África y el Magreb, con corresponsales e invitados especiales en el estudio.</desc>
-    <category lang="es">Periodistico</category>
-    <category lang="es">Variedades</category>
-    <image>https://zpapi.zetatv.com.uy/media/images/8ef9a6466900438ba7f92183f8b1fb48.jpg</image>
   </programme>
   <programme start="20261205043000 +0000" stop="20261205044500 +0000" channel="France24.fr@Spanish">
     <title lang="es">News</title>
@@ -41076,12 +40909,6 @@
     <desc lang="es">Programa informativo centrado en reseñar las noticias más impactantes transcurridas a nivel global, nacional y regional. Además, ofrece un amplio análisis de los acontecimientos actuales, debates y entrevistas a los principales actores de la vida política, social y económica del país. Todo esto reportado por distinguidos profesionales del periodismo francés.</desc>
     <category lang="es">Variedades</category>
     <image>https://zpapi.zetatv.com.uy/media/images/1651875ff9c69a123bcf9b57befeec9d_E7pZBzQ.jpg</image>
-  </programme>
-  <programme start="20261205040000 +0000" stop="20261205043000 +0000" channel="GINXTV.uk@SD">
-    <title lang="ar">اوريجنز</title>
-    <desc lang="ar">نغوص عميقا في القصص والتاريخ والتطورات الكامنة وراء أكبر سلاسل ألعاب الفيديو ولحظاتها المميزة.</desc>
-    <category lang="ar">رياضة</category>
-    <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-PR1588654311/e754537412d2e2e4e37a79e0865b4fe4.jpg</image>
   </programme>
   <programme start="20261205043000 +0000" stop="20261205050000 +0000" channel="GINXTV.uk@SD">
     <title lang="ar">اوريجنز</title>
@@ -42994,10 +42821,6 @@
     <category lang="fr">Magazine d'information</category>
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/6/1/15193162.jpg" />
     <image>http://static-cdn.tv.sfr.net/data/img/pl/2/6/1/15193162.jpg</image>
-  </programme>
-  <programme start="20261205042500 +0000" stop="20261205042800 +0000" channel="JeemTV.qa@SD">
-    <title lang="en">Close your Eyes - Dream and Smile</title>
-    <category lang="en">Kids</category>
   </programme>
   <programme start="20261205042800 +0000" stop="20261205043300 +0000" channel="JeemTV.qa@SD">
     <title lang="en">Close your Eyes - Time to Unwind</title>
@@ -45355,12 +45178,6 @@
     <title lang="en">برنامج يوم جديد</title>
     <image>https://media0110.elcinema.com/blank_photos/150x200.jpg</image>
   </programme>
-  <programme start="20261205042500 +0000" stop="20261205043000 +0000" channel="KSASports1.sa@SD">
-    <title lang="ar">منوعات</title>
-    <desc lang="ar">برنامج المجلة .</desc>
-    <category lang="ar">ترفيه</category>
-    <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-PR936371065/4a667af72d1863262009ab4da1bd95ba.jpg</image>
-  </programme>
   <programme start="20261205043000 +0000" stop="20261205060000 +0000" channel="KSASports1.sa@SD">
     <title lang="ar">في التسعين</title>
     <desc lang="ar">المُقدِّم يدعو خبراء لمناقشة أحدث وأكبر مسابقات كرة القدم.</desc>
@@ -47202,15 +47019,6 @@
     <episode-num system="onscreen">S01E09</episode-num>
     <image>https://shahid.mbc.net/mediaObject/35748d6d-3652-4855-8c69-0a9f84cb786d</image>
   </programme>
-  <programme start="20261205030000 +0000" stop="20261205043000 +0000" channel="MBC2.ae@SD">
-    <title lang="en">Mr. Peabody &amp; Sherman</title>
-    <desc lang="en">When mischievous boy Sherman and his dog Mr. Peabody take their time machine - the WABAC - out for a joyride to impress his friend, they accidentally rip a hole in the universe, wreaking havoc on the most important events in world history.</desc>
-    <category lang="en">Action</category>
-    <category lang="en">Adventure</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Family</category>
-  </programme>
   <programme start="20261205043000 +0000" stop="20261205050000 +0000" channel="MBC2.ae@SD">
     <title lang="en">Films &amp; Stars Season 9 Episode 51</title>
     <desc lang="en">A perfect line-up of the hottest events from the big screen including Hollywood releases, interviews with actors and filmmakers, and red carpet reports.</desc>
@@ -47496,17 +47304,6 @@
     <category lang="en">Infotainment</category>
     <episode-num system="xmltv_ns">5.50.0/1</episode-num>
     <episode-num system="onscreen">S06E51</episode-num>
-  </programme>
-  <programme start="20261205041400 +0000" stop="20261205043000 +0000" channel="MBC3.ae@SD">
-    <title lang="fr">Coconut The Little Dragon Season 2 Episode 7</title>
-    <desc lang="fr">Rejoins Coconut le petit dragon et ses amis excentriques dans leurs folles aventures. Ensemble, ils te montreront que, même s’ils sont petits, leur cœur est grand et leur imagination débordante.</desc>
-    <category lang="fr">Aventure</category>
-    <category lang="fr">Fantastique</category>
-    <category lang="fr">Animation</category>
-    <category lang="fr">Famille</category>
-    <episode-num system="xmltv_ns">1.6.0/1</episode-num>
-    <episode-num system="onscreen">S02E07</episode-num>
-    <image>https://shahid.mbc.net/mediaObject/bc63d0ad-1317-4043-a441-bc7222e91a91</image>
   </programme>
   <programme start="20261205043000 +0000" stop="20261205044200 +0000" channel="MBC3.ae@SD">
     <title lang="fr">Tuca: The Master Cook Season 1 Episode 27</title>
@@ -49141,15 +48938,6 @@
     <episode-num system="xmltv_ns">0.0.0/1</episode-num>
     <episode-num system="onscreen">S01E01</episode-num>
     <image>https://shahid.mbc.net/mediaObject/fcf95655-fbe9-4b1a-93a7-b58eeabdbe56</image>
-  </programme>
-  <programme start="20261205041400 +0000" stop="20261205043000 +0000" channel="MBC3USA.us@SD">
-    <title lang="en">Pet Hotel Season 1 Episode 20</title>
-    <desc lang="en">Sports Meet</desc>
-    <category lang="en">Adventure</category>
-    <category lang="en">Animation</category>
-    <episode-num system="xmltv_ns">0.23.0/1</episode-num>
-    <episode-num system="onscreen">S01E24</episode-num>
-    <image>https://shahid.mbc.net/mediaObject/454d4bc0-1a08-4abf-adb7-3643efa35046</image>
   </programme>
   <programme start="20261205043000 +0000" stop="20261205043700 +0000" channel="MBC3USA.us@SD">
     <title lang="en">Pocoyo Season 1 Episode 37</title>
@@ -51661,16 +51449,6 @@
     <episode-num system="xmltv_ns">0.135.0/1</episode-num>
     <episode-num system="onscreen">S01E136</episode-num>
     <image>https://shahid.mbc.net/mediaObject/Curation_2024/Hero/FEB/Thump_almotawahesh_En-(1)/original/Thump_almotawahesh_En-(1).jpg</image>
-  </programme>
-  <programme start="20261205033500 +0000" stop="20261205043000 +0000" channel="MBC5.ae@SD">
-    <title lang="en">Ali Klay Season 1 Episode 13</title>
-    <desc lang="en">In life’s ruthless arena, as a talented boxer is dealt blows from every direction—family, society, and a world determined to break him—he must confront his toughest opponent yet: a past stained by the sins of others.</desc>
-    <category lang="en">Action</category>
-    <category lang="en">Thriller</category>
-    <category lang="en">Drama</category>
-    <episode-num system="xmltv_ns">0.12.0/1</episode-num>
-    <episode-num system="onscreen">S01E13</episode-num>
-    <image>https://shahid.mbc.net/mediaObject/f74ffa94-ecee-4d45-90fe-dbe20181102d</image>
   </programme>
   <programme start="20261205043000 +0000" stop="20261205045000 +0000" channel="MBC5.ae@SD">
     <title lang="en">Al Malika Season 1 Episode 4</title>
@@ -68918,9 +68696,6 @@
   <programme start="20261206190000 +0000" stop="20261206200000 +0000" channel="OmanSportsTV.om">
     <title lang="ar">دوري جندال لكرة القدم 2026 - 2027 - الحلقة 31</title>
   </programme>
-  <programme start="20261205041500 +0000" stop="20261205043000 +0000" channel="OmanTV.om">
-    <title lang="ar">المسلسل الكرتوني - فريق النخبة</title>
-  </programme>
   <programme start="20261205043000 +0000" stop="20261205044500 +0000" channel="OmanTV.om">
     <title lang="ar">المسلسل الكرتوني - فريق إطفاء ورد</title>
   </programme>
@@ -69169,12 +68944,6 @@
   </programme>
   <programme start="20261206193000 +0000" stop="20261206203000 +0000" channel="OmanTV.om">
     <title lang="ar">نظر عيني - الحلقة 25</title>
-  </programme>
-  <programme start="20261205041500 +0000" stop="20261205043000 +0000" channel="OmanTV.om@SD">
-    <title lang="ar">فريق النخبة</title>
-    <desc lang="ar">فئة البرامج الترفيهية</desc>
-    <category lang="ar">ترفيه</category>
-    <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-PR1114353899/57cdd0ac74857810248f94e0c079e83c.jpeg</image>
   </programme>
   <programme start="20261205043000 +0000" stop="20261205044500 +0000" channel="OmanTV.om@SD">
     <title lang="ar">فريق اطفاء ورد</title>
@@ -69770,9 +69539,6 @@
     <category lang="ar">ترفيه</category>
     <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-PR250903914/7b7c869345d515f039bf08752e8c80d1.jpg</image>
   </programme>
-  <programme start="20261205042500 +0000" stop="20261205043000 +0000" channel="OmanTVCultural.om">
-    <title lang="ar">برنامج - فيتامينات</title>
-  </programme>
   <programme start="20261205043000 +0000" stop="20261205050000 +0000" channel="OmanTVCultural.om">
     <title lang="ar">البرنامج الثقافي - الصراع من أجل البقاء</title>
   </programme>
@@ -70034,9 +69800,6 @@
   <programme start="20261206194500 +0000" stop="20261206204500 +0000" channel="OmanTVCultural.om">
     <title lang="ar">البرنامج الثقافي أرض ونار - تطور فن الطبخ - الحلقة 7</title>
   </programme>
-  <programme start="20261205041500 +0000" stop="20261205043000 +0000" channel="OmanTVMubashir.om">
-    <title lang="ar">المسلسل الكرتوني - فريق النخبة</title>
-  </programme>
   <programme start="20261205043000 +0000" stop="20261205044500 +0000" channel="OmanTVMubashir.om">
     <title lang="ar">المسلسل الكرتوني - فريق إطفاء ورد</title>
   </programme>
@@ -70286,12 +70049,6 @@
   <programme start="20261206193000 +0000" stop="20261206203000 +0000" channel="OmanTVMubashir.om">
     <title lang="ar">نظر عيني - الحلقة 25</title>
   </programme>
-  <programme start="20261205040000 +0000" stop="20261205043000 +0000" channel="OnDrama.eg@SD">
-    <title lang="ar">زينهم</title>
-    <desc lang="ar">تدور الأحداث في إطار من التشويق والإثارة حول الدكتور (زينهم) الطبيب الشرعي، والذي يواجه العديد من الأحداث الغريبة في المشرحة، ويحل القضايا بمعاونه فريقه.</desc>
-    <category lang="ar">مسلسل</category>
-    <image>https://media0110.elcinema.com/uploads/_150x200_70bca9847ccf0d49cbc52580ff54a847a128ddb1dece4c91c285f0ed1fd3a91f.jpg</image>
-  </programme>
   <programme start="20261205043000 +0000" stop="20261205050000 +0000" channel="OnDrama.eg@SD">
     <title lang="ar">أبو العروسة ج3</title>
     <desc lang="ar">في هذا الجزء يواجه عبد الحميد الذى خرج على المعاش مشكلة زواج ابنته هاجر التى ما زالت تدرس بالجامعة، وتخوفاتها النفسية، ومشاكل ابنته الكبرى زينة مع زوجها طارق، إضافة إلى مشكلة ابنه أكرم مع خطيبته وقراره لترك العمل، وكذلك مشاكل ابنه الأصغر مرزوق.</desc>
@@ -70411,15 +70168,6 @@
   </programme>
   <programme start="20261206000000 +0000" stop="20261206235959 +0000" channel="PanoramaFM.sa@SD">
     <title lang="ar">جدول البرامج غير متاح</title>
-  </programme>
-  <programme start="20261205040000 +0000" stop="20261205043000 +0000" channel="RT.ru@SD">
-    <title lang="ar">ميامي أمريكا ناو</title>
-    <sub-title lang="ar">ميامي أمريكا ناو</sub-title>
-    <desc lang="ar">آخر الأخبار</desc>
-    <category lang="ar">أخبار</category>
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-SR1408986023/2145f2214fdb6abd829e48ac69cbb808.jpg</image>
   </programme>
   <programme start="20261205043000 +0000" stop="20261205050000 +0000" channel="RT.ru@SD">
     <title lang="ar">فيلم وثائقي</title>
@@ -71203,15 +70951,6 @@
     <episode-num system="xmltv_ns">0.0.0/1</episode-num>
     <episode-num system="onscreen">S01E01</episode-num>
     <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-PR538078420/4e6c488f4b3d22389a8afff7a4bbefd1.jpg</image>
-  </programme>
-  <programme start="20261205042600 +0000" stop="20261205042900 +0000" channel="RTArabic.ru@SD">
-    <title lang="ar">إعلانات</title>
-    <sub-title lang="ar">إعلانات</sub-title>
-    <desc lang="ar">إعلانات</desc>
-    <category lang="ar">أخبار</category>
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-PR1306112187/e2b2ffed4a089ccb58662330eaf47c40.jpg</image>
   </programme>
   <programme start="20261205042900 +0000" stop="20261205045900 +0000" channel="RTArabic.ru@SD">
     <title lang="ar">بالتفاصيل</title>
@@ -81386,12 +81125,6 @@
     <category lang="en">Film</category>
     <image>https://akamaividz2.zee5.com/image/upload/resources/0-10-CHN-000050099-20261206234500/list/ZeeAflamHDBareillyKiBarfi2022897404b37b755d644babe92b629ad28aa5b.jpg</image>
   </programme>
-  <programme start="20261205020000 +0000" stop="20261205043000 +0000" channel="ZeeAflam.ae@SD">
-    <title lang="en">Tajarra' Ala Al Holm</title>
-    <desc lang="en">A dreamer's pursuit of ambition leads to challenges, sacrifices and self-discovery, revealing the true cost of chasing aspirations.</desc>
-    <category lang="en">Film</category>
-    <image>https://akamaividz2.zee5.com/image/upload/resources/0-10-CHN-000050069-20261205073000/list/ZeeAflamTajarraAlaAlHolm215810899e748a7b87f4bd1a9e5738ba9a20cb1.jpg</image>
-  </programme>
   <programme start="20261205043000 +0000" stop="20261205070000 +0000" channel="ZeeAflam.ae@SD">
     <title lang="en">Bajarangi Bhaijaan</title>
     <desc lang="en">When he stumbles upon a mute Pakistani girl, Pawan tries to do everything in his power to reunite her with her family in India, forming a bond with her as they take the trip to her homeland.</desc>
@@ -81493,12 +81226,6 @@
     <desc lang="en">In a small town, childhood sweethearts Bahri and Merve face family feuds and unexpected obstacles as they fight to be together, including house arrest and strict conditions for marriage.</desc>
     <category lang="en">Film</category>
     <image>https://akamaividz2.zee5.com/image/upload/resources/0-10-CHN-000050069-20261206223000/list/ZeeAflamMeantToBe1996835dd9bbc4dec2d4377be6162c17e136257.jpg</image>
-  </programme>
-  <programme start="20261205033000 +0000" stop="20261205043000 +0000" channel="ZeeAlwan.ae@Egypt">
-    <title lang="en">Al Khaenah Aljamilah</title>
-    <desc lang="en">A dramatic story of love and betrayal where beauty masks secrets, relationships are tested by trust issues, and emotional conflicts reshape lives and loyalties forever.</desc>
-    <category lang="en">Entertainment</category>
-    <image>https://akamaividz2.zee5.com/image/upload/resources/0-10-CHN-000050089-20261205090000/list/ZeeAlwanHDAlKhaenahAljamilah19982899578a7491bf1460a8dfa2ad2e699314e.jpg</image>
   </programme>
   <programme start="20261205043000 +0000" stop="20261205052500 +0000" channel="ZeeAlwan.ae@Egypt">
     <title lang="en">Al Khaenah Aljamilah</title>
@@ -81751,12 +81478,6 @@
     <desc lang="en">Makanak Fel Qalb Hwa Alqalb Kolo S08</desc>
     <category lang="en">Entertainment</category>
     <image>https://akamaividz2.zee5.com/image/upload/resources/0-10-CHN-000050089-20261206234500/list/ZeeAlwanHDMakanakfelQalbHwaAlqalbKoloS082126360f9b3b17ac89a4cbdbc1d0834fbe29afe.jpg</image>
-  </programme>
-  <programme start="20261205040000 +0000" stop="20261205043000 +0000" channel="ZeeAlwan.ae@SD">
-    <title lang="en">Al Seher (al-Awda)</title>
-    <desc lang="en">Charming and upbeat Neel enters a prenup with formidable CEO Riddhi Chotwani to teach Riddhi's mother, Kanchan, a lesson. Unknown to him, much drama follows suit.</desc>
-    <category lang="en">Entertainment</category>
-    <image>https://akamaividz2.zee5.com/image/upload/resources/0-10-CHN-000050064-20261205093000/list/ZeeAlwanAlSeheralAwda210629566efda33d4a848138e6847ad4f9e64a1.jpg</image>
   </programme>
   <programme start="20261205043000 +0000" stop="20261205050000 +0000" channel="ZeeAlwan.ae@SD">
     <title lang="en">Al Seher (al-Awda)</title>
@@ -82171,12 +81892,6 @@
     <desc lang="en">Lunch Box</desc>
     <category lang="en">Entertainment</category>
     <image>https://akamaividz2.zee5.com/image/upload/resources/0-10-CHN-000050064-20261206233000/list/ZeeAlwanLunchBox2160678a8cbeac38ef04690beb375dfeebee7b1.jpg</image>
-  </programme>
-  <programme start="20261205040000 +0000" stop="20261205043000 +0000" channel="ZeeTVMiddleEast.ae@SD">
-    <title lang="en">Ganga Mai Ki Betiyan</title>
-    <desc lang="en">Ganga Mai, abandoned for bearing daughters, defies norms with fierce love and dignity, raising three girls who each forge bold, individual paths shaped by their dreams and inner fire.</desc>
-    <category lang="en">Entertainment</category>
-    <image>https://akamaividz2.zee5.com/image/upload/resources/0-10-CHN-000050070-20261205093000/list/ZEETVMEGangaMaiKiBetiyan1938470b36b6cf914da45e6b47db86945a12fd5.jpg</image>
   </programme>
   <programme start="20261205043000 +0000" stop="20261205050000 +0000" channel="ZeeTVMiddleEast.ae@SD">
     <title lang="en">Ganga Mai Ki Betiyan</title>
@@ -83243,11 +82958,6 @@
     <category lang="en">Equestrian</category>
     <image>https://cdn.tvpassport.com/image/show/960x540/v2/p20647579_b_h8_aa.jpg</image>
   </programme>
-  <programme start="20261205023000 +0000" stop="20261205043000 +0000" channel="beINSports.qa@MENA">
-    <title lang="en">LaLiga 2026/27: Alaves vs Espanyol</title>
-    <desc lang="en">LaLiga 2026/27</desc>
-    <category lang="en">Sports</category>
-  </programme>
   <programme start="20261205043000 +0000" stop="20261205044500 +0000" channel="beINSports.qa@MENA">
     <title lang="en">Chasing the Dream 8: Doha, Qatar</title>
     <desc lang="en">Chasing the Dream 8</desc>
@@ -83576,9 +83286,6 @@
     <title lang="en">Cincinnati SF2 Pegula v Swiatek</title>
     <desc lang="en">Watch every tournament from the WTA 1000 tour as the top female players in the world travel the globe vying to be #1Watch every tournament from the WTA 1000 tour as the top female players in the world travel the globe vying to be #1</desc>
   </programme>
-  <programme start="20261205040000 +0000" stop="20261205043000 +0000" channel="beINSports1.qa@France">
-    <title lang="fr">This is Paris</title>
-  </programme>
   <programme start="20261205043000 +0000" stop="20261205050000 +0000" channel="beINSports1.qa@France">
     <title lang="fr">Sport50</title>
   </programme>
@@ -83728,11 +83435,6 @@
   </programme>
   <programme start="20261207011500 +0000" stop="20261207041500 +0000" channel="beINSports1.qa@France">
     <title lang="fr">Football américain : NFL - Pittsburgh Steelers / Houston Texans</title>
-  </programme>
-  <programme start="20261205040000 +0000" stop="20261205043000 +0000" channel="beINSports1.qa@HongKong">
-    <title lang="zh">世界帆船大賽精華： 海上尖兵 第7集</title>
-    <category lang="zh">Sports</category>
-    <category lang="zh">Others</category>
   </programme>
   <programme start="20261205043000 +0000" stop="20261205050000 +0000" channel="beINSports1.qa@HongKong">
     <title lang="zh">帆船世界 第11集 -十二月</title>
@@ -83928,9 +83630,6 @@
     <title lang="zh">泰德筆記本 第19集 -阿布扎比站[直播]</title>
     <category lang="zh">Sports</category>
     <category lang="zh">F1/Motorsports/Match</category>
-  </programme>
-  <programme start="20261205023000 +0000" stop="20261205043000 +0000" channel="beINSports1.qa@Indonesia">
-    <title lang="id">LaLiga 2026/27</title>
   </programme>
   <programme start="20261205043000 +0000" stop="20261205044500 +0000" channel="beINSports1.qa@Indonesia">
     <title lang="id">Chasing the Dream Doha, Qatar</title>
@@ -84167,10 +83866,6 @@
   <programme start="20261207023000 +0000" stop="20261207050000 +0000" channel="beINSports1.qa@MENA">
     <title lang="en">Boston vs Detroit - NBA Cup - 2026 - QF</title>
   </programme>
-  <programme start="20261205023000 +0000" stop="20261205043000 +0000" channel="beINSports1.qa@Malaysia">
-    <title lang="en">Alaves vs Espanyol</title>
-    <desc lang="en">Extensive coverage from every round of the Spanish LaLiga</desc>
-  </programme>
   <programme start="20261205043000 +0000" stop="20261205044500 +0000" channel="beINSports1.qa@Malaysia">
     <title lang="en">Doha</title>
     <desc lang="en">Qatar</desc>
@@ -84356,10 +84051,6 @@
   <programme start="20261207023500 +0000" stop="20261207042000 +0000" channel="beINSports1.qa@Malaysia">
     <title lang="en">Castellon vs Almeria</title>
     <desc lang="en">Extensive coverage from LaLiga 2</desc>
-  </programme>
-  <programme start="20261205040000 +0000" stop="20261205043000 +0000" channel="beINSports2.qa@Australia">
-    <title lang="en">Napoli vs Bologna 2025/26</title>
-    <desc lang="en">Rewind the clock and enjoy some of the classic matches from Serie ARewind the clock and enjoy some of the classic matches from Serie A.</desc>
   </programme>
   <programme start="20261205043000 +0000" stop="20261205050000 +0000" channel="beINSports2.qa@Australia">
     <title lang="en">Napoli vs Inter 2025/26</title>
@@ -85654,12 +85345,6 @@
   <programme start="20261207021500 +0000" stop="20261207050000 +0000" channel="beINSports3.qa@France">
     <title lang="fr">Ça se passe sur beIN SPORTS</title>
   </programme>
-  <programme start="20261205020000 +0000" stop="20261205043000 +0000" channel="beINSports3.qa@Indonesia">
-    <title lang="en">MUTV Archives: MUN Vs ARS</title>
-    <desc lang="en">Manchester United F.C. face Arsenal F.C. in another historic encounter. Expect classic Premier League drama, tactical duels, and unforgettable goals.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-  </programme>
   <programme start="20261205043000 +0000" stop="20261205050000 +0000" channel="beINSports3.qa@Indonesia">
     <title lang="en">UCL Magazine Show 2026/27</title>
     <desc lang="en">UCL Magazine Show 2026/27 explores the excitement of Europe’s premier club competition through match highlights, team and player features, expert analysis, memorable moments, and stories surrounding the UEFA Champions League.</desc>
@@ -85886,16 +85571,6 @@
     <desc lang="en">Wiliete aim to challenge their opponents with energetic play, while Petro de Luanda bring greater continental experience, attacking depth and strong team organisation.</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
-  </programme>
-  <programme start="20261205020000 +0000" stop="20261205043000 +0000" channel="beINSports3.qa@MENA">
-    <title lang="en">MUTV: The United Archives Man Utd vs Arsenal FAC SF Replay 98/99</title>
-    <desc lang="en">Experience every goal from Manchester United's greatest matches, straight from the archives.</desc>
-    <category lang="en">Football</category>
-    <rating>
-      <value>UNRATED</value>
-    </rating>
-    <image>https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062340180/BannerTv?w=341&amp;h=192</image>
-    <image>https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062340180/BannerTv?w=960&amp;h=540</image>
   </programme>
   <programme start="20261205043000 +0000" stop="20261205050000 +0000" channel="beINSports3.qa@MENA">
     <title lang="en">UEFA Champions League Magazine Show 2026/27</title>
@@ -87296,9 +86971,6 @@
     <title lang="ar">beIN SPORTS MAX</title>
     <category lang="ar">الرياضة العام</category>
   </programme>
-  <programme start="20261205010000 +0000" stop="20261205043000 +0000" channel="beINSportsMax4.qa@France">
-    <title lang="fr">Football américain : NCAA - Utah / Texas Tech Red Raiders</title>
-  </programme>
   <programme start="20261205043000 +0000" stop="20261205080000 +0000" channel="beINSportsMax4.qa@France">
     <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
   </programme>
@@ -87516,10 +87188,6 @@
   <programme start="20261205033000 +0000" stop="20261205063000 +0000" channel="beINSportsMax6.qa@MENA">
     <title lang="ar">ديربي الكويت</title>
     <category lang="ar">الرياضة العام</category>
-  </programme>
-  <programme start="20261205041500 +0000" stop="20261205043000 +0000" channel="beINSportsMax6.qa@MENA">
-    <title lang="ar">أوتو مونديال</title>
-    <category lang="ar">ترفيه</category>
   </programme>
   <programme start="20261205043000 +0000" stop="20261205050000 +0000" channel="beINSportsMax6.qa@MENA">
     <title lang="ar">كينج أوف ذا كورت بيتش فوليبول تشامبيونشيب</title>
@@ -87766,10 +87434,6 @@
   </programme>
   <programme start="20261207000000 +0000" stop="20261207040000 +0000" channel="beINSportsMax9.qa@France">
     <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
-  </programme>
-  <programme start="20261205040000 +0000" stop="20261205043000 +0000" channel="beINSportsNews.qa@SD">
-    <title lang="en">News Bulletin</title>
-    <desc lang="en">Latest news from the beIn SPORTS News room, previewing and reviewing developments and scores with contribution from around the world from beIN's reporters.</desc>
   </programme>
   <programme start="20261205043000 +0000" stop="20261205044500 +0000" channel="beINSportsNews.qa@SD">
     <title lang="en">Special Interview - 4/12/26</title>
