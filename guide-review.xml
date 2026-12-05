@@ -4206,27 +4206,6 @@
     <title lang="it">Al Jazeera HD</title>
     <desc lang="it">Il primo canale all news del Medio Oriente. In lingua araba</desc>
   </programme>
-  <programme start="20261205060000 +0000" stop="20261205063000 +0000" channel="AlJazeera.qa@English">
-    <title lang="en">News Live</title>
-    <desc lang="en">Up-to-date news and analysis from around the world.</desc>
-    <category lang="en">News</category>
-    <icon src="https://images.skyone.co.nz/mac/479214/DAM/93DF9CAC-656A-4B35-A96BE5E690FA2AAA.jpg" />
-    <episode-num system="dd_progid">EPmac_sh_ptc1037923899.mac_ptc1158942983</episode-num>
-    <episode-num system="original-air-date">2026-11-27 11:21:17</episode-num>
-    <video>
-      <present>yes</present>
-      <quality>SDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <rating system="NZ">
-      <value>G</value>
-    </rating>
-    <image type="poster" size="3" orient="P">https://images.skyone.co.nz/mac/479214/DAM/93DF9CAC-656A-4B35-A96BE5E690FA2AAA.jpg</image>
-    <image type="still" size="3" orient="L">https://images.skyone.co.nz/mac/479214/DAM/47F76E30-03EB-463C-B99341FBE5A3990A.jpg</image>
-  </programme>
   <programme start="20261205063000 +0000" stop="20261205070000 +0000" channel="AlJazeera.qa@English">
     <title lang="en">Making Peace</title>
     <desc lang="en">Under Taliban rule, Afghan women weigh whether engaging their oppressors is necessary or a betrayal of their cause.</desc>
@@ -5840,13 +5819,6 @@
     <image type="poster" size="3" orient="P">https://images.skyone.co.nz/mac/479214/DAM/93DF9CAC-656A-4B35-A96BE5E690FA2AAA.jpg</image>
     <image type="still" size="3" orient="L">https://images.skyone.co.nz/mac/479214/DAM/47F76E30-03EB-463C-B99341FBE5A3990A.jpg</image>
   </programme>
-  <programme start="20261205060000 +0000" stop="20261205063000 +0000" channel="AlJazeera.qa@EnglishHD">
-    <title lang="en">News Live</title>
-    <desc lang="en">Up-to-date news and analysis from around the world.</desc>
-    <category lang="en">Informazione/Notiziario</category>
-    <url>https://guidatv.sky.it/programmi-tv/notiziario/news-live/a0f97e1b-7742-4a1c-a2d3-77537f075fad</url>
-    <image>https://guidatv.sky.it/uuid/News_Cover_HavWCIHQw.png</image>
-  </programme>
   <programme start="20261205063000 +0000" stop="20261205070000 +0000" channel="AlJazeera.qa@EnglishHD">
     <title lang="en">Making Peace</title>
     <desc lang="en">Under Taliban rule, Afghan women weigh whether engaging their oppressors is necessary or a betrayal of their cause.</desc>
@@ -6294,10 +6266,6 @@
     <category lang="en">Informazione/Notiziario</category>
     <url>https://guidatv.sky.it/programmi-tv/notiziario/inside-story/66596789-8a68-4b90-a27f-c9456b7284b6</url>
     <image>https://guidatv.sky.it/uuid/News_Cover_HavWCIHQw.png</image>
-  </programme>
-  <programme start="20261205060000 +0000" stop="20261205063000 +0000" channel="AlJazeeraDocumentary.qa@SD">
-    <title lang="ar">الأخبار</title>
-    <category lang="ar">أخبار</category>
   </programme>
   <programme start="20261205063000 +0000" stop="20261205070000 +0000" channel="AlJazeeraDocumentary.qa@SD">
     <title lang="ar">في الاقتصاد</title>
@@ -8085,10 +8053,6 @@
     <title lang="ar">ديربي العراق</title>
     <category lang="ar">الرياضة العام</category>
   </programme>
-  <programme start="20261205061500 +0000" stop="20261205063000 +0000" channel="AlkassFour.qa@SD">
-    <title lang="ar">Golas</title>
-    <category lang="ar">الرياضة العام</category>
-  </programme>
   <programme start="20261205063000 +0000" stop="20261205070000 +0000" channel="AlkassFour.qa@SD">
     <title lang="ar">FIBA</title>
     <category lang="ar">الرياضة العام</category>
@@ -8223,10 +8187,6 @@
   </programme>
   <programme start="20261205054500 +0000" stop="20261205083000 +0000" channel="AlkassOne.qa@SD">
     <title lang="ar">هورسيس إستوديو</title>
-    <category lang="ar">ترفيه</category>
-  </programme>
-  <programme start="20261205060000 +0000" stop="20261205063000 +0000" channel="AlkassOne.qa@SD">
-    <title lang="ar">ذي إنسايد لاين</title>
     <category lang="ar">ترفيه</category>
   </programme>
   <programme start="20261205063000 +0000" stop="20261205080000 +0000" channel="AlkassOne.qa@SD">
@@ -8532,10 +8492,6 @@
   <programme start="20261206200000 +0000" stop="20261206203000 +0000" channel="AlkassSix.qa@SD">
     <title lang="ar">لا يقهر</title>
     <category lang="ar">الرياضة العام</category>
-  </programme>
-  <programme start="20261205060000 +0000" stop="20261205063000 +0000" channel="AlkassThree.qa@SD">
-    <title lang="ar">سبورت كونفدينشيال</title>
-    <category lang="ar">ترفيه</category>
   </programme>
   <programme start="20261205063000 +0000" stop="20261205070000 +0000" channel="AlkassThree.qa@SD">
     <title lang="ar">جولمانيا</title>
@@ -11243,12 +11199,6 @@
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/3/2/15178238.jpg" />
     <image>http://static-cdn.tv.sfr.net/data/img/pl/8/3/2/15178238.jpg</image>
   </programme>
-  <programme start="20261205060000 +0000" stop="20261205063000 +0000" channel="BBCArabic.uk@SD">
-    <title lang="ar">بي بي سي نيوز</title>
-    <desc lang="ar">قم بإلقاء نظرة على جوانب متنوعة من الأخبار الدولية الهامة من مختلف المجالات.</desc>
-    <category lang="ar">أخبار</category>
-    <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-PR1427137043/e4922db52c0840367ef47565a7f3fc84.jpg</image>
-  </programme>
   <programme start="20261205063000 +0000" stop="20261205070000 +0000" channel="BBCArabic.uk@SD">
     <title lang="ar">تيك ناو</title>
     <desc lang="ar">نظرة حصرية على بعض أحدث التطورات في عالم التكنولوجيا.</desc>
@@ -13058,10 +13008,6 @@
     <category lang="ar">ترفيه</category>
     <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-PR168717571/d50335619660913ab13a305b8169c1e8.jpg</image>
   </programme>
-  <programme start="20261205062200 +0000" stop="20261205062900 +0000" channel="Baraem.qa@SD">
-    <title lang="en">Sam &amp; Julia Magicians</title>
-    <category lang="en">Entertainment</category>
-  </programme>
   <programme start="20261205062900 +0000" stop="20261205063700 +0000" channel="Baraem.qa@SD">
     <title lang="en">The butterfly</title>
     <category lang="en">Entertainment</category>
@@ -13425,10 +13371,6 @@
   <programme start="20261205195100 +0000" stop="20261205200000 +0000" channel="Baraem.qa@SD">
     <title lang="en">Am Mosleh S3 EP 8 - The Bear and Honey</title>
     <category lang="en">Entertainment</category>
-  </programme>
-  <programme start="20261205062500 +0000" stop="20261205063000 +0000" channel="BeJunior.qa@SD">
-    <title lang="en">Bluey - Fairies</title>
-    <category lang="en">Kids</category>
   </programme>
   <programme start="20261205063000 +0000" stop="20261205064000 +0000" channel="BeJunior.qa@SD">
     <title lang="en">Bluey - Work</title>
@@ -16965,10 +16907,6 @@
     <episode-num system="onscreen">S01E06</episode-num>
     <image>https://androme.melitacable.com/media/images/epg/04/fa/c999f766e252518307a1b296cb892aab?form=epg-card-6</image>
   </programme>
-  <programme start="20261205061500 +0000" stop="20261205063000 +0000" channel="CNNArabic.ae@SD">
-    <title lang="ar">صحتك أولاً</title>
-    <category lang="ar">ترفيه</category>
-  </programme>
   <programme start="20261205063000 +0000" stop="20261205064500 +0000" channel="CNNArabic.ae@SD">
     <title lang="ar">نشرة النشرات</title>
     <category lang="ar">أخبار</category>
@@ -17224,12 +17162,6 @@
   <programme start="20261205204200 +0000" stop="20261205204500 +0000" channel="CNNArabic.ae@SD">
     <title lang="ar">تقرير</title>
     <category lang="ar">أخبار</category>
-  </programme>
-  <programme start="20261205060000 +0000" stop="20261205063000 +0000" channel="CNNInternational.us@MENA">
-    <title lang="ar">ذا ستوري از ويذ اليكس مايكلسون</title>
-    <desc lang="ar">يقدم المذيع، إيلكس مايكلسون، آخر الأخبار والتحديثات المتعلقة بالسياسة.</desc>
-    <category lang="ar">أخبار</category>
-    <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-PR1257849825/243b32c942cfa574129eae234d038e6c.jpg</image>
   </programme>
   <programme start="20261205063000 +0000" stop="20261205070000 +0000" channel="CNNInternational.us@MENA">
     <title lang="ar">أفريكا إنك</title>
@@ -22232,11 +22164,6 @@
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/0/5/15178500.jpg" />
     <image>http://static-cdn.tv.sfr.net/data/img/pl/0/0/5/15178500.jpg</image>
   </programme>
-  <programme start="20261205061500 +0000" stop="20261205063000 +0000" channel="DW.de@Deutsch">
-    <title lang="en">Best of DW-online Content : From Fugger to Musk: Why Billionaires Never Change</title>
-    <desc lang="en">See the world differently: surprising stories, original analysis and news that matters.</desc>
-    <category lang="en">Documentary</category>
-  </programme>
   <programme start="20261205063000 +0000" stop="20261205070000 +0000" channel="DW.de@Deutsch">
     <title lang="en">REV : Mobility &amp; Innovation</title>
     <desc lang="en">Life isn't about the destination, but the journey to get there, something Rev completely adheres to. The show brings...</desc>
@@ -22928,11 +22855,6 @@
     <title lang="en">DW News : The German Election 2025</title>
     <desc lang="en">DW News is news and information channel from a German international broadcaster Deutsche Well (German Wall). It...</desc>
     <category lang="en">Magazin</category>
-  </programme>
-  <programme start="20261205061500 +0000" stop="20261205063000 +0000" channel="DW.de@English">
-    <title lang="en">Best of DW-online Content</title>
-    <desc lang="en">documentary</desc>
-    <date>20260101</date>
   </programme>
   <programme start="20261205063000 +0000" stop="20261205070000 +0000" channel="DW.de@English">
     <title lang="en">REV</title>
@@ -23759,13 +23681,6 @@
     <desc lang="en">news</desc>
     <date>20260101</date>
     <category lang="en">Novinky</category>
-  </programme>
-  <programme start="20261205061500 +0000" stop="20261205063000 +0000" channel="DW.de@Espanol">
-    <title lang="es">Best of DW-online Content</title>
-    <desc lang="es">Lo mejor del contenido en línea de DW.</desc>
-    <category lang="es">Documental</category>
-    <category lang="es">Otros</category>
-    <icon src="https://pc.orangetv.orange.es/pc/api/rtv/v1/images/epg/COVER/COVER_4003279.jpg" />
   </programme>
   <programme start="20261205063000 +0000" stop="20261205070000 +0000" channel="DW.de@Espanol">
     <title lang="es">RPM - El magacín global del automóvil y la movilidad</title>
@@ -27007,10 +26922,6 @@
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/3/2/15178239.jpg" />
     <image>http://static-cdn.tv.sfr.net/data/img/pl/9/3/2/15178239.jpg</image>
   </programme>
-  <programme start="20261205062000 +0000" stop="20261205063000 +0000" channel="EuronewsEnglish.fr@SD">
-    <title lang="ar">رياضة</title>
-    <category lang="ar">أخبار</category>
-  </programme>
   <programme start="20261205063000 +0000" stop="20261205070000 +0000" channel="EuronewsEnglish.fr@SD">
     <title lang="ar">نشرة النشرات</title>
     <category lang="ar">أخبار</category>
@@ -27260,11 +27171,6 @@
   </programme>
   <programme start="20261206000000 +0000" stop="20261206235959 +0000" channel="FIFAPlus.uk">
     <title lang="ar">جدول البرامج غير متاح</title>
-  </programme>
-  <programme start="20261205062817 +0000" stop="20261205063055 +0000" channel="Fairuz.sa@HD">
-    <title lang="ar">في قهوة عالمفرق</title>
-    <category lang="ar">CONCERT</category>
-    <category lang="ar">Musical</category>
   </programme>
   <programme start="20261205063055 +0000" stop="20261205063426 +0000" channel="Fairuz.sa@HD">
     <title lang="ar">حبيتك بالصيف</title>
@@ -30128,12 +30034,6 @@
     <title lang="en">Al Qabd A'ala Al Moharbin - Carry</title>
     <category lang="en">Factual</category>
   </programme>
-  <programme start="20261205060000 +0000" stop="20261205063000 +0000" channel="FixFoxi.de@SD">
-    <title lang="de">Fix &amp; Foxi Show</title>
-    <desc lang="de">Die beiden schlauen Füchse Fix und Foxi hecken viele Streiche aus. Sie erleben zusammen mit ihrem Freund Lupo Abenteuer. Doch der Vielfrass nervt sie manchmal auch.</desc>
-    <icon src="https://services.sg101.prd.sctv.ch/content/imagestv/program/p387071ih10ac_Iconic_w1920.webp" />
-    <image>https://services.sg101.prd.sctv.ch/content/imagestv/program/p387071ih10ac_Iconic_w1920.webp</image>
-  </programme>
   <programme start="20261205063000 +0000" stop="20261205070000 +0000" channel="FixFoxi.de@SD">
     <title lang="de">Arsène Lupin - Der Meisterdieb</title>
     <desc lang="de">Arsène Lupin ist der König der Gauner, Gentleman und Dieb in einer Person. Doch bei jedem seiner Verbrechen hat Arsène Lupin nur einen Gedanken: Das Gute muss über das Böse siegen.</desc>
@@ -31293,13 +31193,6 @@
   <programme start="20261205170000 +0000" stop="20261205185900 +0000" channel="FoxMoviesMiddleEast.us@SD">
     <title lang="ar">ريزدنت إيفل</title>
     <category lang="ar">أفلام</category>
-  </programme>
-  <programme start="20261205061500 +0000" stop="20261205063000 +0000" channel="France24.fr@Arabic">
-    <title lang="tr">Correspondents</title>
-    <desc lang="tr">France 24 correspondents from around the world present a series of reports on various topics such as health, education, tourism and others in different countries.</desc>
-    <category lang="tr">Magazin</category>
-    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202611/20261128/46/000611383458e87f1bca.jpg" />
-    <image>https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202611/20261128/58/000611383457e87f1bca.jpg</image>
   </programme>
   <programme start="20261205063000 +0000" stop="20261205064400 +0000" channel="France24.fr@Arabic">
     <title lang="tr">News</title>
@@ -32942,11 +32835,6 @@
     <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202611/20261130/6/000615883102e87f1bca.jpg" />
     <image>https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202611/20261130/20/000615883101e87f1bca.jpg</image>
   </programme>
-  <programme start="20261205062000 +0000" stop="20261205063000 +0000" channel="France24.fr@English">
-    <title lang="en">Sports Saturday Et Sunday</title>
-    <desc lang="en">Sports anchors summarize weekend athletic competitions, analyzing major league results, athlete performances, tournament scores, and upcoming fixtures nationwide.</desc>
-    <image>https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/PROGRAM/LIVETV_PROGRAM_FRANCE_24_2166807_05DEC115000_05DEC120000/images/LANDSCAPE_169/1795876393000_FRANCE24_SportsSaturdayEtSunday_2166807.jpg</image>
-  </programme>
   <programme start="20261205063000 +0000" stop="20261205070000 +0000" channel="France24.fr@English">
     <title lang="en">Bulletin</title>
     <desc lang="en">Join our lively host as they break down the latest political news and more, delivering a quick and easy-to-understand summary of today's top headlines you won't want to miss!</desc>
@@ -34096,13 +33984,6 @@
     <title lang="en">News</title>
     <desc lang="en">Join our lively host as they break down the latest political news and more, delivering a quick and easy-to-understand summary of today's top headlines you won't want to miss!</desc>
     <image>https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/PROGRAM/LIVETV_PROGRAM_FRANCE_24_311024_07DEC083000_07DEC084000/images/LANDSCAPE_169/1719439424000_FRANCE24_News_311024.jpg</image>
-  </programme>
-  <programme start="20261205062000 +0000" stop="20261205063000 +0000" channel="France24.fr@EnglishHD">
-    <title lang="en">Sport Saturday</title>
-    <desc lang="en">All the latest sports news, analysed by France 24's commentators and journalists, with video footage.</desc>
-    <category lang="en">Mondo e Tendenze/Sport</category>
-    <url>https://guidatv.sky.it/programmi-tv/sport/sport-saturday/fc6f0947-ebdd-4995-a227-92c8e7f8de50</url>
-    <image>https://guidatv.sky.it/uuid/News_Cover_HavWCIHQw.png</image>
   </programme>
   <programme start="20261205063000 +0000" stop="20261205070000 +0000" channel="France24.fr@EnglishHD">
     <title lang="en">News</title>
@@ -35616,12 +35497,6 @@
     <url>https://guidatv.sky.it/programmi-tv/economia/people-and-profit/e79a79b4-eef1-4821-b2cc-97a5d3acb4a4</url>
     <image>https://guidatv.sky.it/uuid/News_Cover_HavWCIHQw.png</image>
   </programme>
-  <programme start="20261205062200 +0000" stop="20261205063000 +0000" channel="France24.fr@French">
-    <title lang="de">Sports</title>
-    <desc lang="de">Sports - Toutes les informations sportives du jour avec les chroniqueurs de France 24 et un résumé de l'actualité sportive mondiale, sur les terrains de jeu et en dehors.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/0be70558-485a-4e84-a09c-17b87cf334c4/16-9/640" />
-    <image>https://images.metadata.sky.com/pd-image/0be70558-485a-4e84-a09c-17b87cf334c4/16-9/640</image>
-  </programme>
   <programme start="20261205063000 +0000" stop="20261205070000 +0000" channel="France24.fr@French">
     <title lang="de">À la une</title>
     <desc lang="de">À la une - Les rédactions de la presse chrétienne vous présentent leur une, le point fort de leurs publications à venir. Retrouvez les journalistes de Famille chrétienne, La Vie, Le Pèlerin, France catholique et Réforme.</desc>
@@ -36617,13 +36492,6 @@
     <desc lang="de">Actuelles - Le journal de celles qui font l'actualité internationale et de ceux qui font bouger le monde, encore largement dominé par les hommes.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/7491f2b8-14b3-45de-8de4-80e349dfe269/16-9/640" />
     <image>https://images.metadata.sky.com/pd-image/7491f2b8-14b3-45de-8de4-80e349dfe269/16-9/640</image>
-  </programme>
-  <programme start="20261205062200 +0000" stop="20261205063000 +0000" channel="France24.fr@FrenchHD">
-    <title lang="fr">Sports</title>
-    <desc lang="fr">Chaque jour, le point sur l'actualite sportive, de la Ligue des champions, a la NBA, en passant par le tennis, le cyclisme ou encore le cricket.</desc>
-    <category lang="fr">Informazione/Sport</category>
-    <url>https://guidatv.sky.it/programmi-tv/sport/sports/700c7e00-263c-4ae6-8381-9c2d3195c8c7</url>
-    <image>https://guidatv.sky.it/uuid/News_Cover_HavWCIHQw.png</image>
   </programme>
   <programme start="20261205063000 +0000" stop="20261205070000 +0000" channel="France24.fr@FrenchHD">
     <title lang="fr">A la une : le journal</title>
@@ -37786,11 +37654,6 @@
     <category lang="fr">Mondo e Tendenze/Arte e Cultura</category>
     <url>https://guidatv.sky.it/programmi-tv/arte-e-cultura/actuelles/5a1221ef-ca29-4988-8f32-ab63735a5ec1</url>
     <image>https://guidatv.sky.it/uuid/News_Cover_HavWCIHQw.png</image>
-  </programme>
-  <programme start="20261205062000 +0000" stop="20261205063000 +0000" channel="France24.fr@Spanish">
-    <title lang="es">Sports</title>
-    <desc lang="es">Información del mundo deportivo, además de la mejor cobertura de los eventos competitivos más importantes.</desc>
-    <image>https://zpapi.zetatv.com.uy/media/images/2ae55b3b4da55db266c49e5e5b38f176.jpg</image>
   </programme>
   <programme start="20261205063000 +0000" stop="20261205070000 +0000" channel="France24.fr@Spanish">
     <title lang="es">News</title>
@@ -40910,10 +40773,6 @@
     <category lang="fr">Magazine d'information</category>
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/6/1/15193162.jpg" />
     <image>http://static-cdn.tv.sfr.net/data/img/pl/2/6/1/15193162.jpg</image>
-  </programme>
-  <programme start="20261205062400 +0000" stop="20261205062900 +0000" channel="JeemTV.qa@SD">
-    <title lang="en">Ahoy Pirates - Blowfish Puzzle</title>
-    <category lang="en">Kids</category>
   </programme>
   <programme start="20261205062900 +0000" stop="20261205063400 +0000" channel="JeemTV.qa@SD">
     <title lang="en">LaLe Ki LoLu - Winter China</title>
@@ -44907,13 +44766,6 @@
     <episode-num system="onscreen">S01E09</episode-num>
     <image>https://shahid.mbc.net/mediaObject/35748d6d-3652-4855-8c69-0a9f84cb786d</image>
   </programme>
-  <programme start="20261205050000 +0000" stop="20261205063000 +0000" channel="MBC2.ae@SD">
-    <title lang="en">Trolls World Tour</title>
-    <desc lang="en">When the kingdom is invaded by Rock Trolls, Queen Poppy and Branch embark on an epic quest to find the harmony that will save them all.</desc>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Fantasy</category>
-  </programme>
   <programme start="20261205063000 +0000" stop="20261205081800 +0000" channel="MBC2.ae@SD">
     <title lang="en">Hunter Killer</title>
     <desc lang="en">An American submarine captain is on the hunt for a U.S. sub in distress when he uncovers a secret Russian coup threatening to dismantle the world order.</desc>
@@ -45184,16 +45036,6 @@
     <category lang="en">Infotainment</category>
     <episode-num system="xmltv_ns">5.50.0/1</episode-num>
     <episode-num system="onscreen">S06E51</episode-num>
-  </programme>
-  <programme start="20261205062200 +0000" stop="20261205063000 +0000" channel="MBC3.ae@SD">
-    <title lang="fr">Pocoyo Season 3 Episode 44</title>
-    <desc lang="fr">Plonge dans l'univers infini de Pocoyo, le curieux petit garçon en bleu ! Accompagné de ses amis Pato, Elly, Loula et Sleep Bird, il va chaque jour embarquer pour un voyage passionnant.</desc>
-    <category lang="fr">Comédie</category>
-    <category lang="fr">Animation</category>
-    <category lang="fr">Famille</category>
-    <episode-num system="xmltv_ns">2.43.0/1</episode-num>
-    <episode-num system="onscreen">S03E44</episode-num>
-    <image>https://shahid.mbc.net/mediaObject/994c52e1-8ae9-4999-b69c-0ee10d8f5af6</image>
   </programme>
   <programme start="20261205063000 +0000" stop="20261205063800 +0000" channel="MBC3.ae@SD">
     <title lang="fr">Hey Duggee</title>
@@ -46690,16 +46532,6 @@
     <episode-num system="xmltv_ns">0.0.0/1</episode-num>
     <episode-num system="onscreen">S01E01</episode-num>
     <image>https://shahid.mbc.net/mediaObject/fcf95655-fbe9-4b1a-93a7-b58eeabdbe56</image>
-  </programme>
-  <programme start="20261205061500 +0000" stop="20261205063000 +0000" channel="MBC3USA.us@SD">
-    <title lang="en">Supertrons Season 2 Episode 5</title>
-    <desc lang="en">When Earth is attacked by huge monsters, Kang Chan summons the T-Rex and four other dinosaurs from 65 million years ago, and together they battle the powerful monsters one by one.</desc>
-    <category lang="en">Sci-Fi</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Action</category>
-    <episode-num system="xmltv_ns">1.4.0/1</episode-num>
-    <episode-num system="onscreen">S02E05</episode-num>
-    <image>https://shahid.mbc.net/mediaObject/968f905a-9589-4f34-8410-0338488fef84</image>
   </programme>
   <programme start="20261205063000 +0000" stop="20261205065000 +0000" channel="MBC3USA.us@SD">
     <title lang="en">Iyanu Season 1 Episode 1</title>
@@ -49628,9 +49460,6 @@
     <episode-num system="xmltv_ns">0.7.0/1</episode-num>
     <episode-num system="onscreen">S01E08</episode-num>
     <image>https://shahid.mbc.net/mediaObject/2021/Amr/Ramadan-Program/untitled/jun-2/Souwlou-Dmouii-thumbnailnew_en0/original/Souwlou-Dmouii-thumbnailnew_en0.jpg</image>
-  </programme>
-  <programme start="20261205062400 +0000" stop="20261205063000 +0000" channel="MBCAction.ae@SD">
-    <title lang="fr">Le Guide TV n'es pas disponible</title>
   </programme>
   <programme start="20261205063000 +0000" stop="20261205065400 +0000" channel="MBCAction.ae@SD">
     <title lang="fr">Sword Of The Demon Hunter: Kijin Gentosho Season 1 Episode 7</title>
@@ -53110,15 +52939,6 @@
     <episode-num system="onscreen">S01E41</episode-num>
     <image>https://shahid.mbc.net/mediaObject/29089947-b41e-4df4-8bfc-08f1ab9b9cf5</image>
   </programme>
-  <programme start="20261205043500 +0000" stop="20261205063000 +0000" channel="MBCMax.ae@SD">
-    <title lang="ar">A Simple Favor</title>
-    <desc lang="ar">تسعى ستيفاني، مدونة فيديو محوره الأم، إلى كشف الحقيقة وراء اختفاء صديقتها الحميمة إميلي المفاجئ، وفي الوقت نفسه تنفيذ الخدمة البسيطة التي طلبتها منها. وينضم إليها في مسعاها شون، زوج إميلي، حيث بانتظارهما حقائق صادمة.</desc>
-    <category lang="ar">كوميدي</category>
-    <category lang="ar">أجنبي</category>
-    <category lang="ar">جريمة</category>
-    <category lang="ar">غموض</category>
-    <image>https://shahid.mbc.net/mediaObject/88080f99-3892-4c3f-b531-d93fcd4aac38</image>
-  </programme>
   <programme start="20261205063000 +0000" stop="20261205081300 +0000" channel="MBCMax.ae@SD">
     <title lang="ar">مس كونجينياليتي 2: آرمد آند فابيولاس</title>
     <desc lang="ar">بعد فترة قصيرة من نجاح عميلة مكتب التحقيقات الفيدرالي في القبض على المجرم الذي هدد ملكة جمال الولايات المتحدة أثناء عملها متخفية كمتسابقة، ها هي ذي تعود مرة ثانية محاولة إنقاذ أصدقائها المتسابقين من مختطفيهم في لاس فيجاس.</desc>
@@ -53434,9 +53254,6 @@
     <category lang="ar">ترفيه</category>
     <category lang="ar">موسيقى</category>
     <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-PR1269691599/763986c5baa32020058e1a45b46ce336.jpg</image>
-  </programme>
-  <programme start="20261205061500 +0000" stop="20261205063000 +0000" channel="MBCPersia.ae@SD">
-    <title lang="fr">Le Guide TV n'es pas disponible</title>
   </programme>
   <programme start="20261205063000 +0000" stop="20261205064500 +0000" channel="MBCPersia.ae@SD">
     <title lang="fr">Edmond And Lucy Season 1 Episode 13</title>
@@ -54012,9 +53829,6 @@
     <category lang="fr">US</category>
     <category lang="fr">Mystère</category>
     <image>https://shahid.mbc.net/mediaObject/3dd69a43-2852-40a9-bf26-2bd70639521d</image>
-  </programme>
-  <programme start="20261205061400 +0000" stop="20261205063000 +0000" channel="MBCPlusDrama.sa@SD">
-    <title lang="fr">Le Guide TV n'es pas disponible</title>
   </programme>
   <programme start="20261205063000 +0000" stop="20261205073500 +0000" channel="MBCPlusDrama.sa@SD">
     <title lang="fr">Shajar Al Hoor Season 3 Episode 71</title>
@@ -55045,10 +54859,6 @@
     <category lang="fr">Programme indéterminé</category>
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/5/8/15186851.jpg" />
     <image>http://static-cdn.tv.sfr.net/data/img/pl/1/5/8/15186851.jpg</image>
-  </programme>
-  <programme start="20261205062000 +0000" stop="20261205063000 +0000" channel="MTA1World.uk@HD">
-    <title lang="en">Qaseedah</title>
-    <desc lang="en">'Ya Qalbi'. An Arabic poem written by the Promised Messiah (as).</desc>
   </programme>
   <programme start="20261205063000 +0000" stop="20261205072000 +0000" channel="MTA1World.uk@HD">
     <title lang="en">Huzoor's Jalsa Salana Address</title>
@@ -57798,15 +57608,6 @@
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/3/2/15178239.jpg" />
     <image>http://static-cdn.tv.sfr.net/data/img/pl/9/3/2/15178239.jpg</image>
   </programme>
-  <programme start="20261205061000 +0000" stop="20261205063000 +0000" channel="NickJrArabia.ae@SD">
-    <title lang="ar">رابل آند كرو</title>
-    <sub-title lang="ar">ذا كرو بيلدس اي تراين ستاتشن</sub-title>
-    <desc lang="ar">يقوم فريق رابل اند كرو ببناء أول محطة قطار في Builder Cove في الوقت المناسب للترحيب ببقرة المزارع Zoe الجديدة مورين // تنتقل نجمة البوب ​​Sierra Sparkle إلى Builder Cove! ولكن عندما تخطط الجراء لاستقبال مفاجئ، يضع سبيد مايستر خطة خاصة به.</desc>
-    <category lang="ar">عائلي</category>
-    <episode-num system="xmltv_ns">1.1.0/1</episode-num>
-    <episode-num system="onscreen">S02E02</episode-num>
-    <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-SN20148/7f154b25ce2a95152b6427f3d106c947.jpg</image>
-  </programme>
   <programme start="20261205063000 +0000" stop="20261205065500 +0000" channel="NickJrArabia.ae@SD">
     <title lang="ar">بو باترول</title>
     <sub-title lang="ar">بو باترول</sub-title>
@@ -60301,15 +60102,6 @@
     <episode-num system="onscreen">S01E04</episode-num>
     <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-PR1604001688/de6b455bed128249e90c429af4e3046d.jpg</image>
   </programme>
-  <programme start="20261205060500 +0000" stop="20261205063000 +0000" channel="NicktoonsArabia.ae@SD">
-    <title lang="ar">كامب كورال سبونجبوبس أندر ييرز</title>
-    <sub-title lang="ar">ذا تريجر اوف كامب كورال/ كامبر غراي</sub-title>
-    <desc lang="ar">يجد سبونجبوب وباتريك كنزًا مدفونًا في المعسكر، لكن السيد كرابس يصبح يائسًا للحصول على الكنز. سبونجبوب يتنكر كـ غاري في صورة عربة جديدة لإبقائه في مأمن من السيدة باف.</desc>
-    <category lang="ar">عائلي</category>
-    <episode-num system="xmltv_ns">0.4.0/1</episode-num>
-    <episode-num system="onscreen">S01E05</episode-num>
-    <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-PR2083081109/ead7ec07b9b90e2b3431c0f63381e9ac.jpg</image>
-  </programme>
   <programme start="20261205063000 +0000" stop="20261205065000 +0000" channel="NicktoonsArabia.ae@SD">
     <title lang="ar">ذا باتريك ستار شو</title>
     <sub-title lang="ar">ذا ستيري أواردز/ بيوربسغيفينغ</sub-title>
@@ -62796,15 +62588,6 @@
     <category lang="ar">خيال علمي</category>
     <category lang="ar">أكشن</category>
     <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-PR368450/8be03f38c14406899572b10788e3f235.jpg</image>
-  </programme>
-  <programme start="20261205060600 +0000" stop="20261205062900 +0000" channel="OSNMoviesHollywood.ae@SD">
-    <title lang="ar">كيتشن بوس</title>
-    <sub-title lang="ar">ماذارز داي</sub-title>
-    <desc lang="ar">يقدم بادي للنساء في حياته وجبة من مأكولاتهن المفضلة، بما في ذلك لحم الضأن المغطى بالبقسماط، والبازلاء بالنعناع مع البروسسيوتو، والكابيليني مع صلصة الورد والسلطعون.</desc>
-    <category lang="ar">أسلوب حياة</category>
-    <episode-num system="xmltv_ns">1.20.0/1</episode-num>
-    <episode-num system="onscreen">S02E21</episode-num>
-    <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-SR1237923810/c7ac15564c233ea85e94c18da5d6a777.jpg</image>
   </programme>
   <programme start="20261205062900 +0000" stop="20261205080300 +0000" channel="OSNMoviesHollywood.ae@SD">
     <title lang="ar">90 داي فيانسيه</title>
@@ -66838,12 +66621,6 @@
   <programme start="20261206193000 +0000" stop="20261206203000 +0000" channel="OmanTVMubashir.om">
     <title lang="ar">نظر عيني - الحلقة 25</title>
   </programme>
-  <programme start="20261205050000 +0000" stop="20261205063000 +0000" channel="OnDrama.eg@SD">
-    <title lang="ar">الأميرة: ضل حيطة</title>
-    <desc lang="ar">تنقلب حياة (زينب) بشكل مفاجئ بعد زواجها، حيث تنشأ العديد من الخلافات مع زوجها الذي يحاول السيطرة عليها وتسيير حياتها بطريقته الخاصة، لكنها ترفض ذلك الوضع، وتكتشف بعدها خيانته لها مع صديقتها المقربة، ويتطور الصراع بينهما ليشمل أفرادًا من عائلتهما وأصدقائهما.</desc>
-    <category lang="ar">مسلسل</category>
-    <image>https://media0110.elcinema.com/uploads/_150x200_673078324d573d27b2a524d4c987ebb5e00b0d936fc7994d04635149aa1a4c8e.jpg</image>
-  </programme>
   <programme start="20261205063000 +0000" stop="20261205070000 +0000" channel="OnDrama.eg@SD">
     <title lang="ar">ملف سري</title>
     <desc lang="ar">عندما يوكل إلى القاضي يحيى عز الدين مهمة محاكمة عائلة المالكي الثرية بتهمة الفساد، يدفعه سعيه لتحقيق العدالة لخوض مغامرة خطيرة.</desc>
@@ -66951,15 +66728,6 @@
   </programme>
   <programme start="20261206000000 +0000" stop="20261206235959 +0000" channel="PanoramaFM.sa@SD">
     <title lang="ar">جدول البرامج غير متاح</title>
-  </programme>
-  <programme start="20261205060000 +0000" stop="20261205063000 +0000" channel="RT.ru@SD">
-    <title lang="ar">هيدلاين نيوز</title>
-    <sub-title lang="ar">هيدلاين نيوز</sub-title>
-    <desc lang="ar">آخر الأخبار</desc>
-    <category lang="ar">أخبار</category>
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-SR497563765/bc13228ea449d0fa999ead1017298d54.jpg</image>
   </programme>
   <programme start="20261205063000 +0000" stop="20261205070000 +0000" channel="RT.ru@SD">
     <title lang="ar">فيلم وثائقي</title>
@@ -67707,12 +67475,6 @@
     <episode-num system="xmltv_ns">0.0.0/1</episode-num>
     <episode-num system="onscreen">S01E01</episode-num>
     <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-PR538078420/4e6c488f4b3d22389a8afff7a4bbefd1.jpg</image>
-  </programme>
-  <programme start="20261205060000 +0000" stop="20261205063200 +0000" channel="RTArabic.ru@SD">
-    <title lang="ar">الأخبار</title>
-    <desc lang="ar">برنامج اقتصادي يتضمن فقرات حول قضايا الطاقة، بما في ذلك النفط والغاز ومصادر الطاقة المتجددة.</desc>
-    <category lang="ar">أخبار</category>
-    <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-PR1685680955/5d889ee963cc31c16a53318b87b10c58.jpg</image>
   </programme>
   <programme start="20261205063200 +0000" stop="20261205064000 +0000" channel="RTArabic.ru@SD">
     <title lang="ar">كلاشنيكوفا: أسرار السلاح الروسي</title>
@@ -71738,15 +71500,6 @@
     <language lang="ar">عربي</language>
     <image>https://s3.eu-central-1.amazonaws.com/rotana.website/spider_storage/1398X1000/1795968256.webp</image>
   </programme>
-  <programme start="20261205060000 +0000" stop="20261205063000 +0000" channel="RotanaKhalijia.sa@SD">
-    <title lang="ar">واحة الاعرابي</title>
-    <desc lang="ar">يعيش مجموعة من الأعراب تحت سيطرة الحكم العثماني، ويسلط المسلسل الضوء على التحديات والمصاعب التي يتعرضون لها، من صراع معقد بينهم وبين المحتلين في حقبة زمنية غنية بالأحداث تتراوح بين القرن الثامن عشر والقرن التاسع عشر.</desc>
-    <date>20250101</date>
-    <category lang="ar">مسلسلات</category>
-    <language lang="ar">عربي</language>
-    <country lang="ar">الكويت</country>
-    <image>https://s3.eu-central-1.amazonaws.com/rotana.website/spider_storage/1398X1000/1740667853.webp</image>
-  </programme>
   <programme start="20261205063000 +0000" stop="20261205070000 +0000" channel="RotanaKhalijia.sa@SD">
     <title lang="ar">واحة الاعرابي</title>
     <desc lang="ar">يعيش مجموعة من الأعراب تحت سيطرة الحكم العثماني، ويسلط المسلسل الضوء على التحديات والمصاعب التي يتعرضون لها، من صراع معقد بينهم وبين المحتلين في حقبة زمنية غنية بالأحداث تتراوح بين القرن الثامن عشر والقرن التاسع عشر.</desc>
@@ -73576,11 +73329,6 @@
     <desc lang="ar">تختص هذه الفقرة بعرض طريقة تحضير العصائر المختلفة.</desc>
     <image>https://img.roya.tv/imagechanger/Size03Q40R169/storage/app/public/images/programs/432/ipcbHDMKYJ9hZRv.jpg</image>
   </programme>
-  <programme start="20261205054000 +0000" stop="20261205063000 +0000" channel="RoyaNews.jo@SD">
-    <title lang="ar">حكي سياسي - الموسم الثالث</title>
-    <desc lang="ar">برنامج حواري سياسي يناقش أبرز القضايا والأحداث على الساحة العالمية، من خلال استضافة خبراء ومحللين لتقديم رؤى مختلفة وتحليل عميق يساعد المشاهد على فهم ما يجري من حوله بشكل أوضح وبأسلوب مبسط وجذاب.</desc>
-    <image>https://img.roya.tv/imagechanger/Size03Q40R169/storage/app/public/images/programs/2121/41eNLFznP1mE3aQ.webp</image>
-  </programme>
   <programme start="20261205063000 +0000" stop="20261205064000 +0000" channel="RoyaNews.jo@SD">
     <title lang="ar">موجز الأخبار</title>
     <desc lang="ar">أبرز الأحداث المحلية والعربية والعالمية تتابعونها في موجز إخباري على مدار الساعة.</desc>
@@ -74481,13 +74229,6 @@
     <desc lang="it">Sky News Arabia</desc>
     <icon src="https://images.metadata.sky.com/pd-image/2de9891f-0f13-4023-b5a0-10dcf40d63a1/16-9/640" />
     <image>https://images.metadata.sky.com/pd-image/2de9891f-0f13-4023-b5a0-10dcf40d63a1/16-9/640</image>
-  </programme>
-  <programme start="20261205060000 +0000" stop="20261205063000 +0000" channel="SkyNewsArabia.ae@SD">
-    <title lang="tr">News</title>
-    <desc lang="tr">All the day's news from Sky News Arabia's correspondents across the Arab world and around the globe.</desc>
-    <category lang="tr">Haber</category>
-    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261203/0/100724297264e87fbbce.jpg" />
-    <image>https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261203/47/100724297263e87fbbce.jpg</image>
   </programme>
   <programme start="20261205063000 +0000" stop="20261205070000 +0000" channel="SkyNewsArabia.ae@SD">
     <title lang="tr">Alam Al Taqa</title>
@@ -75997,13 +75738,6 @@
     <episode-num system="xmltv_ns">4.1.0/1</episode-num>
     <episode-num system="onscreen">S05E02</episode-num>
   </programme>
-  <programme start="20261205060000 +0000" stop="20261205063000 +0000" channel="TRTArabi.tr@SD">
-    <title lang="tr">News</title>
-    <desc lang="tr">TRT Arabi not only brings you the latest from around the globe as it happens but goes deep and beyond to reveal the truth.</desc>
-    <category lang="tr">Haber</category>
-    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202611/20261129/36/220426351090e8800bd0.jpg" />
-    <image>https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202611/20261129/28/220426351089e8800bd0.jpg</image>
-  </programme>
   <programme start="20261205063000 +0000" stop="20261205070000 +0000" channel="TRTArabi.tr@SD">
     <title lang="tr">Fil Iqtisad</title>
     <desc lang="tr">A specialized Arabic language business show tackling economic, business and financial news and issues in Türkiye and the MENA region.</desc>
@@ -77204,10 +76938,6 @@
     <category lang="en">Series - Normal</category>
     <image>https://media0110.elcinema.com/uploads/_150x200_905d84613b1a83be3f8e1ef34984f502dc70f4433b7727e0f2425c18539c3abb.jpg</image>
   </programme>
-  <programme start="20261205060000 +0000" stop="20261205063000 +0000" channel="UTV.iq@SD">
-    <title lang="en">أخبار</title>
-    <image>https://media0110.elcinema.com/blank_photos/150x200.jpg</image>
-  </programme>
   <programme start="20261205063000 +0000" stop="20261205070000 +0000" channel="UTV.iq@SD">
     <title lang="en">برنامج تريندينغ</title>
     <image>https://media0110.elcinema.com/blank_photos/150x200.jpg</image>
@@ -77736,12 +77466,6 @@
     <category lang="en">Entertainment</category>
     <image>https://akamaividz2.zee5.com/image/upload/resources/0-10-CHN-000050089-20261206234500/list/ZeeAlwanHDMakanakfelQalbHwaAlqalbKoloS082126360f9b3b17ac89a4cbdbc1d0834fbe29afe.jpg</image>
   </programme>
-  <programme start="20261205060000 +0000" stop="20261205063000 +0000" channel="ZeeAlwan.ae@SD">
-    <title lang="en">Hayat Qalbi S08</title>
-    <desc lang="en">Hayat Qalbi S08</desc>
-    <category lang="en">Entertainment</category>
-    <image>https://akamaividz2.zee5.com/image/upload/resources/0-10-CHN-000050064-20261205113000/list/ZeeAlwanHayatQalbiS0820823362092b8c069a846a28919e3b3fae5a8c5.jpg</image>
-  </programme>
   <programme start="20261205063000 +0000" stop="20261205070000 +0000" channel="ZeeAlwan.ae@SD">
     <title lang="en">Hayat Qalbi S08</title>
     <desc lang="en">Hayat Qalbi S08</desc>
@@ -78131,12 +77855,6 @@
     <desc lang="en">Lunch Box</desc>
     <category lang="en">Entertainment</category>
     <image>https://akamaividz2.zee5.com/image/upload/resources/0-10-CHN-000050064-20261206233000/list/ZeeAlwanLunchBox2160678a8cbeac38ef04690beb375dfeebee7b1.jpg</image>
-  </programme>
-  <programme start="20261205060000 +0000" stop="20261205063000 +0000" channel="ZeeTVMiddleEast.ae@SD">
-    <title lang="en">Shubh Shagun Shehnaiyan</title>
-    <desc lang="en">While a Lucknow mother tries to get her four daughters married, strong-willed Amulya protects her family's pride - sparking instant drama when she meets rich businessman Vedant, who hates marriage.</desc>
-    <category lang="en">Entertainment</category>
-    <image>https://akamaividz2.zee5.com/image/upload/resources/0-10-CHN-000050070-20261205113000/list/ZEETVMEShubhShagunShehnaiyan2176043e71d2266d17849d990b23aa6d2bbe757.jpg</image>
   </programme>
   <programme start="20261205063000 +0000" stop="20261205070000 +0000" channel="ZeeTVMiddleEast.ae@SD">
     <title lang="en">Shubh Shagun Shehnaiyan</title>
@@ -78715,13 +78433,6 @@
   <programme start="20261205190000 +0000" stop="20261205200000 +0000" channel="beINSeries1.qa@SD">
     <title lang="ar">E5 | S1 الأخت الأخرى من عائلة بينيت</title>
     <category lang="ar">مسلسلات</category>
-  </programme>
-  <programme start="20261205033000 +0000" stop="20261205063000 +0000" channel="beINSports.qa@Canada">
-    <title lang="en">ONE Friday Fights 180</title>
-    <desc lang="en">Two dozen athletes compete for a $100,000 contract and a spot on ONE Championship's global roster.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Martial Arts</category>
-    <image>https://cdn.tvpassport.com/image/show/960x540/v2/p34586803_b_v8_ab.jpg</image>
   </programme>
   <programme start="20261205063000 +0000" stop="20261205073000 +0000" channel="beINSports.qa@Canada">
     <title lang="en">ONE Vault</title>
@@ -79603,11 +79314,6 @@
   <programme start="20261207011500 +0000" stop="20261207041500 +0000" channel="beINSports1.qa@France">
     <title lang="fr">Football américain : NFL - Pittsburgh Steelers / Houston Texans</title>
   </programme>
-  <programme start="20261205060000 +0000" stop="20261205063000 +0000" channel="beINSports1.qa@HongKong">
-    <title lang="zh">2026 FIA 二級方程式錦標賽 - 排位賽 第14集 -阿布扎比亞斯島賽道</title>
-    <category lang="zh">Sports</category>
-    <category lang="zh">Motorsports/Match</category>
-  </programme>
   <programme start="20261205063000 +0000" stop="20261205073000 +0000" channel="beINSports1.qa@HongKong">
     <title lang="zh">2026 世界一級方程式錦標賽 - 練習賽 第58集 -阿布扎比站 - 練習賽 1</title>
     <category lang="zh">Sports</category>
@@ -80179,10 +79885,6 @@
   <programme start="20261207023500 +0000" stop="20261207042000 +0000" channel="beINSports1.qa@Malaysia">
     <title lang="en">Castellon vs Almeria</title>
     <desc lang="en">Extensive coverage from LaLiga 2</desc>
-  </programme>
-  <programme start="20261205060000 +0000" stop="20261205063000 +0000" channel="beINSports2.qa@Australia">
-    <title lang="en">Barcelona vs Villarreal - 2023/24</title>
-    <desc lang="en">Relive the best and memorable LaLiga matches over the years in this series of classics.Relive the best and memorable LaLiga matches over the years in this series of classics.</desc>
   </programme>
   <programme start="20261205063000 +0000" stop="20261205070000 +0000" channel="beINSports2.qa@Australia">
     <title lang="en">Girona vs Atletico Madrid - 2023/24</title>
@@ -83184,10 +82886,6 @@
   <programme start="20261207002500 +0000" stop="20261207040000 +0000" channel="beINSportsMax6.qa@France">
     <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
   </programme>
-  <programme start="20261205033000 +0000" stop="20261205063000 +0000" channel="beINSportsMax6.qa@MENA">
-    <title lang="ar">ديربي الكويت</title>
-    <category lang="ar">الرياضة العام</category>
-  </programme>
   <programme start="20261205060000 +0000" stop="20261205083000 +0000" channel="beINSportsMax6.qa@MENA">
     <title lang="ar">دوري الدرجة الثانية القطري</title>
     <category lang="ar">الرياضة العام</category>
@@ -83421,10 +83119,6 @@
   </programme>
   <programme start="20261207000000 +0000" stop="20261207040000 +0000" channel="beINSportsMax9.qa@France">
     <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
-  </programme>
-  <programme start="20261205060000 +0000" stop="20261205063000 +0000" channel="beINSportsNews.qa@SD">
-    <title lang="en">News Bulletin</title>
-    <desc lang="en">Latest news from the beIn SPORTS News room, previewing and reviewing developments and scores with contribution from around the world from beIN's reporters.</desc>
   </programme>
   <programme start="20261205063000 +0000" stop="20261205070000 +0000" channel="beINSportsNews.qa@SD">
     <title lang="en">Ligue 1 Show - 2026/2027</title>
@@ -84730,4 +84424,4 @@
     <category lang="en">Series - Normal</category>
     <image>https://media0110.elcinema.com/uploads/_150x200_74a856e7921fb38e12d39bc2d19d9c5b08fe7d4760532175e91b30eedf17c817.jpg</image>
   </programme>
-<programme channel="AlAnbarTV.iq@SD" start="20261205160000 +0000"><title lang="ar">الهيبة 2</title></programme><programme channel="AlAnbarTV.iq@SD" start="20261205200000 +0000"><title lang="ar">الاختيار 2</title></programme><programme channel="AlAnbarTV.iq@SD" start="20261206060000 +0000"><title lang="ar">الاختيار 2</title></programme><programme channel="AlAnbarTV.iq@SD" start="20261206160000 +0000"><title lang="ar">الهيبة 2</title></programme><programme channel="AlAnbarTV.iq@SD" start="20261206200000 +0000"><title lang="ar">الاختيار 2</title></programme><programme channel="AlAnbarTV.iq@SD" start="20261207060000 +0000"><title lang="ar">الاختيار 2</title></programme><programme channel="AlAnbarTV.iq@SD" start="20261207160000 +0000"><title lang="ar">الهيبة 2</title></programme><programme channel="AlAnbarTV.iq@SD" start="20261207200000 +0000"><title lang="ar">الاختيار 2</title></programme><programme channel="AlAnbarTV.iq@SD" start="20261208060000 +0000"><title lang="ar">الاختيار 2</title></programme><programme channel="AlAnbarTV.iq@SD" start="20261208160000 +0000"><title lang="ar">الهيبة 2</title></programme><programme channel="AlAnbarTV.iq@SD" start="20261208200000 +0000"><title lang="ar">الاختيار 2</title></programme><programme channel="AlIraqiya.iq@SD" start="20261205090000 +0000"><title lang="ar">ضوء أسود</title></programme><programme channel="AlIraqiya.iq@SD" start="20261205190000 +0000"><title lang="ar">ضوء أسود</title></programme><programme channel="AlIraqiya.iq@SD" start="20261206090000 +0000"><title lang="ar">ضوء أسود</title></programme><programme channel="AlIraqiya.iq@SD" start="20261206190000 +0000"><title lang="ar">ضوء أسود</title></programme><programme channel="AlIraqiya.iq@SD" start="20261207090000 +0000"><title lang="ar">ضوء أسود</title></programme><programme channel="AlIraqiya.iq@SD" start="20261207190000 +0000"><title lang="ar">ضوء أسود</title></programme><programme channel="AlIraqiya.iq@SD" start="20261208090000 +0000"><title lang="ar">ضوء أسود</title></programme><programme channel="AlIraqiya.iq@SD" start="20261208190000 +0000"><title lang="ar">ضوء أسود</title></programme><programme channel="AlSharqiya.iq@SD" start="20261205063000 +0000"><title lang="ar">دنيا تانية</title></programme><programme channel="AlSharqiya.iq@SD" start="20261205071000 +0000"><title lang="ar">الكندوش 2</title></programme><programme channel="AlSharqiya.iq@SD" start="20261205091000 +0000"><title lang="ar">كمامات وطن</title></programme><programme channel="AlSharqiya.iq@SD" start="20261205121000 +0000"><title lang="ar">الكندوش 2</title></programme><programme channel="AlSharqiya.iq@SD" start="20261205131000 +0000"><title lang="ar">كمامات وطن</title></programme><programme channel="AlSharqiya.iq@SD" start="20261205140500 +0000"><title lang="ar">دنيا تانية</title></programme><programme channel="AlSharqiya.iq@SD" start="20261205233000 +0000"><title lang="ar">دنيا تانية</title></programme><programme channel="AlSharqiya.iq@SD" start="20261206001000 +0000"><title lang="ar">الكندوش 2</title></programme><programme channel="AlSharqiya.iq@SD" start="20261206063000 +0000"><title lang="ar">دنيا تانية</title></programme><programme channel="AlSharqiya.iq@SD" start="20261206071000 +0000"><title lang="ar">الكندوش 2</title></programme><programme channel="AlSharqiya.iq@SD" start="20261206091000 +0000"><title lang="ar">كمامات وطن</title></programme><programme channel="AlSharqiya.iq@SD" start="20261206121000 +0000"><title lang="ar">الكندوش 2</title></programme><programme channel="AlSharqiya.iq@SD" start="20261206131000 +0000"><title lang="ar">كمامات وطن</title></programme><programme channel="AlSharqiya.iq@SD" start="20261206140500 +0000"><title lang="ar">دنيا تانية</title></programme><programme channel="AlSharqiya.iq@SD" start="20261206233000 +0000"><title lang="ar">دنيا تانية</title></programme><programme channel="AlSharqiya.iq@SD" start="20261207001000 +0000"><title lang="ar">الكندوش 2</title></programme><programme channel="AlSharqiya.iq@SD" start="20261207063000 +0000"><title lang="ar">دنيا تانية</title></programme><programme channel="AlSharqiya.iq@SD" start="20261207071000 +0000"><title lang="ar">الكندوش 2</title></programme><programme channel="AlSharqiya.iq@SD" start="20261207091000 +0000"><title lang="ar">كمامات وطن</title></programme><programme channel="AlSharqiya.iq@SD" start="20261207121000 +0000"><title lang="ar">الكندوش 2</title></programme><programme channel="AlSharqiya.iq@SD" start="20261207131000 +0000"><title lang="ar">كمامات وطن</title></programme><programme channel="AlSharqiya.iq@SD" start="20261207140500 +0000"><title lang="ar">دنيا تانية</title></programme><programme channel="AlSharqiya.iq@SD" start="20261207233000 +0000"><title lang="ar">دنيا تانية</title></programme><programme channel="AlSharqiya.iq@SD" start="20261208001000 +0000"><title lang="ar">الكندوش 2</title></programme><programme channel="AlSharqiya.iq@SD" start="20261208063000 +0000"><title lang="ar">دنيا تانية</title></programme><programme channel="AlSharqiya.iq@SD" start="20261208071000 +0000"><title lang="ar">الكندوش 2</title></programme><programme channel="AlSharqiya.iq@SD" start="20261208091000 +0000"><title lang="ar">كمامات وطن</title></programme><programme channel="AlSharqiya.iq@SD" start="20261208121000 +0000"><title lang="ar">الكندوش 2</title></programme><programme channel="AlSharqiya.iq@SD" start="20261208131000 +0000"><title lang="ar">كمامات وطن</title></programme><programme channel="AlSharqiya.iq@SD" start="20261208140500 +0000"><title lang="ar">دنيا تانية</title></programme><programme channel="CBCDrama.eg@SD" start="20261206000000 +0000"><title lang="ar">أنا شهيرة أنا الخائن</title></programme><programme channel="CBCDrama.eg@SD" start="20261206050000 +0000"><title lang="ar">أنا شهيرة أنا الخائن</title></programme><programme channel="CBCDrama.eg@SD" start="20261206120000 +0000"><title lang="ar">أنا شهيرة أنا الخائن</title></programme><programme channel="CBCDrama.eg@SD" start="20261206150000 +0000"><title lang="ar">أنا شهيرة أنا الخائن</title></programme><programme channel="CBCDrama.eg@SD" start="20261207000000 +0000"><title lang="ar">أنا شهيرة أنا الخائن</title></programme><programme channel="CBCDrama.eg@SD" start="20261207050000 +0000"><title lang="ar">أنا شهيرة أنا الخائن</title></programme><programme channel="CBCDrama.eg@SD" start="20261207120000 +0000"><title lang="ar">أنا شهيرة أنا الخائن</title></programme><programme channel="CBCDrama.eg@SD" start="20261207150000 +0000"><title lang="ar">أنا شهيرة أنا الخائن</title></programme><programme channel="CBCDrama.eg@SD" start="20261208000000 +0000"><title lang="ar">أنا شهيرة أنا الخائن</title></programme><programme channel="CBCDrama.eg@SD" start="20261208050000 +0000"><title lang="ar">أنا شهيرة أنا الخائن</title></programme><programme channel="CBCDrama.eg@SD" start="20261208120000 +0000"><title lang="ar">أنا شهيرة أنا الخائن</title></programme><programme channel="CBCDrama.eg@SD" start="20261208150000 +0000"><title lang="ar">أنا شهيرة أنا الخائن</title></programme><programme channel="DMC.eg@SD" start="20261207030000 +0000"><title lang="ar">نجيب زاهي زركش</title></programme><programme channel="DMC.eg@SD" start="20261207140000 +0000"><title lang="ar">نجيب زاهي زركش</title></programme><programme channel="DMC.eg@SD" start="20261208030000 +0000"><title lang="ar">نجيب زاهي زركش</title></programme><programme channel="DMC.eg@SD" start="20261208140000 +0000"><title lang="ar">نجيب زاهي زركش</title></programme><programme channel="DMCDrama.eg@SD" start="20261207030000 +0000"><title lang="ar">عم حمزة</title></programme><programme channel="DMCDrama.eg@SD" start="20261207080000 +0000"><title lang="ar">عم حمزة</title></programme><programme channel="DMCDrama.eg@SD" start="20261207160000 +0000"><title lang="ar">عم حمزة</title></programme><programme channel="DMCDrama.eg@SD" start="20261207231500 +0000"><title lang="ar">عم حمزة</title></programme><programme channel="DMCDrama.eg@SD" start="20261208030000 +0000"><title lang="ar">عم حمزة</title></programme><programme channel="DMCDrama.eg@SD" start="20261208080000 +0000"><title lang="ar">عم حمزة</title></programme><programme channel="DMCDrama.eg@SD" start="20261208160000 +0000"><title lang="ar">عم حمزة</title></programme><programme channel="JordanTV.jo@SD" start="20261206120000 +0000"><title lang="ar">حب عمري</title></programme><programme channel="JordanTV.jo@SD" start="20261206130000 +0000"><title lang="ar">صقار</title></programme><programme channel="JordanTV.jo@SD" start="20261206190000 +0000"><title lang="ar">صقار</title></programme><programme channel="JordanTV.jo@SD" start="20261206200500 +0000"><title lang="ar">حب عمري</title></programme><programme channel="JordanTV.jo@SD" start="20261206220000 +0000"><title lang="ar">صقار</title></programme><programme channel="JordanTV.jo@SD" start="20261207000000 +0000"><title lang="ar">حب عمري</title></programme><programme channel="JordanTV.jo@SD" start="20261207120000 +0000"><title lang="ar">حب عمري</title></programme><programme channel="JordanTV.jo@SD" start="20261207130000 +0000"><title lang="ar">صقار</title></programme><programme channel="JordanTV.jo@SD" start="20261207190000 +0000"><title lang="ar">صقار</title></programme><programme channel="JordanTV.jo@SD" start="20261207200500 +0000"><title lang="ar">حب عمري</title></programme><programme channel="JordanTV.jo@SD" start="20261207220000 +0000"><title lang="ar">صقار</title></programme><programme channel="JordanTV.jo@SD" start="20261208000000 +0000"><title lang="ar">حب عمري</title></programme><programme channel="JordanTV.jo@SD" start="20261208120000 +0000"><title lang="ar">حب عمري</title></programme><programme channel="JordanTV.jo@SD" start="20261208130000 +0000"><title lang="ar">صقار</title></programme><programme channel="JordanTV.jo@SD" start="20261208190000 +0000"><title lang="ar">صقار</title></programme><programme channel="JordanTV.jo@SD" start="20261208200500 +0000"><title lang="ar">حب عمري</title></programme><programme channel="LBCI.lb@SD" start="20261205150000 +0000"><title lang="ar">جوليا</title></programme><programme channel="LBCI.lb@SD" start="20261205160000 +0000"><title lang="ar">باب إدريس</title></programme><programme channel="LBCI.lb@SD" start="20261205200000 +0000"><title lang="ar">باب إدريس</title></programme><programme channel="LBCI.lb@SD" start="20261205230000 +0000"><title lang="ar">نقطة حب</title></programme><programme channel="LBCI.lb@SD" start="20261206000000 +0000"><title lang="ar">باب إدريس</title></programme><programme channel="LBCI.lb@SD" start="20261206003000 +0000"><title lang="ar">لغز الأقوياء</title></programme><programme channel="LBCI.lb@SD" start="20261206043000 +0000"><title lang="ar">جوليا</title></programme><programme channel="LBCI.lb@SD" start="20261206150000 +0000"><title lang="ar">جوليا</title></programme><programme channel="LBCI.lb@SD" start="20261206160000 +0000"><title lang="ar">باب إدريس</title></programme><programme channel="LBCI.lb@SD" start="20261206200000 +0000"><title lang="ar">باب إدريس</title></programme><programme channel="LBCI.lb@SD" start="20261206230000 +0000"><title lang="ar">نقطة حب</title></programme><programme channel="LBCI.lb@SD" start="20261207000000 +0000"><title lang="ar">باب إدريس</title></programme><programme channel="LBCI.lb@SD" start="20261207003000 +0000"><title lang="ar">لغز الأقوياء</title></programme><programme channel="LBCI.lb@SD" start="20261207043000 +0000"><title lang="ar">جوليا</title></programme><programme channel="LBCI.lb@SD" start="20261207150000 +0000"><title lang="ar">جوليا</title></programme><programme channel="LBCI.lb@SD" start="20261207160000 +0000"><title lang="ar">باب إدريس</title></programme><programme channel="LBCI.lb@SD" start="20261207200000 +0000"><title lang="ar">باب إدريس</title></programme><programme channel="LBCI.lb@SD" start="20261207230000 +0000"><title lang="ar">نقطة حب</title></programme><programme channel="LBCI.lb@SD" start="20261208000000 +0000"><title lang="ar">باب إدريس</title></programme><programme channel="LBCI.lb@SD" start="20261208003000 +0000"><title lang="ar">لغز الأقوياء</title></programme><programme channel="LBCI.lb@SD" start="20261208043000 +0000"><title lang="ar">جوليا</title></programme><programme channel="LBCI.lb@SD" start="20261208150000 +0000"><title lang="ar">جوليا</title></programme><programme channel="LBCI.lb@SD" start="20261208160000 +0000"><title lang="ar">باب إدريس</title></programme><programme channel="LBCI.lb@SD" start="20261208200000 +0000"><title lang="ar">باب إدريس</title></programme><programme channel="LTV.sy@SD" start="20261205130000 +0000"><title lang="ar">الطير</title></programme><programme channel="LTV.sy@SD" start="20261206020000 +0000"><title lang="ar">الطير</title></programme><programme channel="LTV.sy@SD" start="20261206060000 +0000"><title lang="ar">الطير</title></programme><programme channel="LTV.sy@SD" start="20261206130000 +0000"><title lang="ar">الطير</title></programme><programme channel="LTV.sy@SD" start="20261207020000 +0000"><title lang="ar">الطير</title></programme><programme channel="LTV.sy@SD" start="20261207060000 +0000"><title lang="ar">الطير</title></programme><programme channel="LTV.sy@SD" start="20261207130000 +0000"><title lang="ar">الطير</title></programme><programme channel="LTV.sy@SD" start="20261208020000 +0000"><title lang="ar">الطير</title></programme><programme channel="LTV.sy@SD" start="20261208060000 +0000"><title lang="ar">الطير</title></programme><programme channel="LTV.sy@SD" start="20261208130000 +0000"><title lang="ar">الطير</title></programme><programme channel="LibyaAlRasmia.ly@SD" start="20261205070000 +0000"><title lang="ar">الطريق الوعر</title></programme><programme channel="LibyaAlRasmia.ly@SD" start="20261205110000 +0000"><title lang="ar">باب الحارة</title></programme><programme channel="LibyaAlRasmia.ly@SD" start="20261205150000 +0000"><title lang="ar">الطريق الوعر</title></programme><programme channel="LibyaAlRasmia.ly@SD" start="20261205180000 +0000"><title lang="ar">باب الحارة</title></programme><programme channel="LibyaAlRasmia.ly@SD" start="20261206000000 +0000"><title lang="ar">الطريق الوعر</title></programme><programme channel="LibyaAlRasmia.ly@SD" start="20261206050000 +0000"><title lang="ar">باب الحارة</title></programme><programme channel="LibyaAlRasmia.ly@SD" start="20261206070000 +0000"><title lang="ar">الطريق الوعر</title></programme><programme channel="LibyaAlRasmia.ly@SD" start="20261206110000 +0000"><title lang="ar">باب الحارة</title></programme><programme channel="LibyaAlRasmia.ly@SD" start="20261206150000 +0000"><title lang="ar">الطريق الوعر</title></programme><programme channel="LibyaAlRasmia.ly@SD" start="20261206180000 +0000"><title lang="ar">باب الحارة</title></programme><programme channel="LibyaAlRasmia.ly@SD" start="20261207000000 +0000"><title lang="ar">الطريق الوعر</title></programme><programme channel="LibyaAlRasmia.ly@SD" start="20261207050000 +0000"><title lang="ar">باب الحارة</title></programme><programme channel="LibyaAlRasmia.ly@SD" start="20261207070000 +0000"><title lang="ar">الطريق الوعر</title></programme><programme channel="LibyaAlRasmia.ly@SD" start="20261207110000 +0000"><title lang="ar">باب الحارة</title></programme><programme channel="LibyaAlRasmia.ly@SD" start="20261207150000 +0000"><title lang="ar">الطريق الوعر</title></programme><programme channel="LibyaAlRasmia.ly@SD" start="20261207180000 +0000"><title lang="ar">باب الحارة</title></programme><programme channel="LibyaAlRasmia.ly@SD" start="20261208000000 +0000"><title lang="ar">الطريق الوعر</title></programme><programme channel="LibyaAlRasmia.ly@SD" start="20261208050000 +0000"><title lang="ar">باب الحارة</title></programme><programme channel="LibyaAlRasmia.ly@SD" start="20261208070000 +0000"><title lang="ar">الطريق الوعر</title></programme><programme channel="LibyaAlRasmia.ly@SD" start="20261208110000 +0000"><title lang="ar">باب الحارة</title></programme><programme channel="LibyaAlRasmia.ly@SD" start="20261208150000 +0000"><title lang="ar">الطريق الوعر</title></programme><programme channel="LibyaAlRasmia.ly@SD" start="20261208180000 +0000"><title lang="ar">باب الحارة</title></programme><programme channel="LibyaHasad.ly@SD" start="20261205080000 +0000"><title lang="ar">اليتيم</title></programme><programme channel="LibyaHasad.ly@SD" start="20261205100000 +0000"><title lang="ar">ألو جميل ألو هناء</title></programme><programme channel="LibyaHasad.ly@SD" start="20261205110000 +0000"><title lang="ar">ليالي روكسي</title></programme><programme channel="LibyaHasad.ly@SD" start="20261205160000 +0000"><title lang="ar">ألو جميل ألو هناء</title></programme><programme channel="LibyaHasad.ly@SD" start="20261205170000 +0000"><title lang="ar">ليالي روكسي</title></programme><programme channel="LibyaHasad.ly@SD" start="20261205200000 +0000"><title lang="ar">اليتيم</title></programme><programme channel="LibyaHasad.ly@SD" start="20261205230000 +0000"><title lang="ar">ألو جميل ألو هناء</title></programme><programme channel="LibyaHasad.ly@SD" start="20261205234500 +0000"><title lang="ar">ليالي روكسي</title></programme><programme channel="LibyaHasad.ly@SD" start="20261206010000 +0000"><title lang="ar">اليتيم</title></programme><programme channel="LibyaHasad.ly@SD" start="20261206080000 +0000"><title lang="ar">اليتيم</title></programme><programme channel="LibyaHasad.ly@SD" start="20261206100000 +0000"><title lang="ar">ألو جميل ألو هناء</title></programme><programme channel="LibyaHasad.ly@SD" start="20261206110000 +0000"><title lang="ar">ليالي روكسي</title></programme><programme channel="LibyaHasad.ly@SD" start="20261206160000 +0000"><title lang="ar">ألو جميل ألو هناء</title></programme><programme channel="LibyaHasad.ly@SD" start="20261206170000 +0000"><title lang="ar">ليالي روكسي</title></programme><programme channel="LibyaHasad.ly@SD" start="20261206200000 +0000"><title lang="ar">اليتيم</title></programme><programme channel="LibyaHasad.ly@SD" start="20261206230000 +0000"><title lang="ar">ألو جميل ألو هناء</title></programme><programme channel="LibyaHasad.ly@SD" start="20261206234500 +0000"><title lang="ar">ليالي روكسي</title></programme><programme channel="LibyaHasad.ly@SD" start="20261207010000 +0000"><title lang="ar">اليتيم</title></programme><programme channel="LibyaHasad.ly@SD" start="20261207080000 +0000"><title lang="ar">اليتيم</title></programme><programme channel="LibyaHasad.ly@SD" start="20261207100000 +0000"><title lang="ar">ألو جميل ألو هناء</title></programme><programme channel="LibyaHasad.ly@SD" start="20261207110000 +0000"><title lang="ar">ليالي روكسي</title></programme><programme channel="LibyaHasad.ly@SD" start="20261207160000 +0000"><title lang="ar">ألو جميل ألو هناء</title></programme><programme channel="LibyaHasad.ly@SD" start="20261207170000 +0000"><title lang="ar">ليالي روكسي</title></programme><programme channel="LibyaHasad.ly@SD" start="20261207200000 +0000"><title lang="ar">اليتيم</title></programme><programme channel="LibyaHasad.ly@SD" start="20261207230000 +0000"><title lang="ar">ألو جميل ألو هناء</title></programme><programme channel="LibyaHasad.ly@SD" start="20261207234500 +0000"><title lang="ar">ليالي روكسي</title></programme><programme channel="LibyaHasad.ly@SD" start="20261208010000 +0000"><title lang="ar">اليتيم</title></programme><programme channel="LibyaHasad.ly@SD" start="20261208080000 +0000"><title lang="ar">اليتيم</title></programme><programme channel="LibyaHasad.ly@SD" start="20261208100000 +0000"><title lang="ar">ألو جميل ألو هناء</title></programme><programme channel="LibyaHasad.ly@SD" start="20261208110000 +0000"><title lang="ar">ليالي روكسي</title></programme><programme channel="LibyaHasad.ly@SD" start="20261208160000 +0000"><title lang="ar">ألو جميل ألو هناء</title></programme><programme channel="LibyaHasad.ly@SD" start="20261208170000 +0000"><title lang="ar">ليالي روكسي</title></programme><programme channel="LibyaHasad.ly@SD" start="20261208200000 +0000"><title lang="ar">اليتيم</title></programme><programme channel="MBCDrama.ae@SD" start="20261207010000 +0000"><title lang="ar">باب الحارة 4</title></programme><programme channel="MBCDrama.ae@SD" start="20261207020000 +0000"><title lang="ar">المداح 6</title></programme><programme channel="MBCDrama.ae@SD" start="20261207040000 +0000"><title lang="ar">حكيم باشا</title></programme><programme channel="MBCDrama.ae@SD" start="20261207060000 +0000"><title lang="ar">باب الحارة 4</title></programme><programme channel="MBCDrama.ae@SD" start="20261207070000 +0000"><title lang="ar">المداح 6</title></programme><programme channel="MBCDrama.ae@SD" start="20261207090000 +0000"><title lang="ar">حكيم باشا</title></programme><programme channel="MBCDrama.ae@SD" start="20261207150000 +0000"><title lang="ar">حكيم باشا</title></programme><programme channel="MBCDrama.ae@SD" start="20261207200000 +0000"><title lang="ar">المداح 6</title></programme><programme channel="MBCDrama.ae@SD" start="20261207210000 +0000"><title lang="ar">باب الحارة 4</title></programme><programme channel="MBCDrama.ae@SD" start="20261208010000 +0000"><title lang="ar">باب الحارة 4</title></programme><programme channel="MBCDrama.ae@SD" start="20261208020000 +0000"><title lang="ar">المداح 6</title></programme><programme channel="MBCDrama.ae@SD" start="20261208040000 +0000"><title lang="ar">حكيم باشا</title></programme><programme channel="MBCDrama.ae@SD" start="20261208060000 +0000"><title lang="ar">باب الحارة 4</title></programme><programme channel="MBCDrama.ae@SD" start="20261208070000 +0000"><title lang="ar">المداح 6</title></programme><programme channel="MBCDrama.ae@SD" start="20261208090000 +0000"><title lang="ar">حكيم باشا</title></programme><programme channel="MBCDrama.ae@SD" start="20261208150000 +0000"><title lang="ar">حكيم باشا</title></programme><programme channel="MBCDrama.ae@SD" start="20261208200000 +0000"><title lang="ar">المداح 6</title></programme><programme channel="MBCMasrDrama.sa@SD" start="20261207033000 +0000"><title lang="ar">اللعبة</title></programme><programme channel="MBCMasrDrama.sa@SD" start="20261207073000 +0000"><title lang="ar">اللعبة</title></programme><programme channel="MBCMasrDrama.sa@SD" start="20261207122000 +0000"><title lang="ar">اللعبة</title></programme><programme channel="MBCMasrDrama.sa@SD" start="20261207170000 +0000"><title lang="ar">اللعبة</title></programme><programme channel="MBCMasrDrama.sa@SD" start="20261207224000 +0000"><title lang="ar">اللعبة</title></programme><programme channel="MBCMasrDrama.sa@SD" start="20261208033000 +0000"><title lang="ar">اللعبة</title></programme><programme channel="MBCMasrDrama.sa@SD" start="20261208073000 +0000"><title lang="ar">اللعبة</title></programme><programme channel="MBCMasrDrama.sa@SD" start="20261208122000 +0000"><title lang="ar">اللعبة</title></programme><programme channel="MBCMasrDrama.sa@SD" start="20261208170000 +0000"><title lang="ar">اللعبة</title></programme><programme channel="OnDrama.eg@SD" start="20261206030000 +0000"><title lang="ar">حضرة المتهم أبي</title></programme><programme channel="OnDrama.eg@SD" start="20261206070000 +0000"><title lang="ar">حضرة المتهم أبي</title></programme><programme channel="OnDrama.eg@SD" start="20261206160000 +0000"><title lang="ar">حضرة المتهم أبي</title></programme><programme channel="OnDrama.eg@SD" start="20261206230000 +0000"><title lang="ar">حضرة المتهم أبي</title></programme><programme channel="OnDrama.eg@SD" start="20261207030000 +0000"><title lang="ar">حضرة المتهم أبي</title></programme><programme channel="OnDrama.eg@SD" start="20261207070000 +0000"><title lang="ar">حضرة المتهم أبي</title></programme><programme channel="OnDrama.eg@SD" start="20261207160000 +0000"><title lang="ar">حضرة المتهم أبي</title></programme><programme channel="OnDrama.eg@SD" start="20261207230000 +0000"><title lang="ar">حضرة المتهم أبي</title></programme><programme channel="OnDrama.eg@SD" start="20261208030000 +0000"><title lang="ar">حضرة المتهم أبي</title></programme><programme channel="OnDrama.eg@SD" start="20261208070000 +0000"><title lang="ar">حضرة المتهم أبي</title></programme><programme channel="OnDrama.eg@SD" start="20261208160000 +0000"><title lang="ar">حضرة المتهم أبي</title></programme><programme channel="RotanaDrama.sa@SD" start="20261206210000 +0000"><title lang="ar">قطر صفنطوط</title></programme><programme channel="RotanaDrama.sa@SD" start="20261207010000 +0000"><title lang="ar">ليالي روكسي</title></programme><programme channel="RotanaDrama.sa@SD" start="20261207020000 +0000"><title lang="ar">بيت الأحلام</title></programme><programme channel="RotanaDrama.sa@SD" start="20261207030000 +0000"><title lang="ar">توابع</title></programme><programme channel="RotanaDrama.sa@SD" start="20261207040000 +0000"><title lang="ar">قطر صفنطوط</title></programme><programme channel="RotanaDrama.sa@SD" start="20261207060000 +0000"><title lang="ar">ليالي روكسي</title></programme><programme channel="RotanaDrama.sa@SD" start="20261207090000 +0000"><title lang="ar">بيت الأحلام</title></programme><programme channel="RotanaDrama.sa@SD" start="20261207100000 +0000"><title lang="ar">توابع</title></programme><programme channel="RotanaDrama.sa@SD" start="20261207130000 +0000"><title lang="ar">ليالي روكسي</title></programme><programme channel="RotanaDrama.sa@SD" start="20261207140000 +0000"><title lang="ar">قطر صفنطوط</title></programme><programme channel="RotanaDrama.sa@SD" start="20261207160000 +0000"><title lang="ar">بيت الأحلام</title></programme><programme channel="RotanaDrama.sa@SD" start="20261207180000 +0000"><title lang="ar">ليالي روكسي</title></programme><programme channel="RotanaDrama.sa@SD" start="20261207200000 +0000"><title lang="ar">توابع</title></programme><programme channel="RotanaDrama.sa@SD" start="20261207210000 +0000"><title lang="ar">قطر صفنطوط</title></programme><programme channel="RotanaDrama.sa@SD" start="20261208010000 +0000"><title lang="ar">ليالي روكسي</title></programme><programme channel="RotanaDrama.sa@SD" start="20261208020000 +0000"><title lang="ar">بيت الأحلام</title></programme><programme channel="RotanaDrama.sa@SD" start="20261208030000 +0000"><title lang="ar">توابع</title></programme><programme channel="RotanaDrama.sa@SD" start="20261208040000 +0000"><title lang="ar">قطر صفنطوط</title></programme><programme channel="RotanaDrama.sa@SD" start="20261208060000 +0000"><title lang="ar">ليالي روكسي</title></programme><programme channel="RotanaDrama.sa@SD" start="20261208090000 +0000"><title lang="ar">بيت الأحلام</title></programme><programme channel="RotanaDrama.sa@SD" start="20261208100000 +0000"><title lang="ar">توابع</title></programme><programme channel="RotanaDrama.sa@SD" start="20261208130000 +0000"><title lang="ar">ليالي روكسي</title></programme><programme channel="RotanaDrama.sa@SD" start="20261208140000 +0000"><title lang="ar">قطر صفنطوط</title></programme><programme channel="RotanaDrama.sa@SD" start="20261208160000 +0000"><title lang="ar">بيت الأحلام</title></programme><programme channel="RotanaDrama.sa@SD" start="20261208180000 +0000"><title lang="ar">ليالي روكسي</title></programme><programme channel="RotanaDrama.sa@SD" start="20261208200000 +0000"><title lang="ar">توابع</title></programme><programme channel="RotanaDrama.sa@SD" start="20261208210000 +0000"><title lang="ar">قطر صفنطوط</title></programme><programme channel="RotanaLBC.sa@SD" start="20261205070000 +0000"><title lang="ar">ليل أم البنات</title></programme><programme channel="RotanaLBC.sa@SD" start="20261205080000 +0000"><title lang="ar">المحافظة 15</title></programme><programme channel="RotanaLBC.sa@SD" start="20261205130000 +0000"><title lang="ar">ليل أم البنات</title></programme><programme channel="RotanaLBC.sa@SD" start="20261205140000 +0000"><title lang="ar">المحافظة 15</title></programme><programme channel="RotanaLBC.sa@SD" start="20261205230000 +0000"><title lang="ar">ليل أم البنات</title></programme><programme channel="RotanaLBC.sa@SD" start="20261206000000 +0000"><title lang="ar">المحافظة 15</title></programme><programme channel="RotanaLBC.sa@SD" start="20261206020000 +0000"><title lang="ar">السبع</title></programme><programme channel="RotanaLBC.sa@SD" start="20261206070000 +0000"><title lang="ar">ليل أم البنات</title></programme><programme channel="RotanaLBC.sa@SD" start="20261206080000 +0000"><title lang="ar">المحافظة 15</title></programme><programme channel="RotanaLBC.sa@SD" start="20261206120000 +0000"><title lang="ar">السبع</title></programme><programme channel="RotanaLBC.sa@SD" start="20261206130000 +0000"><title lang="ar">ليل أم البنات</title></programme><programme channel="RotanaLBC.sa@SD" start="20261206140000 +0000"><title lang="ar">المحافظة 15</title></programme><programme channel="RotanaLBC.sa@SD" start="20261206200000 +0000"><title lang="ar">السبع</title></programme><programme channel="RotanaLBC.sa@SD" start="20261206230000 +0000"><title lang="ar">ليل أم البنات</title></programme><programme channel="RotanaLBC.sa@SD" start="20261207000000 +0000"><title lang="ar">المحافظة 15</title></programme><programme channel="RotanaLBC.sa@SD" start="20261207020000 +0000"><title lang="ar">السبع</title></programme><programme channel="RotanaLBC.sa@SD" start="20261207070000 +0000"><title lang="ar">ليل أم البنات</title></programme><programme channel="RotanaLBC.sa@SD" start="20261207080000 +0000"><title lang="ar">المحافظة 15</title></programme><programme channel="RotanaLBC.sa@SD" start="20261207120000 +0000"><title lang="ar">السبع</title></programme><programme channel="RotanaLBC.sa@SD" start="20261207130000 +0000"><title lang="ar">ليل أم البنات</title></programme><programme channel="RotanaLBC.sa@SD" start="20261207140000 +0000"><title lang="ar">المحافظة 15</title></programme><programme channel="RotanaLBC.sa@SD" start="20261207200000 +0000"><title lang="ar">السبع</title></programme><programme channel="RotanaLBC.sa@SD" start="20261207230000 +0000"><title lang="ar">ليل أم البنات</title></programme><programme channel="RotanaLBC.sa@SD" start="20261208000000 +0000"><title lang="ar">المحافظة 15</title></programme><programme channel="RotanaLBC.sa@SD" start="20261208020000 +0000"><title lang="ar">السبع</title></programme><programme channel="RotanaLBC.sa@SD" start="20261208070000 +0000"><title lang="ar">ليل أم البنات</title></programme><programme channel="RotanaLBC.sa@SD" start="20261208080000 +0000"><title lang="ar">المحافظة 15</title></programme><programme channel="RotanaLBC.sa@SD" start="20261208120000 +0000"><title lang="ar">السبع</title></programme><programme channel="RotanaLBC.sa@SD" start="20261208130000 +0000"><title lang="ar">ليل أم البنات</title></programme><programme channel="RotanaLBC.sa@SD" start="20261208140000 +0000"><title lang="ar">المحافظة 15</title></programme><programme channel="RotanaLBC.sa@SD" start="20261208200000 +0000"><title lang="ar">السبع</title></programme><programme channel="SharjahTV.ae@SD" start="20261206034500 +0000"><title lang="ar">تحت الوصاية</title></programme><programme channel="SharjahTV.ae@SD" start="20261206051500 +0000"><title lang="ar">زقاق الجن</title></programme><programme channel="SharjahTV.ae@SD" start="20261206115000 +0000"><title lang="ar">تحت الوصاية</title></programme><programme channel="SharjahTV.ae@SD" start="20261206141000 +0000"><title lang="ar">زقاق الجن</title></programme><programme channel="SharjahTV.ae@SD" start="20261206213000 +0000"><title lang="ar">تحت الوصاية</title></programme><programme channel="SharjahTV.ae@SD" start="20261206233000 +0000"><title lang="ar">زقاق الجن</title></programme><programme channel="SharjahTV.ae@SD" start="20261207034500 +0000"><title lang="ar">تحت الوصاية</title></programme><programme channel="SharjahTV.ae@SD" start="20261207051500 +0000"><title lang="ar">زقاق الجن</title></programme><programme channel="SharjahTV.ae@SD" start="20261207115000 +0000"><title lang="ar">تحت الوصاية</title></programme><programme channel="SharjahTV.ae@SD" start="20261207141000 +0000"><title lang="ar">زقاق الجن</title></programme><programme channel="SharjahTV.ae@SD" start="20261207213000 +0000"><title lang="ar">تحت الوصاية</title></programme><programme channel="SharjahTV.ae@SD" start="20261207233000 +0000"><title lang="ar">زقاق الجن</title></programme><programme channel="SharjahTV.ae@SD" start="20261208034500 +0000"><title lang="ar">تحت الوصاية</title></programme><programme channel="SharjahTV.ae@SD" start="20261208051500 +0000"><title lang="ar">زقاق الجن</title></programme><programme channel="SharjahTV.ae@SD" start="20261208115000 +0000"><title lang="ar">تحت الوصاية</title></programme><programme channel="SharjahTV.ae@SD" start="20261208141000 +0000"><title lang="ar">زقاق الجن</title></programme><programme channel="SharjahTV.ae@SD" start="20261208213000 +0000"><title lang="ar">تحت الوصاية</title></programme><programme channel="Syria2.sy@SD" start="20261205100000 +0000"><title lang="ar">الخروج إلى البئر</title></programme><programme channel="Syria2.sy@SD" start="20261205130000 +0000"><title lang="ar">عائلتي وأنا</title></programme><programme channel="Syria2.sy@SD" start="20261205170000 +0000"><title lang="ar">الخروج إلى البئر</title></programme><programme channel="Syria2.sy@SD" start="20261205210000 +0000"><title lang="ar">رأفت الهجان مصر</title></programme><programme channel="Syria2.sy@SD" start="20261206000000 +0000"><title lang="ar">الخروج إلى البئر</title></programme><programme channel="Syria2.sy@SD" start="20261206010000 +0000"><title lang="ar">مطلوب عروسة مصر</title></programme><programme channel="Syria2.sy@SD" start="20261206030000 +0000"><title lang="ar">عائلتي وأنا</title></programme><programme channel="Syria2.sy@SD" start="20261206100000 +0000"><title lang="ar">الخروج إلى البئر</title></programme><programme channel="Syria2.sy@SD" start="20261206130000 +0000"><title lang="ar">عائلتي وأنا</title></programme><programme channel="Syria2.sy@SD" start="20261206170000 +0000"><title lang="ar">الخروج إلى البئر</title></programme><programme channel="Syria2.sy@SD" start="20261206210000 +0000"><title lang="ar">رأفت الهجان مصر</title></programme><programme channel="Syria2.sy@SD" start="20261207000000 +0000"><title lang="ar">الخروج إلى البئر</title></programme><programme channel="Syria2.sy@SD" start="20261207010000 +0000"><title lang="ar">مطلوب عروسة مصر</title></programme><programme channel="Syria2.sy@SD" start="20261207030000 +0000"><title lang="ar">عائلتي وأنا</title></programme><programme channel="Syria2.sy@SD" start="20261207100000 +0000"><title lang="ar">الخروج إلى البئر</title></programme><programme channel="Syria2.sy@SD" start="20261207130000 +0000"><title lang="ar">عائلتي وأنا</title></programme><programme channel="Syria2.sy@SD" start="20261207170000 +0000"><title lang="ar">الخروج إلى البئر</title></programme><programme channel="Syria2.sy@SD" start="20261207210000 +0000"><title lang="ar">رأفت الهجان مصر</title></programme><programme channel="Syria2.sy@SD" start="20261208000000 +0000"><title lang="ar">الخروج إلى البئر</title></programme><programme channel="Syria2.sy@SD" start="20261208010000 +0000"><title lang="ar">مطلوب عروسة مصر</title></programme><programme channel="Syria2.sy@SD" start="20261208030000 +0000"><title lang="ar">عائلتي وأنا</title></programme><programme channel="Syria2.sy@SD" start="20261208100000 +0000"><title lang="ar">الخروج إلى البئر</title></programme><programme channel="Syria2.sy@SD" start="20261208130000 +0000"><title lang="ar">عائلتي وأنا</title></programme><programme channel="Syria2.sy@SD" start="20261208170000 +0000"><title lang="ar">الخروج إلى البئر</title></programme><programme channel="Syria2.sy@SD" start="20261208210000 +0000"><title lang="ar">رأفت الهجان مصر</title></programme><programme channel="SyriaTV.sy@SD" start="20261207050000 +0000"><title lang="ar">طريق العودة</title></programme><programme channel="SyriaTV.sy@SD" start="20261207090500 +0000"><title lang="ar">الدبور 2</title></programme><programme channel="SyriaTV.sy@SD" start="20261207180500 +0000"><title lang="ar">طريق العودة</title></programme><programme channel="SyriaTV.sy@SD" start="20261208050000 +0000"><title lang="ar">طريق العودة</title></programme><programme channel="SyriaTV.sy@SD" start="20261208090500 +0000"><title lang="ar">الدبور 2</title></programme><programme channel="SyriaTV.sy@SD" start="20261208180500 +0000"><title lang="ar">طريق العودة</title></programme></tv>
+<programme channel="AlAnbarTV.iq@SD" start="20261205160000 +0000"><title lang="ar">الهيبة 2</title></programme><programme channel="AlAnbarTV.iq@SD" start="20261205200000 +0000"><title lang="ar">الاختيار 2</title></programme><programme channel="AlAnbarTV.iq@SD" start="20261206060000 +0000"><title lang="ar">الاختيار 2</title></programme><programme channel="AlAnbarTV.iq@SD" start="20261206160000 +0000"><title lang="ar">الهيبة 2</title></programme><programme channel="AlAnbarTV.iq@SD" start="20261206200000 +0000"><title lang="ar">الاختيار 2</title></programme><programme channel="AlAnbarTV.iq@SD" start="20261207060000 +0000"><title lang="ar">الاختيار 2</title></programme><programme channel="AlAnbarTV.iq@SD" start="20261207160000 +0000"><title lang="ar">الهيبة 2</title></programme><programme channel="AlAnbarTV.iq@SD" start="20261207200000 +0000"><title lang="ar">الاختيار 2</title></programme><programme channel="AlAnbarTV.iq@SD" start="20261208060000 +0000"><title lang="ar">الاختيار 2</title></programme><programme channel="AlAnbarTV.iq@SD" start="20261208160000 +0000"><title lang="ar">الهيبة 2</title></programme><programme channel="AlAnbarTV.iq@SD" start="20261208200000 +0000"><title lang="ar">الاختيار 2</title></programme><programme channel="AlIraqiya.iq@SD" start="20261205090000 +0000"><title lang="ar">ضوء أسود</title></programme><programme channel="AlIraqiya.iq@SD" start="20261205190000 +0000"><title lang="ar">ضوء أسود</title></programme><programme channel="AlIraqiya.iq@SD" start="20261206090000 +0000"><title lang="ar">ضوء أسود</title></programme><programme channel="AlIraqiya.iq@SD" start="20261206190000 +0000"><title lang="ar">ضوء أسود</title></programme><programme channel="AlIraqiya.iq@SD" start="20261207090000 +0000"><title lang="ar">ضوء أسود</title></programme><programme channel="AlIraqiya.iq@SD" start="20261207190000 +0000"><title lang="ar">ضوء أسود</title></programme><programme channel="AlIraqiya.iq@SD" start="20261208090000 +0000"><title lang="ar">ضوء أسود</title></programme><programme channel="AlIraqiya.iq@SD" start="20261208190000 +0000"><title lang="ar">ضوء أسود</title></programme><programme channel="AlSharqiya.iq@SD" start="20261205071000 +0000"><title lang="ar">الكندوش 2</title></programme><programme channel="AlSharqiya.iq@SD" start="20261205091000 +0000"><title lang="ar">كمامات وطن</title></programme><programme channel="AlSharqiya.iq@SD" start="20261205121000 +0000"><title lang="ar">الكندوش 2</title></programme><programme channel="AlSharqiya.iq@SD" start="20261205131000 +0000"><title lang="ar">كمامات وطن</title></programme><programme channel="AlSharqiya.iq@SD" start="20261205140500 +0000"><title lang="ar">دنيا تانية</title></programme><programme channel="AlSharqiya.iq@SD" start="20261205233000 +0000"><title lang="ar">دنيا تانية</title></programme><programme channel="AlSharqiya.iq@SD" start="20261206001000 +0000"><title lang="ar">الكندوش 2</title></programme><programme channel="AlSharqiya.iq@SD" start="20261206063000 +0000"><title lang="ar">دنيا تانية</title></programme><programme channel="AlSharqiya.iq@SD" start="20261206071000 +0000"><title lang="ar">الكندوش 2</title></programme><programme channel="AlSharqiya.iq@SD" start="20261206091000 +0000"><title lang="ar">كمامات وطن</title></programme><programme channel="AlSharqiya.iq@SD" start="20261206121000 +0000"><title lang="ar">الكندوش 2</title></programme><programme channel="AlSharqiya.iq@SD" start="20261206131000 +0000"><title lang="ar">كمامات وطن</title></programme><programme channel="AlSharqiya.iq@SD" start="20261206140500 +0000"><title lang="ar">دنيا تانية</title></programme><programme channel="AlSharqiya.iq@SD" start="20261206233000 +0000"><title lang="ar">دنيا تانية</title></programme><programme channel="AlSharqiya.iq@SD" start="20261207001000 +0000"><title lang="ar">الكندوش 2</title></programme><programme channel="AlSharqiya.iq@SD" start="20261207063000 +0000"><title lang="ar">دنيا تانية</title></programme><programme channel="AlSharqiya.iq@SD" start="20261207071000 +0000"><title lang="ar">الكندوش 2</title></programme><programme channel="AlSharqiya.iq@SD" start="20261207091000 +0000"><title lang="ar">كمامات وطن</title></programme><programme channel="AlSharqiya.iq@SD" start="20261207121000 +0000"><title lang="ar">الكندوش 2</title></programme><programme channel="AlSharqiya.iq@SD" start="20261207131000 +0000"><title lang="ar">كمامات وطن</title></programme><programme channel="AlSharqiya.iq@SD" start="20261207140500 +0000"><title lang="ar">دنيا تانية</title></programme><programme channel="AlSharqiya.iq@SD" start="20261207233000 +0000"><title lang="ar">دنيا تانية</title></programme><programme channel="AlSharqiya.iq@SD" start="20261208001000 +0000"><title lang="ar">الكندوش 2</title></programme><programme channel="AlSharqiya.iq@SD" start="20261208063000 +0000"><title lang="ar">دنيا تانية</title></programme><programme channel="AlSharqiya.iq@SD" start="20261208071000 +0000"><title lang="ar">الكندوش 2</title></programme><programme channel="AlSharqiya.iq@SD" start="20261208091000 +0000"><title lang="ar">كمامات وطن</title></programme><programme channel="AlSharqiya.iq@SD" start="20261208121000 +0000"><title lang="ar">الكندوش 2</title></programme><programme channel="AlSharqiya.iq@SD" start="20261208131000 +0000"><title lang="ar">كمامات وطن</title></programme><programme channel="AlSharqiya.iq@SD" start="20261208140500 +0000"><title lang="ar">دنيا تانية</title></programme><programme channel="CBCDrama.eg@SD" start="20261206000000 +0000"><title lang="ar">أنا شهيرة أنا الخائن</title></programme><programme channel="CBCDrama.eg@SD" start="20261206050000 +0000"><title lang="ar">أنا شهيرة أنا الخائن</title></programme><programme channel="CBCDrama.eg@SD" start="20261206120000 +0000"><title lang="ar">أنا شهيرة أنا الخائن</title></programme><programme channel="CBCDrama.eg@SD" start="20261206150000 +0000"><title lang="ar">أنا شهيرة أنا الخائن</title></programme><programme channel="CBCDrama.eg@SD" start="20261207000000 +0000"><title lang="ar">أنا شهيرة أنا الخائن</title></programme><programme channel="CBCDrama.eg@SD" start="20261207050000 +0000"><title lang="ar">أنا شهيرة أنا الخائن</title></programme><programme channel="CBCDrama.eg@SD" start="20261207120000 +0000"><title lang="ar">أنا شهيرة أنا الخائن</title></programme><programme channel="CBCDrama.eg@SD" start="20261207150000 +0000"><title lang="ar">أنا شهيرة أنا الخائن</title></programme><programme channel="CBCDrama.eg@SD" start="20261208000000 +0000"><title lang="ar">أنا شهيرة أنا الخائن</title></programme><programme channel="CBCDrama.eg@SD" start="20261208050000 +0000"><title lang="ar">أنا شهيرة أنا الخائن</title></programme><programme channel="CBCDrama.eg@SD" start="20261208120000 +0000"><title lang="ar">أنا شهيرة أنا الخائن</title></programme><programme channel="CBCDrama.eg@SD" start="20261208150000 +0000"><title lang="ar">أنا شهيرة أنا الخائن</title></programme><programme channel="DMC.eg@SD" start="20261207030000 +0000"><title lang="ar">نجيب زاهي زركش</title></programme><programme channel="DMC.eg@SD" start="20261207140000 +0000"><title lang="ar">نجيب زاهي زركش</title></programme><programme channel="DMC.eg@SD" start="20261208030000 +0000"><title lang="ar">نجيب زاهي زركش</title></programme><programme channel="DMC.eg@SD" start="20261208140000 +0000"><title lang="ar">نجيب زاهي زركش</title></programme><programme channel="DMCDrama.eg@SD" start="20261207030000 +0000"><title lang="ar">عم حمزة</title></programme><programme channel="DMCDrama.eg@SD" start="20261207080000 +0000"><title lang="ar">عم حمزة</title></programme><programme channel="DMCDrama.eg@SD" start="20261207160000 +0000"><title lang="ar">عم حمزة</title></programme><programme channel="DMCDrama.eg@SD" start="20261207231500 +0000"><title lang="ar">عم حمزة</title></programme><programme channel="DMCDrama.eg@SD" start="20261208030000 +0000"><title lang="ar">عم حمزة</title></programme><programme channel="DMCDrama.eg@SD" start="20261208080000 +0000"><title lang="ar">عم حمزة</title></programme><programme channel="DMCDrama.eg@SD" start="20261208160000 +0000"><title lang="ar">عم حمزة</title></programme><programme channel="JordanTV.jo@SD" start="20261206120000 +0000"><title lang="ar">حب عمري</title></programme><programme channel="JordanTV.jo@SD" start="20261206130000 +0000"><title lang="ar">صقار</title></programme><programme channel="JordanTV.jo@SD" start="20261206190000 +0000"><title lang="ar">صقار</title></programme><programme channel="JordanTV.jo@SD" start="20261206200500 +0000"><title lang="ar">حب عمري</title></programme><programme channel="JordanTV.jo@SD" start="20261206220000 +0000"><title lang="ar">صقار</title></programme><programme channel="JordanTV.jo@SD" start="20261207000000 +0000"><title lang="ar">حب عمري</title></programme><programme channel="JordanTV.jo@SD" start="20261207120000 +0000"><title lang="ar">حب عمري</title></programme><programme channel="JordanTV.jo@SD" start="20261207130000 +0000"><title lang="ar">صقار</title></programme><programme channel="JordanTV.jo@SD" start="20261207190000 +0000"><title lang="ar">صقار</title></programme><programme channel="JordanTV.jo@SD" start="20261207200500 +0000"><title lang="ar">حب عمري</title></programme><programme channel="JordanTV.jo@SD" start="20261207220000 +0000"><title lang="ar">صقار</title></programme><programme channel="JordanTV.jo@SD" start="20261208000000 +0000"><title lang="ar">حب عمري</title></programme><programme channel="JordanTV.jo@SD" start="20261208120000 +0000"><title lang="ar">حب عمري</title></programme><programme channel="JordanTV.jo@SD" start="20261208130000 +0000"><title lang="ar">صقار</title></programme><programme channel="JordanTV.jo@SD" start="20261208190000 +0000"><title lang="ar">صقار</title></programme><programme channel="JordanTV.jo@SD" start="20261208200500 +0000"><title lang="ar">حب عمري</title></programme><programme channel="LBCI.lb@SD" start="20261205150000 +0000"><title lang="ar">جوليا</title></programme><programme channel="LBCI.lb@SD" start="20261205160000 +0000"><title lang="ar">باب إدريس</title></programme><programme channel="LBCI.lb@SD" start="20261205200000 +0000"><title lang="ar">باب إدريس</title></programme><programme channel="LBCI.lb@SD" start="20261205230000 +0000"><title lang="ar">نقطة حب</title></programme><programme channel="LBCI.lb@SD" start="20261206000000 +0000"><title lang="ar">باب إدريس</title></programme><programme channel="LBCI.lb@SD" start="20261206003000 +0000"><title lang="ar">لغز الأقوياء</title></programme><programme channel="LBCI.lb@SD" start="20261206043000 +0000"><title lang="ar">جوليا</title></programme><programme channel="LBCI.lb@SD" start="20261206150000 +0000"><title lang="ar">جوليا</title></programme><programme channel="LBCI.lb@SD" start="20261206160000 +0000"><title lang="ar">باب إدريس</title></programme><programme channel="LBCI.lb@SD" start="20261206200000 +0000"><title lang="ar">باب إدريس</title></programme><programme channel="LBCI.lb@SD" start="20261206230000 +0000"><title lang="ar">نقطة حب</title></programme><programme channel="LBCI.lb@SD" start="20261207000000 +0000"><title lang="ar">باب إدريس</title></programme><programme channel="LBCI.lb@SD" start="20261207003000 +0000"><title lang="ar">لغز الأقوياء</title></programme><programme channel="LBCI.lb@SD" start="20261207043000 +0000"><title lang="ar">جوليا</title></programme><programme channel="LBCI.lb@SD" start="20261207150000 +0000"><title lang="ar">جوليا</title></programme><programme channel="LBCI.lb@SD" start="20261207160000 +0000"><title lang="ar">باب إدريس</title></programme><programme channel="LBCI.lb@SD" start="20261207200000 +0000"><title lang="ar">باب إدريس</title></programme><programme channel="LBCI.lb@SD" start="20261207230000 +0000"><title lang="ar">نقطة حب</title></programme><programme channel="LBCI.lb@SD" start="20261208000000 +0000"><title lang="ar">باب إدريس</title></programme><programme channel="LBCI.lb@SD" start="20261208003000 +0000"><title lang="ar">لغز الأقوياء</title></programme><programme channel="LBCI.lb@SD" start="20261208043000 +0000"><title lang="ar">جوليا</title></programme><programme channel="LBCI.lb@SD" start="20261208150000 +0000"><title lang="ar">جوليا</title></programme><programme channel="LBCI.lb@SD" start="20261208160000 +0000"><title lang="ar">باب إدريس</title></programme><programme channel="LBCI.lb@SD" start="20261208200000 +0000"><title lang="ar">باب إدريس</title></programme><programme channel="LTV.sy@SD" start="20261205130000 +0000"><title lang="ar">الطير</title></programme><programme channel="LTV.sy@SD" start="20261206020000 +0000"><title lang="ar">الطير</title></programme><programme channel="LTV.sy@SD" start="20261206060000 +0000"><title lang="ar">الطير</title></programme><programme channel="LTV.sy@SD" start="20261206130000 +0000"><title lang="ar">الطير</title></programme><programme channel="LTV.sy@SD" start="20261207020000 +0000"><title lang="ar">الطير</title></programme><programme channel="LTV.sy@SD" start="20261207060000 +0000"><title lang="ar">الطير</title></programme><programme channel="LTV.sy@SD" start="20261207130000 +0000"><title lang="ar">الطير</title></programme><programme channel="LTV.sy@SD" start="20261208020000 +0000"><title lang="ar">الطير</title></programme><programme channel="LTV.sy@SD" start="20261208060000 +0000"><title lang="ar">الطير</title></programme><programme channel="LTV.sy@SD" start="20261208130000 +0000"><title lang="ar">الطير</title></programme><programme channel="LibyaAlRasmia.ly@SD" start="20261205070000 +0000"><title lang="ar">الطريق الوعر</title></programme><programme channel="LibyaAlRasmia.ly@SD" start="20261205110000 +0000"><title lang="ar">باب الحارة</title></programme><programme channel="LibyaAlRasmia.ly@SD" start="20261205150000 +0000"><title lang="ar">الطريق الوعر</title></programme><programme channel="LibyaAlRasmia.ly@SD" start="20261205180000 +0000"><title lang="ar">باب الحارة</title></programme><programme channel="LibyaAlRasmia.ly@SD" start="20261206000000 +0000"><title lang="ar">الطريق الوعر</title></programme><programme channel="LibyaAlRasmia.ly@SD" start="20261206050000 +0000"><title lang="ar">باب الحارة</title></programme><programme channel="LibyaAlRasmia.ly@SD" start="20261206070000 +0000"><title lang="ar">الطريق الوعر</title></programme><programme channel="LibyaAlRasmia.ly@SD" start="20261206110000 +0000"><title lang="ar">باب الحارة</title></programme><programme channel="LibyaAlRasmia.ly@SD" start="20261206150000 +0000"><title lang="ar">الطريق الوعر</title></programme><programme channel="LibyaAlRasmia.ly@SD" start="20261206180000 +0000"><title lang="ar">باب الحارة</title></programme><programme channel="LibyaAlRasmia.ly@SD" start="20261207000000 +0000"><title lang="ar">الطريق الوعر</title></programme><programme channel="LibyaAlRasmia.ly@SD" start="20261207050000 +0000"><title lang="ar">باب الحارة</title></programme><programme channel="LibyaAlRasmia.ly@SD" start="20261207070000 +0000"><title lang="ar">الطريق الوعر</title></programme><programme channel="LibyaAlRasmia.ly@SD" start="20261207110000 +0000"><title lang="ar">باب الحارة</title></programme><programme channel="LibyaAlRasmia.ly@SD" start="20261207150000 +0000"><title lang="ar">الطريق الوعر</title></programme><programme channel="LibyaAlRasmia.ly@SD" start="20261207180000 +0000"><title lang="ar">باب الحارة</title></programme><programme channel="LibyaAlRasmia.ly@SD" start="20261208000000 +0000"><title lang="ar">الطريق الوعر</title></programme><programme channel="LibyaAlRasmia.ly@SD" start="20261208050000 +0000"><title lang="ar">باب الحارة</title></programme><programme channel="LibyaAlRasmia.ly@SD" start="20261208070000 +0000"><title lang="ar">الطريق الوعر</title></programme><programme channel="LibyaAlRasmia.ly@SD" start="20261208110000 +0000"><title lang="ar">باب الحارة</title></programme><programme channel="LibyaAlRasmia.ly@SD" start="20261208150000 +0000"><title lang="ar">الطريق الوعر</title></programme><programme channel="LibyaAlRasmia.ly@SD" start="20261208180000 +0000"><title lang="ar">باب الحارة</title></programme><programme channel="LibyaHasad.ly@SD" start="20261205080000 +0000"><title lang="ar">اليتيم</title></programme><programme channel="LibyaHasad.ly@SD" start="20261205100000 +0000"><title lang="ar">ألو جميل ألو هناء</title></programme><programme channel="LibyaHasad.ly@SD" start="20261205110000 +0000"><title lang="ar">ليالي روكسي</title></programme><programme channel="LibyaHasad.ly@SD" start="20261205160000 +0000"><title lang="ar">ألو جميل ألو هناء</title></programme><programme channel="LibyaHasad.ly@SD" start="20261205170000 +0000"><title lang="ar">ليالي روكسي</title></programme><programme channel="LibyaHasad.ly@SD" start="20261205200000 +0000"><title lang="ar">اليتيم</title></programme><programme channel="LibyaHasad.ly@SD" start="20261205230000 +0000"><title lang="ar">ألو جميل ألو هناء</title></programme><programme channel="LibyaHasad.ly@SD" start="20261205234500 +0000"><title lang="ar">ليالي روكسي</title></programme><programme channel="LibyaHasad.ly@SD" start="20261206010000 +0000"><title lang="ar">اليتيم</title></programme><programme channel="LibyaHasad.ly@SD" start="20261206080000 +0000"><title lang="ar">اليتيم</title></programme><programme channel="LibyaHasad.ly@SD" start="20261206100000 +0000"><title lang="ar">ألو جميل ألو هناء</title></programme><programme channel="LibyaHasad.ly@SD" start="20261206110000 +0000"><title lang="ar">ليالي روكسي</title></programme><programme channel="LibyaHasad.ly@SD" start="20261206160000 +0000"><title lang="ar">ألو جميل ألو هناء</title></programme><programme channel="LibyaHasad.ly@SD" start="20261206170000 +0000"><title lang="ar">ليالي روكسي</title></programme><programme channel="LibyaHasad.ly@SD" start="20261206200000 +0000"><title lang="ar">اليتيم</title></programme><programme channel="LibyaHasad.ly@SD" start="20261206230000 +0000"><title lang="ar">ألو جميل ألو هناء</title></programme><programme channel="LibyaHasad.ly@SD" start="20261206234500 +0000"><title lang="ar">ليالي روكسي</title></programme><programme channel="LibyaHasad.ly@SD" start="20261207010000 +0000"><title lang="ar">اليتيم</title></programme><programme channel="LibyaHasad.ly@SD" start="20261207080000 +0000"><title lang="ar">اليتيم</title></programme><programme channel="LibyaHasad.ly@SD" start="20261207100000 +0000"><title lang="ar">ألو جميل ألو هناء</title></programme><programme channel="LibyaHasad.ly@SD" start="20261207110000 +0000"><title lang="ar">ليالي روكسي</title></programme><programme channel="LibyaHasad.ly@SD" start="20261207160000 +0000"><title lang="ar">ألو جميل ألو هناء</title></programme><programme channel="LibyaHasad.ly@SD" start="20261207170000 +0000"><title lang="ar">ليالي روكسي</title></programme><programme channel="LibyaHasad.ly@SD" start="20261207200000 +0000"><title lang="ar">اليتيم</title></programme><programme channel="LibyaHasad.ly@SD" start="20261207230000 +0000"><title lang="ar">ألو جميل ألو هناء</title></programme><programme channel="LibyaHasad.ly@SD" start="20261207234500 +0000"><title lang="ar">ليالي روكسي</title></programme><programme channel="LibyaHasad.ly@SD" start="20261208010000 +0000"><title lang="ar">اليتيم</title></programme><programme channel="LibyaHasad.ly@SD" start="20261208080000 +0000"><title lang="ar">اليتيم</title></programme><programme channel="LibyaHasad.ly@SD" start="20261208100000 +0000"><title lang="ar">ألو جميل ألو هناء</title></programme><programme channel="LibyaHasad.ly@SD" start="20261208110000 +0000"><title lang="ar">ليالي روكسي</title></programme><programme channel="LibyaHasad.ly@SD" start="20261208160000 +0000"><title lang="ar">ألو جميل ألو هناء</title></programme><programme channel="LibyaHasad.ly@SD" start="20261208170000 +0000"><title lang="ar">ليالي روكسي</title></programme><programme channel="LibyaHasad.ly@SD" start="20261208200000 +0000"><title lang="ar">اليتيم</title></programme><programme channel="MBCDrama.ae@SD" start="20261207010000 +0000"><title lang="ar">باب الحارة 4</title></programme><programme channel="MBCDrama.ae@SD" start="20261207020000 +0000"><title lang="ar">المداح 6</title></programme><programme channel="MBCDrama.ae@SD" start="20261207040000 +0000"><title lang="ar">حكيم باشا</title></programme><programme channel="MBCDrama.ae@SD" start="20261207060000 +0000"><title lang="ar">باب الحارة 4</title></programme><programme channel="MBCDrama.ae@SD" start="20261207070000 +0000"><title lang="ar">المداح 6</title></programme><programme channel="MBCDrama.ae@SD" start="20261207090000 +0000"><title lang="ar">حكيم باشا</title></programme><programme channel="MBCDrama.ae@SD" start="20261207150000 +0000"><title lang="ar">حكيم باشا</title></programme><programme channel="MBCDrama.ae@SD" start="20261207200000 +0000"><title lang="ar">المداح 6</title></programme><programme channel="MBCDrama.ae@SD" start="20261207210000 +0000"><title lang="ar">باب الحارة 4</title></programme><programme channel="MBCDrama.ae@SD" start="20261208010000 +0000"><title lang="ar">باب الحارة 4</title></programme><programme channel="MBCDrama.ae@SD" start="20261208020000 +0000"><title lang="ar">المداح 6</title></programme><programme channel="MBCDrama.ae@SD" start="20261208040000 +0000"><title lang="ar">حكيم باشا</title></programme><programme channel="MBCDrama.ae@SD" start="20261208060000 +0000"><title lang="ar">باب الحارة 4</title></programme><programme channel="MBCDrama.ae@SD" start="20261208070000 +0000"><title lang="ar">المداح 6</title></programme><programme channel="MBCDrama.ae@SD" start="20261208090000 +0000"><title lang="ar">حكيم باشا</title></programme><programme channel="MBCDrama.ae@SD" start="20261208150000 +0000"><title lang="ar">حكيم باشا</title></programme><programme channel="MBCDrama.ae@SD" start="20261208200000 +0000"><title lang="ar">المداح 6</title></programme><programme channel="MBCMasrDrama.sa@SD" start="20261207033000 +0000"><title lang="ar">اللعبة</title></programme><programme channel="MBCMasrDrama.sa@SD" start="20261207073000 +0000"><title lang="ar">اللعبة</title></programme><programme channel="MBCMasrDrama.sa@SD" start="20261207122000 +0000"><title lang="ar">اللعبة</title></programme><programme channel="MBCMasrDrama.sa@SD" start="20261207170000 +0000"><title lang="ar">اللعبة</title></programme><programme channel="MBCMasrDrama.sa@SD" start="20261207224000 +0000"><title lang="ar">اللعبة</title></programme><programme channel="MBCMasrDrama.sa@SD" start="20261208033000 +0000"><title lang="ar">اللعبة</title></programme><programme channel="MBCMasrDrama.sa@SD" start="20261208073000 +0000"><title lang="ar">اللعبة</title></programme><programme channel="MBCMasrDrama.sa@SD" start="20261208122000 +0000"><title lang="ar">اللعبة</title></programme><programme channel="MBCMasrDrama.sa@SD" start="20261208170000 +0000"><title lang="ar">اللعبة</title></programme><programme channel="OnDrama.eg@SD" start="20261206030000 +0000"><title lang="ar">حضرة المتهم أبي</title></programme><programme channel="OnDrama.eg@SD" start="20261206070000 +0000"><title lang="ar">حضرة المتهم أبي</title></programme><programme channel="OnDrama.eg@SD" start="20261206160000 +0000"><title lang="ar">حضرة المتهم أبي</title></programme><programme channel="OnDrama.eg@SD" start="20261206230000 +0000"><title lang="ar">حضرة المتهم أبي</title></programme><programme channel="OnDrama.eg@SD" start="20261207030000 +0000"><title lang="ar">حضرة المتهم أبي</title></programme><programme channel="OnDrama.eg@SD" start="20261207070000 +0000"><title lang="ar">حضرة المتهم أبي</title></programme><programme channel="OnDrama.eg@SD" start="20261207160000 +0000"><title lang="ar">حضرة المتهم أبي</title></programme><programme channel="OnDrama.eg@SD" start="20261207230000 +0000"><title lang="ar">حضرة المتهم أبي</title></programme><programme channel="OnDrama.eg@SD" start="20261208030000 +0000"><title lang="ar">حضرة المتهم أبي</title></programme><programme channel="OnDrama.eg@SD" start="20261208070000 +0000"><title lang="ar">حضرة المتهم أبي</title></programme><programme channel="OnDrama.eg@SD" start="20261208160000 +0000"><title lang="ar">حضرة المتهم أبي</title></programme><programme channel="RotanaDrama.sa@SD" start="20261206210000 +0000"><title lang="ar">قطر صفنطوط</title></programme><programme channel="RotanaDrama.sa@SD" start="20261207010000 +0000"><title lang="ar">ليالي روكسي</title></programme><programme channel="RotanaDrama.sa@SD" start="20261207020000 +0000"><title lang="ar">بيت الأحلام</title></programme><programme channel="RotanaDrama.sa@SD" start="20261207030000 +0000"><title lang="ar">توابع</title></programme><programme channel="RotanaDrama.sa@SD" start="20261207040000 +0000"><title lang="ar">قطر صفنطوط</title></programme><programme channel="RotanaDrama.sa@SD" start="20261207060000 +0000"><title lang="ar">ليالي روكسي</title></programme><programme channel="RotanaDrama.sa@SD" start="20261207090000 +0000"><title lang="ar">بيت الأحلام</title></programme><programme channel="RotanaDrama.sa@SD" start="20261207100000 +0000"><title lang="ar">توابع</title></programme><programme channel="RotanaDrama.sa@SD" start="20261207130000 +0000"><title lang="ar">ليالي روكسي</title></programme><programme channel="RotanaDrama.sa@SD" start="20261207140000 +0000"><title lang="ar">قطر صفنطوط</title></programme><programme channel="RotanaDrama.sa@SD" start="20261207160000 +0000"><title lang="ar">بيت الأحلام</title></programme><programme channel="RotanaDrama.sa@SD" start="20261207180000 +0000"><title lang="ar">ليالي روكسي</title></programme><programme channel="RotanaDrama.sa@SD" start="20261207200000 +0000"><title lang="ar">توابع</title></programme><programme channel="RotanaDrama.sa@SD" start="20261207210000 +0000"><title lang="ar">قطر صفنطوط</title></programme><programme channel="RotanaDrama.sa@SD" start="20261208010000 +0000"><title lang="ar">ليالي روكسي</title></programme><programme channel="RotanaDrama.sa@SD" start="20261208020000 +0000"><title lang="ar">بيت الأحلام</title></programme><programme channel="RotanaDrama.sa@SD" start="20261208030000 +0000"><title lang="ar">توابع</title></programme><programme channel="RotanaDrama.sa@SD" start="20261208040000 +0000"><title lang="ar">قطر صفنطوط</title></programme><programme channel="RotanaDrama.sa@SD" start="20261208060000 +0000"><title lang="ar">ليالي روكسي</title></programme><programme channel="RotanaDrama.sa@SD" start="20261208090000 +0000"><title lang="ar">بيت الأحلام</title></programme><programme channel="RotanaDrama.sa@SD" start="20261208100000 +0000"><title lang="ar">توابع</title></programme><programme channel="RotanaDrama.sa@SD" start="20261208130000 +0000"><title lang="ar">ليالي روكسي</title></programme><programme channel="RotanaDrama.sa@SD" start="20261208140000 +0000"><title lang="ar">قطر صفنطوط</title></programme><programme channel="RotanaDrama.sa@SD" start="20261208160000 +0000"><title lang="ar">بيت الأحلام</title></programme><programme channel="RotanaDrama.sa@SD" start="20261208180000 +0000"><title lang="ar">ليالي روكسي</title></programme><programme channel="RotanaDrama.sa@SD" start="20261208200000 +0000"><title lang="ar">توابع</title></programme><programme channel="RotanaDrama.sa@SD" start="20261208210000 +0000"><title lang="ar">قطر صفنطوط</title></programme><programme channel="RotanaLBC.sa@SD" start="20261205070000 +0000"><title lang="ar">ليل أم البنات</title></programme><programme channel="RotanaLBC.sa@SD" start="20261205080000 +0000"><title lang="ar">المحافظة 15</title></programme><programme channel="RotanaLBC.sa@SD" start="20261205130000 +0000"><title lang="ar">ليل أم البنات</title></programme><programme channel="RotanaLBC.sa@SD" start="20261205140000 +0000"><title lang="ar">المحافظة 15</title></programme><programme channel="RotanaLBC.sa@SD" start="20261205230000 +0000"><title lang="ar">ليل أم البنات</title></programme><programme channel="RotanaLBC.sa@SD" start="20261206000000 +0000"><title lang="ar">المحافظة 15</title></programme><programme channel="RotanaLBC.sa@SD" start="20261206020000 +0000"><title lang="ar">السبع</title></programme><programme channel="RotanaLBC.sa@SD" start="20261206070000 +0000"><title lang="ar">ليل أم البنات</title></programme><programme channel="RotanaLBC.sa@SD" start="20261206080000 +0000"><title lang="ar">المحافظة 15</title></programme><programme channel="RotanaLBC.sa@SD" start="20261206120000 +0000"><title lang="ar">السبع</title></programme><programme channel="RotanaLBC.sa@SD" start="20261206130000 +0000"><title lang="ar">ليل أم البنات</title></programme><programme channel="RotanaLBC.sa@SD" start="20261206140000 +0000"><title lang="ar">المحافظة 15</title></programme><programme channel="RotanaLBC.sa@SD" start="20261206200000 +0000"><title lang="ar">السبع</title></programme><programme channel="RotanaLBC.sa@SD" start="20261206230000 +0000"><title lang="ar">ليل أم البنات</title></programme><programme channel="RotanaLBC.sa@SD" start="20261207000000 +0000"><title lang="ar">المحافظة 15</title></programme><programme channel="RotanaLBC.sa@SD" start="20261207020000 +0000"><title lang="ar">السبع</title></programme><programme channel="RotanaLBC.sa@SD" start="20261207070000 +0000"><title lang="ar">ليل أم البنات</title></programme><programme channel="RotanaLBC.sa@SD" start="20261207080000 +0000"><title lang="ar">المحافظة 15</title></programme><programme channel="RotanaLBC.sa@SD" start="20261207120000 +0000"><title lang="ar">السبع</title></programme><programme channel="RotanaLBC.sa@SD" start="20261207130000 +0000"><title lang="ar">ليل أم البنات</title></programme><programme channel="RotanaLBC.sa@SD" start="20261207140000 +0000"><title lang="ar">المحافظة 15</title></programme><programme channel="RotanaLBC.sa@SD" start="20261207200000 +0000"><title lang="ar">السبع</title></programme><programme channel="RotanaLBC.sa@SD" start="20261207230000 +0000"><title lang="ar">ليل أم البنات</title></programme><programme channel="RotanaLBC.sa@SD" start="20261208000000 +0000"><title lang="ar">المحافظة 15</title></programme><programme channel="RotanaLBC.sa@SD" start="20261208020000 +0000"><title lang="ar">السبع</title></programme><programme channel="RotanaLBC.sa@SD" start="20261208070000 +0000"><title lang="ar">ليل أم البنات</title></programme><programme channel="RotanaLBC.sa@SD" start="20261208080000 +0000"><title lang="ar">المحافظة 15</title></programme><programme channel="RotanaLBC.sa@SD" start="20261208120000 +0000"><title lang="ar">السبع</title></programme><programme channel="RotanaLBC.sa@SD" start="20261208130000 +0000"><title lang="ar">ليل أم البنات</title></programme><programme channel="RotanaLBC.sa@SD" start="20261208140000 +0000"><title lang="ar">المحافظة 15</title></programme><programme channel="RotanaLBC.sa@SD" start="20261208200000 +0000"><title lang="ar">السبع</title></programme><programme channel="SharjahTV.ae@SD" start="20261206034500 +0000"><title lang="ar">تحت الوصاية</title></programme><programme channel="SharjahTV.ae@SD" start="20261206051500 +0000"><title lang="ar">زقاق الجن</title></programme><programme channel="SharjahTV.ae@SD" start="20261206115000 +0000"><title lang="ar">تحت الوصاية</title></programme><programme channel="SharjahTV.ae@SD" start="20261206141000 +0000"><title lang="ar">زقاق الجن</title></programme><programme channel="SharjahTV.ae@SD" start="20261206213000 +0000"><title lang="ar">تحت الوصاية</title></programme><programme channel="SharjahTV.ae@SD" start="20261206233000 +0000"><title lang="ar">زقاق الجن</title></programme><programme channel="SharjahTV.ae@SD" start="20261207034500 +0000"><title lang="ar">تحت الوصاية</title></programme><programme channel="SharjahTV.ae@SD" start="20261207051500 +0000"><title lang="ar">زقاق الجن</title></programme><programme channel="SharjahTV.ae@SD" start="20261207115000 +0000"><title lang="ar">تحت الوصاية</title></programme><programme channel="SharjahTV.ae@SD" start="20261207141000 +0000"><title lang="ar">زقاق الجن</title></programme><programme channel="SharjahTV.ae@SD" start="20261207213000 +0000"><title lang="ar">تحت الوصاية</title></programme><programme channel="SharjahTV.ae@SD" start="20261207233000 +0000"><title lang="ar">زقاق الجن</title></programme><programme channel="SharjahTV.ae@SD" start="20261208034500 +0000"><title lang="ar">تحت الوصاية</title></programme><programme channel="SharjahTV.ae@SD" start="20261208051500 +0000"><title lang="ar">زقاق الجن</title></programme><programme channel="SharjahTV.ae@SD" start="20261208115000 +0000"><title lang="ar">تحت الوصاية</title></programme><programme channel="SharjahTV.ae@SD" start="20261208141000 +0000"><title lang="ar">زقاق الجن</title></programme><programme channel="SharjahTV.ae@SD" start="20261208213000 +0000"><title lang="ar">تحت الوصاية</title></programme><programme channel="Syria2.sy@SD" start="20261205100000 +0000"><title lang="ar">الخروج إلى البئر</title></programme><programme channel="Syria2.sy@SD" start="20261205130000 +0000"><title lang="ar">عائلتي وأنا</title></programme><programme channel="Syria2.sy@SD" start="20261205170000 +0000"><title lang="ar">الخروج إلى البئر</title></programme><programme channel="Syria2.sy@SD" start="20261205210000 +0000"><title lang="ar">رأفت الهجان مصر</title></programme><programme channel="Syria2.sy@SD" start="20261206000000 +0000"><title lang="ar">الخروج إلى البئر</title></programme><programme channel="Syria2.sy@SD" start="20261206010000 +0000"><title lang="ar">مطلوب عروسة مصر</title></programme><programme channel="Syria2.sy@SD" start="20261206030000 +0000"><title lang="ar">عائلتي وأنا</title></programme><programme channel="Syria2.sy@SD" start="20261206100000 +0000"><title lang="ar">الخروج إلى البئر</title></programme><programme channel="Syria2.sy@SD" start="20261206130000 +0000"><title lang="ar">عائلتي وأنا</title></programme><programme channel="Syria2.sy@SD" start="20261206170000 +0000"><title lang="ar">الخروج إلى البئر</title></programme><programme channel="Syria2.sy@SD" start="20261206210000 +0000"><title lang="ar">رأفت الهجان مصر</title></programme><programme channel="Syria2.sy@SD" start="20261207000000 +0000"><title lang="ar">الخروج إلى البئر</title></programme><programme channel="Syria2.sy@SD" start="20261207010000 +0000"><title lang="ar">مطلوب عروسة مصر</title></programme><programme channel="Syria2.sy@SD" start="20261207030000 +0000"><title lang="ar">عائلتي وأنا</title></programme><programme channel="Syria2.sy@SD" start="20261207100000 +0000"><title lang="ar">الخروج إلى البئر</title></programme><programme channel="Syria2.sy@SD" start="20261207130000 +0000"><title lang="ar">عائلتي وأنا</title></programme><programme channel="Syria2.sy@SD" start="20261207170000 +0000"><title lang="ar">الخروج إلى البئر</title></programme><programme channel="Syria2.sy@SD" start="20261207210000 +0000"><title lang="ar">رأفت الهجان مصر</title></programme><programme channel="Syria2.sy@SD" start="20261208000000 +0000"><title lang="ar">الخروج إلى البئر</title></programme><programme channel="Syria2.sy@SD" start="20261208010000 +0000"><title lang="ar">مطلوب عروسة مصر</title></programme><programme channel="Syria2.sy@SD" start="20261208030000 +0000"><title lang="ar">عائلتي وأنا</title></programme><programme channel="Syria2.sy@SD" start="20261208100000 +0000"><title lang="ar">الخروج إلى البئر</title></programme><programme channel="Syria2.sy@SD" start="20261208130000 +0000"><title lang="ar">عائلتي وأنا</title></programme><programme channel="Syria2.sy@SD" start="20261208170000 +0000"><title lang="ar">الخروج إلى البئر</title></programme><programme channel="Syria2.sy@SD" start="20261208210000 +0000"><title lang="ar">رأفت الهجان مصر</title></programme><programme channel="SyriaTV.sy@SD" start="20261207050000 +0000"><title lang="ar">طريق العودة</title></programme><programme channel="SyriaTV.sy@SD" start="20261207090500 +0000"><title lang="ar">الدبور 2</title></programme><programme channel="SyriaTV.sy@SD" start="20261207180500 +0000"><title lang="ar">طريق العودة</title></programme><programme channel="SyriaTV.sy@SD" start="20261208050000 +0000"><title lang="ar">طريق العودة</title></programme><programme channel="SyriaTV.sy@SD" start="20261208090500 +0000"><title lang="ar">الدبور 2</title></programme><programme channel="SyriaTV.sy@SD" start="20261208180500 +0000"><title lang="ar">طريق العودة</title></programme></tv>
