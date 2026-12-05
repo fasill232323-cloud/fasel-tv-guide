@@ -1,0 +1,31 @@
+{
+  "countries": [
+    "sa",
+    "ae",
+    "eg",
+    "iq",
+    "jo",
+    "lb",
+    "sy",
+    "tn",
+    "ma",
+    "dz",
+    "ly",
+    "kw",
+    "bh",
+    "qa",
+    "om",
+    "ye",
+    "ps",
+    "sd",
+    "mr",
+    "so",
+    "dj",
+    "km"
+  ],
+  "exclude": [],
+  "aliases": {
+    "FaselWatania1.tn": "ElWatania1.tn"
+  },
+  "include": []
+}
