@@ -13008,10 +13008,6 @@
     <category lang="ar">ترفيه</category>
     <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-PR168717571/d50335619660913ab13a305b8169c1e8.jpg</image>
   </programme>
-  <programme start="20261205062900 +0000" stop="20261205063700 +0000" channel="Baraem.qa@SD">
-    <title lang="en">The butterfly</title>
-    <category lang="en">Entertainment</category>
-  </programme>
   <programme start="20261205063700 +0000" stop="20261205064000 +0000" channel="Baraem.qa@SD">
     <title lang="en">Let's Sing Together S1 | E7</title>
     <category lang="en">Entertainment</category>
@@ -18336,17 +18332,6 @@
     <episode-num system="onscreen">S03E07</episode-num>
     <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-SN20207/efbeb238aa00f087f71247decdaff205.jpg</image>
   </programme>
-  <programme start="20261205062500 +0000" stop="20261205063500 +0000" channel="CartoonNetworkMENA.uk@SD">
-    <title lang="ar">تين تايتنز، غو!</title>
-    <sub-title lang="ar">كامبفاير!</sub-title>
-    <desc lang="ar">يقدم ذا تايتنز عرضاً مسلياً، ولكن روبن يحذرهم بأن العرض يجب أن يكون مملاً، وإلا سيوقظون الذئاب</desc>
-    <date>20190101</date>
-    <category lang="ar">رسوم متحركة</category>
-    <category lang="ar">أكشن</category>
-    <episode-num system="xmltv_ns">4.42.0/1</episode-num>
-    <episode-num system="onscreen">S05E43</episode-num>
-    <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-PR693489/d902f797ab53897d3303056c8d1bfcea.jpg</image>
-  </programme>
   <programme start="20261205063500 +0000" stop="20261205064500 +0000" channel="CartoonNetworkMENA.uk@SD">
     <title lang="ar">تين تايتنز، غو!</title>
     <sub-title lang="ar">وات وي ليرند آت كامب</sub-title>
@@ -20914,11 +20899,6 @@
     <episode-num system="xmltv_ns">2.37.0/1</episode-num>
     <episode-num system="onscreen">S03E38</episode-num>
     <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-PR693489/d902f797ab53897d3303056c8d1bfcea.jpg</image>
-  </programme>
-  <programme start="20261205061500 +0000" stop="20261205063500 +0000" channel="CartoonitoMENA.uk@SD">
-    <title lang="de">PAW Patrol - Helfer auf vier Pfoten VIII (31)</title>
-    <date>20210101</date>
-    <category lang="de">seriál</category>
   </programme>
   <programme start="20261205063500 +0000" stop="20261205070500 +0000" channel="CartoonitoMENA.uk@SD">
     <title lang="de">Neue Geschichten vom Pumuckl II (6)</title>
@@ -26336,12 +26316,6 @@
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/6/3/15183362.jpg" />
     <image>http://static-cdn.tv.sfr.net/data/img/pl/2/6/3/15183362.jpg</image>
   </programme>
-  <programme start="20261205061000 +0000" stop="20261205063500 +0000" channel="ElWatania1.tn@SD">
-    <title lang="en">Selselat O'lama' Al Moslmeen</title>
-    <desc lang="en">Highlights of the most famous figures in Islamic history, focusing on their achievements and role in bringing prosperity and progress to the Islamic world.</desc>
-    <icon src="https://services.sg101.prd.sctv.ch/content/imagestv/program/p32850370ih10aa_Iconic_w1920.webp" />
-    <image>https://services.sg101.prd.sctv.ch/content/imagestv/program/p32850370ih10aa_Iconic_w1920.webp</image>
-  </programme>
   <programme start="20261205063500 +0000" stop="20261205070500 +0000" channel="ElWatania1.tn@SD">
     <title lang="en">ام الياسمين</title>
     <desc lang="en">The people of Nablus live in a state of tension with the outbreak of the Al-Buraq revolution in the city of Jerusalem and its arrival in their city, as it has reached all Palestinian cities.</desc>
@@ -27171,10 +27145,6 @@
   </programme>
   <programme start="20261206000000 +0000" stop="20261206235959 +0000" channel="FIFAPlus.uk">
     <title lang="ar">جدول البرامج غير متاح</title>
-  </programme>
-  <programme start="20261205063055 +0000" stop="20261205063426 +0000" channel="Fairuz.sa@HD">
-    <title lang="ar">حبيتك بالصيف</title>
-    <category lang="ar">CONCERT</category>
   </programme>
   <programme start="20261205063426 +0000" stop="20261205064029 +0000" channel="Fairuz.sa@HD">
     <title lang="ar">بحبك يا لبنان</title>
@@ -40773,10 +40743,6 @@
     <category lang="fr">Magazine d'information</category>
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/6/1/15193162.jpg" />
     <image>http://static-cdn.tv.sfr.net/data/img/pl/2/6/1/15193162.jpg</image>
-  </programme>
-  <programme start="20261205062900 +0000" stop="20261205063400 +0000" channel="JeemTV.qa@SD">
-    <title lang="en">LaLe Ki LoLu - Winter China</title>
-    <category lang="en">Kids</category>
   </programme>
   <programme start="20261205063400 +0000" stop="20261205064000 +0000" channel="JeemTV.qa@SD">
     <title lang="en">LaLe Ki LoLu - Ancient Egypt</title>
@@ -55178,10 +55144,6 @@
     <title lang="en">Humanity First Conference Address</title>
     <desc lang="en">Concluding address delivered by Hazrat Mirza Masroor Ahmad (may Allah be his Helper) on the occasion of the Humanity First International Conference 2025. Recorded on November 30, 2025.</desc>
   </programme>
-  <programme start="20261205060000 +0000" stop="20261205063500 +0000" channel="MTV.lb@SD">
-    <title lang="ar">نشرة الأخبار الصباحية</title>
-    <desc lang="ar">ابدأ يومك مع كل التطورات المهمة عبر النشرة الصباحية</desc>
-  </programme>
   <programme start="20261205063500 +0000" stop="20261205120000 +0000" channel="MTV.lb@SD">
     <title lang="ar">ALIVE</title>
     <desc lang="ar">برنامج صباحي نابض بالحياة يضم فقرات حيوية وضيوفاً وجرعة يومية من الإلهام.</desc>
@@ -59004,15 +58966,6 @@
     <episode-num system="xmltv_ns">3.8.0/1</episode-num>
     <episode-num system="onscreen">S04E09</episode-num>
     <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-SR8401/96155b6890b22a1542c142ef4ca18641.jpg</image>
-  </programme>
-  <programme start="20261205061000 +0000" stop="20261205063500 +0000" channel="NickelodeonArabia.ae@SD">
-    <title lang="ar">ذا لاود هاوس</title>
-    <sub-title lang="ar">سلفي إمبروفمنت/ نو بليس لايك هومسكول</sub-title>
-    <desc lang="ar">نتابع المغامرات المجنونة التي قام بها لينكولن لاود البالغ من العمر 11 عامًا وأخواته العشر منفردة جدًا - لوري، ليني، لونا، لوان، لين، لوسي، لانا، لولا، ليزا وليلي!</desc>
-    <category lang="ar">عائلي</category>
-    <episode-num system="xmltv_ns">2.3.0/1</episode-num>
-    <episode-num system="onscreen">S03E04</episode-num>
-    <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-SN739747725/b4c0bc29acc2c7e307c3262ec5b2119c.jpg</image>
   </programme>
   <programme start="20261205063500 +0000" stop="20261205065500 +0000" channel="NickelodeonArabia.ae@SD">
     <title lang="ar">ذا لاود هاوس</title>
@@ -68738,9 +68691,6 @@
     <episode-num system="onscreen">S01E01</episode-num>
     <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-PR1306112187/e2b2ffed4a089ccb58662330eaf47c40.jpg</image>
   </programme>
-  <programme start="20261205062725 +0000" stop="20261205063428 +0000" channel="RabehSaqer.sa@HD">
-    <title lang="ar">شاب الشعر</title>
-  </programme>
   <programme start="20261205063428 +0000" stop="20261205064053 +0000" channel="RabehSaqer.sa@HD">
     <title lang="ar">وين انت</title>
   </programme>
@@ -72699,11 +72649,6 @@
     <desc lang="ar">الثعلب المخترع يبتكر اختراعات يومياً له ولأصدقائه الحيوانات في الحي، ويعيشون قصصاً ومغامرات ممتعة وتعليمية.</desc>
     <image>https://img.roya.tv/imagechanger/Size03Q40R169/storage/app/public/images/programs/1407/9FyFmXj926WsS8u.webp</image>
   </programme>
-  <programme start="20261205061313 +0000" stop="20261205063715 +0000" channel="RoyaKitchen.jo@SD">
-    <title lang="ar">مطبخ رؤيا</title>
-    <desc lang="ar">برنامج يقدم مقادير وطرق تحضير المأكولات والأطباق المحلية والعربيه والعالمية .</desc>
-    <image>https://img.roya.tv/imagechanger/Size03Q40R169/storage/app/public/images/programs/171/l1IixeEFejn0PUD.webp</image>
-  </programme>
   <programme start="20261205063715 +0000" stop="20261205064726 +0000" channel="RoyaKitchen.jo@SD">
     <title lang="ar">مطبخ رؤيا مع نبيل - موسم 2022</title>
     <desc lang="ar">برنامج طبخ حي من تقديم الشيف نضال البريحي يتضمن عرض لاشهر الوصفات المحلية والعربيه و العالميه بالاضافة الى الوصفات الرمضانية، يحتوي على عدة فقرات مرتبطة بالمطبخ وبعض التقارير المميزة</desc>
@@ -74836,10 +74781,6 @@
   <programme start="20261206180000 +0000" stop="20261206192000 +0000" channel="StarMoviesMiddleEast.ae@SD">
     <title lang="ar">ترانسبورتر</title>
     <category lang="ar">أفلام</category>
-  </programme>
-  <programme start="20261205063300 +0000" stop="20261205063700 +0000" channel="StarWorldMiddleEast.ae@SD">
-    <title lang="ar">Monskey EP 10 - The Marching Army</title>
-    <category lang="ar">ترفيه</category>
   </programme>
   <programme start="20261205063700 +0000" stop="20261205064400 +0000" channel="StarWorldMiddleEast.ae@SD">
     <title lang="ar">THE POLOS S1 | E10</title>
