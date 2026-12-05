@@ -45003,12 +45003,6 @@
     <episode-num system="xmltv_ns">5.50.0/1</episode-num>
     <episode-num system="onscreen">S06E51</episode-num>
   </programme>
-  <programme start="20261205063000 +0000" stop="20261205063800 +0000" channel="MBC3.ae@SD">
-    <title lang="fr">Hey Duggee</title>
-    <desc lang="fr">Meet Duggee, a big lovable dog who runs a club for pre-schoolers that inspires children to have fun, be energetic, and – most of all – to do things!</desc>
-    <episode-num system="xmltv_ns">2.16.0/1</episode-num>
-    <episode-num system="onscreen">S03E17</episode-num>
-  </programme>
   <programme start="20261205063800 +0000" stop="20261205064500 +0000" channel="MBC3.ae@SD">
     <title lang="fr">Hey Duggee</title>
     <desc lang="fr">Meet Duggee, a big lovable dog who runs a club for pre-schoolers that inspires children to have fun, be energetic, and – most of all – to do things!</desc>
