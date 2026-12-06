@@ -20146,10 +20146,6 @@
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/7/1/15178173.jpg" />
     <image>http://static-cdn.tv.sfr.net/data/img/pl/3/7/1/15178173.jpg</image>
   </programme>
-  <programme start="20261206100000 +0000" stop="20261206101600 +0000" channel="EuronewsEnglish.fr@SD">
-    <title lang="ar">الأخبار</title>
-    <category lang="ar">أخبار</category>
-  </programme>
   <programme start="20261206101600 +0000" stop="20261206103000 +0000" channel="EuronewsEnglish.fr@SD">
     <title lang="ar">مناقشات اوروبية</title>
     <category lang="ar">ترفيه</category>
@@ -20347,10 +20343,6 @@
   </programme>
   <programme start="20261207000000 +0000" stop="20261207235959 +0000" channel="FIFAPlus.uk">
     <title lang="ar">جدول البرامج غير متاح</title>
-  </programme>
-  <programme start="20261206101024 +0000" stop="20261206101601 +0000" channel="Fairuz.sa@HD">
-    <title lang="ar">سألتك حبيبي</title>
-    <category lang="ar">CONCERT</category>
   </programme>
   <programme start="20261206101601 +0000" stop="20261206101927 +0000" channel="Fairuz.sa@HD">
     <title lang="ar">تبقى ميل</title>
@@ -22961,12 +22953,6 @@
   <programme start="20261207200000 +0000" stop="20261207205000 +0000" channel="Fatafeat.ae@SD">
     <title lang="en">Tahqeqat Al Kawareth Al Jawyia - Deadly Display</title>
     <category lang="en">Factual</category>
-  </programme>
-  <programme start="20261206101200 +0000" stop="20261206101800 +0000" channel="FixFoxi.de@SD">
-    <title lang="de">Die Fixies</title>
-    <desc lang="de">Die Fixies sind winzige, menschenähnliche Wesen, die heimlich Geräte und Maschinen reparieren. Gemeinsam mit Tom Thomas erleben Simka und Nolik spannende Abenteuer und lösen jedes technische Problem.</desc>
-    <icon src="https://services.sg101.prd.sctv.ch/content/imagestv/program/p33892473ih8aa_Iconic_w1920.webp" />
-    <image>https://services.sg101.prd.sctv.ch/content/imagestv/program/p33892473ih8aa_Iconic_w1920.webp</image>
   </programme>
   <programme start="20261206101800 +0000" stop="20261206103000 +0000" channel="FixFoxi.de@SD">
     <title lang="de">Die Fixies</title>
@@ -46278,14 +46264,6 @@
   <programme start="20261207114802 +0000" stop="20261207235959 +0000" channel="MoviesAction.sa@SD">
     <title lang="ar">جدول البرامج غير متاح</title>
   </programme>
-  <programme start="20261206084650 +0000" stop="20261206101650 +0000" channel="MoviesThriller.sa@SD">
-    <title lang="ar">Shark Bait</title>
-    <desc lang="ar">عندما تسرق مجموعة من الأصدقاء اثنين من الزلاجات النفاثة وينطلقون بها إلى البحر، ينتهي بهم الأمر في حادث مروع ويكافحون للعودة إلى البر.</desc>
-    <category lang="ar">إثارة</category>
-    <category lang="ar">أجنبي</category>
-    <category lang="ar">رعب</category>
-    <image>https://shahid.mbc.net/mediaObject/2023/AmrAhmed/Ramadan/Thump_Shark_Bait/original/Thump_Shark_Bait.jpg</image>
-  </programme>
   <programme start="20261206101650 +0000" stop="20261206120150 +0000" channel="MoviesThriller.sa@SD">
     <title lang="ar">Mindcage</title>
     <desc lang="ar">يطلب محققان المساعدة من قاتل متسلسل مسجون يدعى الفنان، بعد ظهور قاتل مقلد له. فينطلقان في رحلة خطرة داخل ذهن شخص مختل عقليا.</desc>
@@ -49089,9 +49067,6 @@
   </programme>
   <programme start="20261207000000 +0000" stop="20261207235959 +0000" channel="PanoramaFM.sa@SD">
     <title lang="ar">جدول البرامج غير متاح</title>
-  </programme>
-  <programme start="20261206101236 +0000" stop="20261206101632 +0000" channel="RabehSaqer.sa@HD">
-    <title lang="ar">مغروره</title>
   </programme>
   <programme start="20261206101632 +0000" stop="20261206102443 +0000" channel="RabehSaqer.sa@HD">
     <title lang="ar">منتهى الرقة</title>
