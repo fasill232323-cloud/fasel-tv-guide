@@ -20390,10 +20390,6 @@
   <programme start="20261207000000 +0000" stop="20261207235959 +0000" channel="FIFAPlus.uk">
     <title lang="ar">جدول البرامج غير متاح</title>
   </programme>
-  <programme start="20261206100121 +0000" stop="20261206100724 +0000" channel="Fairuz.sa@HD">
-    <title lang="ar">بحبك يا لبنان</title>
-    <category lang="ar">CONCERT</category>
-  </programme>
   <programme start="20261206100724 +0000" stop="20261206101024 +0000" channel="Fairuz.sa@HD">
     <title lang="ar">أنا لحبيبي</title>
     <category lang="ar">CONCERT</category>
@@ -49243,9 +49239,6 @@
   </programme>
   <programme start="20261207000000 +0000" stop="20261207235959 +0000" channel="PanoramaFM.sa@SD">
     <title lang="ar">جدول البرامج غير متاح</title>
-  </programme>
-  <programme start="20261206100346 +0000" stop="20261206100733 +0000" channel="RabehSaqer.sa@HD">
-    <title lang="ar">وكالة أنباء</title>
   </programme>
   <programme start="20261206100733 +0000" stop="20261206101236 +0000" channel="RabehSaqer.sa@HD">
     <title lang="ar">كل مازاد</title>
