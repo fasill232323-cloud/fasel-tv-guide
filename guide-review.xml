@@ -1132,12 +1132,6 @@
     <display-name>آي فيلم</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/b/b9/IFILM.png" />
   </channel>
-  <programme start="20261206100000 +0000" stop="20261206101500 +0000" channel="2MMonde.ma@SD">
-    <title lang="en">Sabahiyat 2M</title>
-    <desc lang="en">A panel of experts answers viewers' questions on various topics such as health, beauty, fashion and cooking.</desc>
-    <icon src="https://services.sg101.prd.sctv.ch/content/imagestv/program/p18648016ih10aa_Iconic_w1920.webp" />
-    <image>https://services.sg101.prd.sctv.ch/content/imagestv/program/p18648016ih10aa_Iconic_w1920.webp</image>
-  </programme>
   <programme start="20261206101500 +0000" stop="20261206110000 +0000" channel="2MMonde.ma@SD">
     <title lang="en">Al Amanah</title>
     <desc lang="en">Morad, a dedicated officer, finds himself in a difficult situation after killing a man by mistake. Later, he feels that he is obligated to take care of the man's wife and son.</desc>
@@ -6567,12 +6561,6 @@
     <category lang="fr">Magazine de société</category>
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/4/4/15195448.jpg" />
     <image>http://static-cdn.tv.sfr.net/data/img/pl/8/4/4/15195448.jpg</image>
-  </programme>
-  <programme start="20261206100000 +0000" stop="20261206101500 +0000" channel="AlMasriyah.eg@SD">
-    <title lang="en">Akhbar Mesr</title>
-    <desc lang="en">The host presents the latest political and socio-economic top stories and numerous updates from different parts of the country.</desc>
-    <icon src="https://services.sg101.prd.sctv.ch/content/imagestv/program/p18607752ih10ab_Iconic_w1920.webp" />
-    <image>https://services.sg101.prd.sctv.ch/content/imagestv/program/p18607752ih10ab_Iconic_w1920.webp</image>
   </programme>
   <programme start="20261206101500 +0000" stop="20261206104500 +0000" channel="AlMasriyah.eg@SD">
     <title lang="en">Al Telefezyoun Al Arabi</title>
@@ -17830,13 +17818,6 @@
     <icon src="https://services.sg101.prd.sctv.ch/content/imagestv/program/p25214688ih8aa_Iconic_w1920.webp" />
     <image>https://services.sg101.prd.sctv.ch/content/imagestv/program/p25214688ih8aa_Iconic_w1920.webp</image>
   </programme>
-  <programme start="20261206095000 +0000" stop="20261206101500 +0000" channel="DisneyChannelEMEA.uk@SD">
-    <title lang="en">Phineas and Ferb</title>
-    <desc lang="en">Candace thinks her day will be easy peasy when the boys actually ask for her to get Mom.</desc>
-    <episode-num system="xmltv_ns">3.178.0/1</episode-num>
-    <episode-num system="onscreen">S04E179</episode-num>
-    <image>https://androme.melitacable.com/media/images/epg/e3/92/568280c3d1457ad31e601b8be5bbe806?form=epg-card-6</image>
-  </programme>
   <programme start="20261206101500 +0000" stop="20261206104000 +0000" channel="DisneyChannelEMEA.uk@SD">
     <title lang="en">Big City Greens</title>
     <desc lang="en">Chip enacts his ultimate revenge plan by framing the Green family for ruining Big City and turning everyone against them.</desc>
@@ -25964,11 +25945,6 @@
     <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261201/70/000621597748e87f6bcc.jpg" />
     <image>https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261201/75/000621597747e87f6bcc.jpg</image>
   </programme>
-  <programme start="20261206101400 +0000" stop="20261206101500 +0000" channel="France24.fr@English">
-    <title lang="en">Introduction</title>
-    <desc lang="en">An informative segment introducing key topics, concepts, personalities or events, providing essential background and context.</desc>
-    <image>https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/PROGRAM/LIVETV_PROGRAM_FRANCE_24_1608082_06DEC154400_06DEC154500/images/LANDSCAPE_169/1710845727000_FRANCE24_Introduction_1608082.jpg</image>
-  </programme>
   <programme start="20261206101500 +0000" stop="20261206103000 +0000" channel="France24.fr@English">
     <title lang="en">Talking Europe Part 1</title>
     <desc lang="en">Politicians, activists and researchers debate the issues facing the EU and a 'guest of the week' offers their insight in a long-format interview that gets to the heart of the matter.</desc>
@@ -27208,14 +27184,6 @@
     <title lang="en">Bulletin</title>
     <desc lang="en">Join our lively host as they break down the latest political news and more, delivering a quick and easy-to-understand summary of today's top headlines you won't want to miss!</desc>
     <image>https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/PROGRAM/LIVETV_PROGRAM_FRANCE_24_1310653_08DEC160000_08DEC161500/images/LANDSCAPE_169/1727261125000_FRANCE24_Bulletin_1310653.jpg</image>
-  </programme>
-  <programme start="20261206101300 +0000" stop="20261206101500 +0000" channel="France24.fr@EnglishHD">
-    <title lang="en">Introduction</title>
-    <desc lang="en">The host provides an introduction to the latest stories and developments from around the world, offering insightful analysis of current events.</desc>
-    <category lang="en">News</category>
-    <country lang="en">GB</country>
-    <episode-num system="xmltv_ns">60969999.560578777.0/1</episode-num>
-    <episode-num system="onscreen">S60970000E560578778</episode-num>
   </programme>
   <programme start="20261206101500 +0000" stop="20261206103000 +0000" channel="France24.fr@EnglishHD">
     <title lang="en">Talking Europe</title>
@@ -35536,9 +35504,6 @@
     <episode-num system="xmltv_ns">0.9.0/1</episode-num>
     <episode-num system="onscreen">S01E10</episode-num>
     <image>https://shahid.mbc.net/mediaObject/35748d6d-3652-4855-8c69-0a9f84cb786d</image>
-  </programme>
-  <programme start="20261206095900 +0000" stop="20261206101500 +0000" channel="MBC2.ae@SD">
-    <title lang="ar">جدول البرامج غير متاح</title>
   </programme>
   <programme start="20261206101500 +0000" stop="20261206121100 +0000" channel="MBC2.ae@SD">
     <title lang="ar">بلينديد</title>
@@ -44482,10 +44447,6 @@
   <programme start="20261207000000 +0000" stop="20261207235959 +0000" channel="MTV.lb@SD">
     <title lang="ar">جدول البرامج غير متاح</title>
   </programme>
-  <programme start="20261206093000 +0000" stop="20261206101500 +0000" channel="MTV80s.uk@SD">
-    <title lang="ar">ذي إنكريدبول دكتور بول (موسم 17، حلقة2)</title>
-    <category lang="ar">برامج واقعية</category>
-  </programme>
   <programme start="20261206101500 +0000" stop="20261206110000 +0000" channel="MTV80s.uk@SD">
     <title lang="ar">ذي إنكريدبول دكتور بول (موسم 16، حلقة15)</title>
     <category lang="ar">برامج واقعية</category>
@@ -45259,10 +45220,6 @@
     <episode-num system="xmltv_ns">5.17.0/1</episode-num>
     <episode-num system="onscreen">S06E18</episode-num>
     <image>https://shahid.mbc.net/mediaObject/24765b74-a96c-47f2-8a90-a9da6be15dba</image>
-  </programme>
-  <programme start="20261206100000 +0000" stop="20261206101500 +0000" channel="MasperoZaman.eg@SD">
-    <title lang="ar">برنامج الدين المعاملة</title>
-    <image>https://media0110.elcinema.com/blank_photos/150x200.jpg</image>
   </programme>
   <programme start="20261206101500 +0000" stop="20261206110000 +0000" channel="MasperoZaman.eg@SD">
     <title lang="ar">رابعة تعود</title>
@@ -47450,16 +47407,6 @@
     <category lang="ar">رعب</category>
     <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-PR694089/92366d8fa70e0dd14e6616840ff4d5f1.jpg</image>
   </programme>
-  <programme start="20261206094500 +0000" stop="20261206101500 +0000" channel="OSNShowcase.ae@SD">
-    <title lang="ar">فييب</title>
-    <sub-title lang="ar">آيوا</sub-title>
-    <desc lang="ar">تقيم سيلينا حملاتها السابقة والحالية. تثير حياة يونان الشخصية اهتمام الصحافة. ايمي تتخذ قرارا هاما.</desc>
-    <date>20190101</date>
-    <category lang="ar">كوميدي</category>
-    <episode-num system="xmltv_ns">6.0.0/1</episode-num>
-    <episode-num system="onscreen">S07E01</episode-num>
-    <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-PR622948/4cf7c350376a99db948bcd152a52ceba.jpg</image>
-  </programme>
   <programme start="20261206101500 +0000" stop="20261206104500 +0000" channel="OSNShowcase.ae@SD">
     <title lang="ar">فييب</title>
     <sub-title lang="ar">عطلة نهاية الأسبوع الاستكشافية</sub-title>
@@ -48653,9 +48600,6 @@
   </programme>
   <programme start="20261207193000 +0000" stop="20261207203000 +0000" channel="OmanTV.om">
     <title lang="ar">نظر عيني - الحلقة 26</title>
-  </programme>
-  <programme start="20261206100000 +0000" stop="20261206101500 +0000" channel="OmanTVCultural.om">
-    <title lang="ar">R2 أخبار الثقافة</title>
   </programme>
   <programme start="20261206101500 +0000" stop="20261206103000 +0000" channel="OmanTVCultural.om">
     <title lang="ar">البرنامج الثقافي مقاهي عتيقة - الحلقة 7</title>
@@ -62129,10 +62073,6 @@
   </programme>
   <programme start="20261208070000 +0000" stop="20261208110000 +0000" channel="beINSports8.qa@USA">
     <title lang="en">SIGN OFF</title>
-  </programme>
-  <programme start="20261206080000 +0000" stop="20261206101500 +0000" channel="beINSports9.qa@MENA">
-    <title lang="ar">Longines Global Champions Tour - Monaco Jumping - Against The Clock With Jump Off</title>
-    <category lang="ar">الفروسية</category>
   </programme>
   <programme start="20261206101500 +0000" stop="20261206123500 +0000" channel="beINSports9.qa@MENA">
     <title lang="ar">Longines Global Champions Tour - Monaco Jumping - Grand Prix</title>
