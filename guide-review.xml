@@ -14183,10 +14183,6 @@
     <episode-num system="onscreen">S08E07</episode-num>
     <image>https://androme.melitacable.com/media/images/epg/d0/ec/ac146480e079ba248576d63917ac906d?form=epg-card-6</image>
   </programme>
-  <programme start="20261206100000 +0000" stop="20261206101300 +0000" channel="CNNArabic.ae@SD">
-    <title lang="ar">الأخبار</title>
-    <category lang="ar">أخبار</category>
-  </programme>
   <programme start="20261206101300 +0000" stop="20261206110000 +0000" channel="CNNArabic.ae@SD">
     <title lang="ar">منتدى الصحافة</title>
     <category lang="ar">ترفيه</category>
@@ -25968,11 +25964,6 @@
     <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261201/70/000621597748e87f6bcc.jpg" />
     <image>https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261201/75/000621597747e87f6bcc.jpg</image>
   </programme>
-  <programme start="20261206100000 +0000" stop="20261206101400 +0000" channel="France24.fr@English">
-    <title lang="en">News</title>
-    <desc lang="en">Join our lively host as they break down the latest political news and more, delivering a quick and easy-to-understand summary of today's top headlines you won't want to miss!</desc>
-    <image>https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/PROGRAM/LIVETV_PROGRAM_FRANCE_24_311024_06DEC153000_06DEC154400/images/LANDSCAPE_169/1719439424000_FRANCE24_News_311024.jpg</image>
-  </programme>
   <programme start="20261206101400 +0000" stop="20261206101500 +0000" channel="France24.fr@English">
     <title lang="en">Introduction</title>
     <desc lang="en">An informative segment introducing key topics, concepts, personalities or events, providing essential background and context.</desc>
@@ -27217,14 +27208,6 @@
     <title lang="en">Bulletin</title>
     <desc lang="en">Join our lively host as they break down the latest political news and more, delivering a quick and easy-to-understand summary of today's top headlines you won't want to miss!</desc>
     <image>https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/PROGRAM/LIVETV_PROGRAM_FRANCE_24_1310653_08DEC160000_08DEC161500/images/LANDSCAPE_169/1727261125000_FRANCE24_Bulletin_1310653.jpg</image>
-  </programme>
-  <programme start="20261206100000 +0000" stop="20261206101300 +0000" channel="France24.fr@EnglishHD">
-    <title lang="en">News</title>
-    <desc lang="en">An international news bulletin, presented live from the newsroom.</desc>
-    <category lang="en">News</category>
-    <country lang="en">FR</country>
-    <episode-num system="xmltv_ns">44559999.560578776.0/1</episode-num>
-    <episode-num system="onscreen">S44560000E560578777</episode-num>
   </programme>
   <programme start="20261206101300 +0000" stop="20261206101500 +0000" channel="France24.fr@EnglishHD">
     <title lang="en">Introduction</title>
@@ -32117,10 +32100,6 @@
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/6/1/15193164.jpg" />
     <image>http://static-cdn.tv.sfr.net/data/img/pl/4/6/1/15193164.jpg</image>
   </programme>
-  <programme start="20261206100900 +0000" stop="20261206101400 +0000" channel="JeemTV.qa@SD">
-    <title lang="en">Little Lola Visits the City - Green Car</title>
-    <category lang="en">Kids</category>
-  </programme>
   <programme start="20261206101400 +0000" stop="20261206102000 +0000" channel="JeemTV.qa@SD">
     <title lang="en">Little Lola Visits the City - Rabbit</title>
     <category lang="en">Kids</category>
@@ -35804,17 +35783,6 @@
     <category lang="ar">أجنبي</category>
     <category lang="ar">سيرة ذاتية</category>
     <image>https://shahid.mbc.net/mediaObject/2024/Hanin/Jun/Thump_Ip_Man4The_Finale/original/Thump_Ip_Man4The_Finale.jpg</image>
-  </programme>
-  <programme start="20261206100000 +0000" stop="20261206101300 +0000" channel="MBC3.ae@SD">
-    <title lang="ar">Hungry Brain الموسم 2 الحلقة 76</title>
-    <desc lang="ar">هذه وجهة جميع الأطفال المتعطشين للمعرفة، فاستعدوا لاكتشاف عالم مليء بالمعلومات عن التاريخ والعلوم والرياضة والحيوانات والسحر وأكثر من ذلك بكثير!</desc>
-    <category lang="ar">عائلي</category>
-    <category lang="ar">ترفيه</category>
-    <category lang="ar">تعليمي</category>
-    <category lang="ar">قريباً</category>
-    <episode-num system="xmltv_ns">1.75.0/1</episode-num>
-    <episode-num system="onscreen">S02E76</episode-num>
-    <image>https://shahid.mbc.net/mediaObject/2024/Amjad/jan/Thump_Hungry_Brain/original/Thump_Hungry_Brain.jpg</image>
   </programme>
   <programme start="20261206101300 +0000" stop="20261206103000 +0000" channel="MBC3.ae@SD">
     <title lang="ar">هانغري براين موسم 2 حلقة 77</title>
@@ -54727,10 +54695,6 @@
     <title lang="ar">3 ترانسبورتر</title>
     <category lang="ar">أفلام</category>
   </programme>
-  <programme start="20261206095900 +0000" stop="20261206101400 +0000" channel="StarWorldMiddleEast.ae@SD">
-    <title lang="ar">NILS HOLGERSSON EP 4 - Into the Lions Den</title>
-    <category lang="ar">ترفيه</category>
-  </programme>
   <programme start="20261206101400 +0000" stop="20261206102500 +0000" channel="StarWorldMiddleEast.ae@SD">
     <title lang="ar">TASHI EP 18 - Tashi &amp; the Mixed up Monster</title>
     <category lang="ar">ترفيه</category>
@@ -57875,10 +57839,6 @@
     <title lang="ar">سوبر موم S1</title>
     <category lang="ar">مسلسلات</category>
   </programme>
-  <programme start="20261206081500 +0000" stop="20261206101400 +0000" channel="beINMovies1Premiere.qa@SD">
-    <title lang="ar">السباق نحو المجد: أودي في مواجهة لانشيا</title>
-    <category lang="ar">أفلام</category>
-  </programme>
   <programme start="20261206101400 +0000" stop="20261206115900 +0000" channel="beINMovies1Premiere.qa@SD">
     <title lang="ar">إعادة البناء</title>
     <category lang="ar">أفلام</category>
@@ -58081,10 +58041,6 @@
   </programme>
   <programme start="20261207182900 +0000" stop="20261207195900 +0000" channel="beINMovies3Drama.qa@SD">
     <title lang="ar">فيراري: سباق نحو الخلود</title>
-    <category lang="ar">أفلام</category>
-  </programme>
-  <programme start="20261206081400 +0000" stop="20261206101400 +0000" channel="beINMovies4Family.qa@SD">
-    <title lang="ar">قشعريرة</title>
     <category lang="ar">أفلام</category>
   </programme>
   <programme start="20261206101400 +0000" stop="20261206114400 +0000" channel="beINMovies4Family.qa@SD">
