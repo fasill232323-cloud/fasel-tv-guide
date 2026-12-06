@@ -36962,10 +36962,6 @@
   <programme start="20261208000000 +0000" stop="20261208235959 +0000" channel="FIFAPlus.uk">
     <title lang="ar">جدول البرامج غير متاح</title>
   </programme>
-  <programme start="20261206132855 +0000" stop="20261206133213 +0000" channel="Fairuz.sa@HD">
-    <title lang="ar">علموني</title>
-    <category lang="ar">Musical</category>
-  </programme>
   <programme start="20261206133213 +0000" stop="20261206133546 +0000" channel="Fairuz.sa@HD">
     <title lang="ar">سأل الحلو</title>
     <category lang="ar">CONCERT</category>
@@ -85080,15 +85076,6 @@
     <category lang="ar">تشويق</category>
     <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-PR188064/575cb011c490c8d4c4ff853c8599ea72.jpg</image>
   </programme>
-  <programme start="20261206130900 +0000" stop="20261206133200 +0000" channel="OSNMoviesHollywood.ae@SD">
-    <title lang="ar">نيبرهوود وتش</title>
-    <sub-title lang="ar">أليس الحب شيئًا رائعًا؟</sub-title>
-    <desc lang="ar">لا تقتصر العلاقة العاطفية دائماً على العشاء على ضوء الشموع والرحلات الرومانسية؛ فهي تتطلب الصبر والجهد وروح الدعابة.</desc>
-    <category lang="ar">أسلوب حياة</category>
-    <episode-num system="xmltv_ns">0.15.0/1</episode-num>
-    <episode-num system="onscreen">S01E16</episode-num>
-    <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-PR685855935/31bb14e09314fe8ac67edf821ef5f991.jpg</image>
-  </programme>
   <programme start="20261206133200 +0000" stop="20261206141900 +0000" channel="OSNMoviesHollywood.ae@SD">
     <title lang="ar">داون هوم فاب</title>
     <sub-title lang="ar">نبدأ بالتجديد</sub-title>
@@ -92727,9 +92714,6 @@
     <episode-num system="onscreen">S01E01</episode-num>
     <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-PR1306112187/e2b2ffed4a089ccb58662330eaf47c40.jpg</image>
   </programme>
-  <programme start="20261206132137 +0000" stop="20261206133048 +0000" channel="RabehSaqer.sa@HD">
-    <title lang="ar">صدقيني</title>
-  </programme>
   <programme start="20261206133048 +0000" stop="20261206133740 +0000" channel="RabehSaqer.sa@HD">
     <title lang="ar">مثل الزمن يا صاحبي</title>
   </programme>
@@ -98715,11 +98699,6 @@
     <title lang="ar">فترة الاطفال - أغاني رؤيا أطفال</title>
     <desc lang="ar">اغاني تهدف الى تطوير ومساعدة المهارات التعليمية, التعريفية والإجتماعية لدى الطفل بالإضافة لتطوير الثقة بالنفس وتشجيع حب الاستطلاع. تقدم أغاني رؤيا كيدزعدد من النصائح الصحية والقيم التربوية بطريقة بسيطة وشيقة.</desc>
     <image>https://img.roya.tv/imagechanger/Size03Q40R169/storage/app/public/images/programs/723/4ELVoITJ2JQbSbw.webp</image>
-  </programme>
-  <programme start="20261206131333 +0000" stop="20261206133159 +0000" channel="RoyaKitchen.jo@SD">
-    <title lang="ar">مطبخ رؤيا - المطبخ الآسيوي</title>
-    <desc lang="ar">اشهى وصفات المطبخ الاسيوي ضمن مطبخ رؤيا.</desc>
-    <image>https://img.roya.tv/imagechanger/Size02Q40R169/storage/app/public/images/programs/184/uTX4LjMnBH67yc8.webp</image>
   </programme>
   <programme start="20261206133159 +0000" stop="20261206133727 +0000" channel="RoyaKitchen.jo@SD">
     <title lang="ar">مطبخ رؤيا - عصائر وأطباق صحية</title>
