@@ -10990,10 +10990,6 @@
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/4/4/15195448.jpg" />
     <image>http://static-cdn.tv.sfr.net/data/img/pl/8/4/4/15195448.jpg</image>
   </programme>
-  <programme start="20261206095600 +0000" stop="20261206100800 +0000" channel="Baraem.qa@SD">
-    <title lang="en">Cosmicrew S1 | E4</title>
-    <category lang="en">Entertainment</category>
-  </programme>
   <programme start="20261206100800 +0000" stop="20261206102100 +0000" channel="Baraem.qa@SD">
     <title lang="en">Cosmicrew S1 | E5</title>
     <category lang="en">Entertainment</category>
@@ -24148,13 +24144,6 @@
     <title lang="ar">ريزدنت إيفل</title>
     <category lang="ar">أفلام</category>
   </programme>
-  <programme start="20261206100000 +0000" stop="20261206100900 +0000" channel="France24.fr@Arabic">
-    <title lang="tr">News</title>
-    <desc lang="tr">Round of all the stock market news and share prices</desc>
-    <category lang="tr">Haber</category>
-    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202611/20261129/20/000613330223e87f6bcc.jpg" />
-    <image>https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202611/20261129/91/000613330222e87f6bcc.jpg</image>
-  </programme>
   <programme start="20261206100900 +0000" stop="20261206101000 +0000" channel="France24.fr@Arabic">
     <title lang="tr">News</title>
     <desc lang="tr">Round of all the stock market news and share prices</desc>
@@ -32174,10 +32163,6 @@
     <category lang="fr">Magazine d'information</category>
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/6/1/15193164.jpg" />
     <image>http://static-cdn.tv.sfr.net/data/img/pl/4/6/1/15193164.jpg</image>
-  </programme>
-  <programme start="20261206100400 +0000" stop="20261206100900 +0000" channel="JeemTV.qa@SD">
-    <title lang="en">Little Lola Visits the City - Present for Grandma</title>
-    <category lang="en">Kids</category>
   </programme>
   <programme start="20261206100900 +0000" stop="20261206101400 +0000" channel="JeemTV.qa@SD">
     <title lang="en">Little Lola Visits the City - Green Car</title>
