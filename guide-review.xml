@@ -40848,14 +40848,6 @@
     <desc lang="en">Reporters</desc>
     <category lang="en">Lifestyle</category>
   </programme>
-  <programme start="20261206150000 +0000" stop="20261206151300 +0000" channel="France24.fr@EnglishHD">
-    <title lang="ar">الأخبار</title><title lang="en">News</title>
-    <desc lang="en">An international news bulletin, presented live from the newsroom.</desc>
-    <category lang="en">News</category>
-    <country lang="en">FR</country>
-    <episode-num system="xmltv_ns">44559999.560578805.0/1</episode-num>
-    <episode-num system="onscreen">S44560000E560578806</episode-num>
-  </programme>
   <programme start="20261206151300 +0000" stop="20261206151500 +0000" channel="France24.fr@EnglishHD">
     <title lang="en">Introduction</title>
     <desc lang="en">The host provides an introduction to the latest stories and developments from around the world, offering insightful analysis of current events.</desc>
@@ -50008,10 +50000,6 @@
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/6/8/15184862.jpg" />
     <image>http://static-cdn.tv.sfr.net/data/img/pl/2/6/8/15184862.jpg</image>
   </programme>
-  <programme start="20261206151100 +0000" stop="20261206151300 +0000" channel="JeemTV.qa@SD">
-    <title lang="en">Songs and Rhymes - It's Raining, It's Pouring</title>
-    <category lang="en">Kids</category>
-  </programme>
   <programme start="20261206151300 +0000" stop="20261206151900 +0000" channel="JeemTV.qa@SD">
     <title lang="en">Mini Matinee - Malagasy Seashell</title>
     <category lang="en">Kids</category>
@@ -55179,16 +55167,6 @@
     <category lang="ar">أكشن</category>
     <category lang="ar">مغامرة</category>
     <category lang="ar">دراما</category>
-  </programme>
-  <programme start="20261206150000 +0000" stop="20261206151300 +0000" channel="MBC3.ae@SD">
-    <title lang="ar">Pirate Academy موسم 1 حلقة 1</title>
-    <desc lang="ar">ينضم فين وسام وأندرو إلى أكاديمية القراصنة ليتقنوا المهنة! على متن سفينة عملاقة تحولت إلى مدرسة بالقرب من جزيرة مهجورة، يواجهون منافسة شرسة بين طلاب الفصول الأربعة في الأكاديمية.</desc>
-    <category lang="ar">رسوم متحركة</category>
-    <category lang="ar">قريباً</category>
-    <category lang="ar">مغامرة</category>
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <image>https://shahid.mbc.net/mediaObject/b01d6e37-9519-4910-bb20-f7dbf9a8ee00</image>
   </programme>
   <programme start="20261206151300 +0000" stop="20261206153000 +0000" channel="MBC3.ae@SD">
     <title lang="ar">Pirate Academy موسم 1 حلقة 2</title>
