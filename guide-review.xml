@@ -20860,10 +20860,6 @@
   <programme start="20261207000000 +0000" stop="20261207235959 +0000" channel="FIFAPlus.uk">
     <title lang="ar">جدول البرامج غير متاح</title>
   </programme>
-  <programme start="20261206091528 +0000" stop="20261206091838 +0000" channel="Fairuz.sa@HD">
-    <title lang="ar">خطة قدمكم</title>
-    <category lang="ar">CONCERT</category>
-  </programme>
   <programme start="20261206091838 +0000" stop="20261206092051 +0000" channel="Fairuz.sa@HD">
     <title lang="ar">امي نامت ع بكير</title>
     <category lang="ar">CONCERT</category>
@@ -32909,10 +32905,6 @@
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/6/1/15193164.jpg" />
     <image>http://static-cdn.tv.sfr.net/data/img/pl/4/6/1/15193164.jpg</image>
   </programme>
-  <programme start="20261206091400 +0000" stop="20261206091800 +0000" channel="JeemTV.qa@SD">
-    <title lang="en">Teeny and Tiny's Classroom - Odd One Out: Ball</title>
-    <category lang="en">Kids</category>
-  </programme>
   <programme start="20261206091800 +0000" stop="20261206092100 +0000" channel="JeemTV.qa@SD">
     <title lang="en">Teeny and Tiny's Classroom - Guess What: Drum</title>
     <category lang="en">Kids</category>
@@ -39573,14 +39565,6 @@
     <episode-num system="onscreen">S03E01</episode-num>
     <image>https://shahid.mbc.net/mediaObject/c1df211c-1f7c-4885-a353-30d229d416a8</image>
   </programme>
-  <programme start="20261206085000 +0000" stop="20261206091900 +0000" channel="MBC4.ae@SD">
-    <title lang="ar">المدينة البعيدة موسم 1 حلقة 111</title>
-    <desc lang="ar">تعرض نارا حياتها للخطر، بينما يحاول قدير التعامل مع الموقف.</desc>
-    <category lang="ar">دراما</category>
-    <episode-num system="xmltv_ns">0.110.0/1</episode-num>
-    <episode-num system="onscreen">S01E111</episode-num>
-    <image>https://shahid.mbc.net/mediaObject/9520b9b7-6a02-403b-ae5e-a136d73f7b4a</image>
-  </programme>
   <programme start="20261206091900 +0000" stop="20261206100000 +0000" channel="MBC4.ae@SD">
     <title lang="ar">المدينة البعيدة موسم 1 حلقة 112</title>
     <desc lang="ar">تكتشف علياء أن أمها تزور صديقها في السجن، بينما يقرر شاهين البقاء في المستشفى وتجاهل اتصالات والدته.</desc>
@@ -40182,16 +40166,6 @@
     <episode-num system="xmltv_ns">0.136.0/1</episode-num>
     <episode-num system="onscreen">S01E137</episode-num>
     <image>https://shahid.mbc.net/mediaObject/Curation_2024/Hero/FEB/Thump_almotawahesh_AR-(1)0/original/Thump_almotawahesh_AR-(1)0.jpg</image>
-  </programme>
-  <programme start="20261206083800 +0000" stop="20261206091900 +0000" channel="MBC5.ae@SD">
-    <title lang="ar">نسمات أيلول موسم 1 حلقة 26</title>
-    <desc lang="ar">أحيانا لازم المغفلين ياخدوا القانون على قد عقله</desc>
-    <category lang="ar">اجتماعي</category>
-    <category lang="ar">كوميدي</category>
-    <category lang="ar">سوري</category>
-    <episode-num system="xmltv_ns">0.25.0/1</episode-num>
-    <episode-num system="onscreen">S01E26</episode-num>
-    <image>https://shahid.mbc.net/mediaObject/33f6b526-6de5-481e-8096-8970f4ac8898</image>
   </programme>
   <programme start="20261206091900 +0000" stop="20261206095500 +0000" channel="MBC5.ae@SD">
     <title lang="ar">رحمة موسم 2 حلقة 30</title>
