@@ -1918,9 +1918,6 @@
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/0/0/15178006.jpg" />
     <image>http://static-cdn.tv.sfr.net/data/img/pl/6/0/0/15178006.jpg</image>
   </programme>
-  <programme start="20261206100000 +0000" stop="20261206101000 +0000" channel="ARTAmerica.sa@SD">
-    <title lang="fr">Fagr Prayer</title>
-  </programme>
   <programme start="20261206101000 +0000" stop="20261206104000 +0000" channel="ARTAmerica.sa@SD">
     <title lang="fr">Fayrouziyat</title>
   </programme>
@@ -11262,10 +11259,6 @@
     <title lang="en">Am Mosleh S3 EP 9 - The Satisfaction</title>
     <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20261206094500 +0000" stop="20261206101000 +0000" channel="BeJunior.qa@SD">
-    <title lang="en">Sofia the First - Kidding Around/ Puppercorn Ruckus</title>
-    <category lang="en">Kids</category>
-  </programme>
   <programme start="20261206101000 +0000" stop="20261206103500 +0000" channel="BeJunior.qa@SD">
     <title lang="en">SuperKitties - The SuperKitties and the Silent Surprise/ The SuperKitties and the Fufu Snafu</title>
     <category lang="en">Kids</category>
@@ -12165,14 +12158,6 @@
   </programme>
   <programme start="20261206200000 +0000" stop="20261206210000 +0000" channel="CBC.eg@SD">
     <title lang="ru">Специально в субботу</title>
-  </programme>
-  <programme start="20261206100500 +0000" stop="20261206101000 +0000" channel="CBeebiesMiddleEast.uk@SD">
-    <title lang="en">Steve and Aneeshwar Go Wild</title>
-    <desc lang="en">Steve and Aneeshwar meet one of the zoo's noisiest residents, Arthur the sea lion. Next, they visit the biggest rodent in the world, the capybara.</desc>
-    <category lang="en">lifestyle</category>
-    <episode-num system="xmltv_ns">0.4.0/1</episode-num>
-    <episode-num system="onscreen">S01E05</episode-num>
-    <image>https://androme.melitacable.com/media/images/epg/ba/cd/5924a9bd61b4d6d41cb3cf8166767309?form=epg-card-6</image>
   </programme>
   <programme start="20261206101000 +0000" stop="20261206102000 +0000" channel="CBeebiesMiddleEast.uk@SD">
     <title lang="en">Tinpo</title>
@@ -24144,13 +24129,6 @@
     <title lang="ar">ريزدنت إيفل</title>
     <category lang="ar">أفلام</category>
   </programme>
-  <programme start="20261206100900 +0000" stop="20261206101000 +0000" channel="France24.fr@Arabic">
-    <title lang="tr">News</title>
-    <desc lang="tr">Round of all the stock market news and share prices</desc>
-    <category lang="tr">Haber</category>
-    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202611/20261129/36/000613330231e87f6bcc.jpg" />
-    <image>https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202611/20261129/17/000613330230e87f6bcc.jpg</image>
-  </programme>
   <programme start="20261206101000 +0000" stop="20261206102200 +0000" channel="France24.fr@Arabic">
     <title lang="tr">Correspondents</title>
     <desc lang="tr">France 24 correspondents from around the world present a series of reports on various topics such as health, education, tourism and others in different countries.</desc>
@@ -28920,9 +28898,6 @@
     <episode-num system="xmltv_ns">27969999.560579089.0/1</episode-num>
     <episode-num system="onscreen">S27970000E560579090</episode-num>
   </programme>
-  <programme start="20261206100000 +0000" stop="20261206101000 +0000" channel="France24.fr@French">
-    <title lang="bg">Paris direct : le journal</title>
-  </programme>
   <programme start="20261206101000 +0000" stop="20261206103000 +0000" channel="France24.fr@French">
     <title lang="bg">Ici l'Europe : on en débat</title>
   </programme>
@@ -29669,13 +29644,6 @@
   </programme>
   <programme start="20261208213000 +0000" stop="20261208214400 +0000" channel="France24.fr@French">
     <title lang="bg">L'actu 360 : Le zoom</title>
-  </programme>
-  <programme start="20261206100000 +0000" stop="20261206101000 +0000" channel="France24.fr@FrenchHD">
-    <title lang="fr">Paris direct : le journal</title>
-    <desc lang="fr">Un flux d'actualites en continu pour suivre en temps reel les breaking news, les sujets tendances et les analyses sur la culture, la sante, la technologie et l'environnement. Reste informe de tout ce qui compte, au moment ou cela se passe en continu 24/7.</desc>
-    <category lang="fr">Informazione/Notiziario</category>
-    <url>https://guidatv.sky.it/programmi-tv/notiziario/paris-direct-le-journal/124c0220-1da0-469b-b4e0-7f7c57c708f0</url>
-    <image>https://guidatv.sky.it/uuid/News_Cover_HavWCIHQw.png</image>
   </programme>
   <programme start="20261206101000 +0000" stop="20261206103000 +0000" channel="France24.fr@FrenchHD">
     <title lang="fr">Ici l'Europe : on en debat</title>
@@ -30768,11 +30736,6 @@
     <category lang="fr">Mondo e Tendenze/Societa</category>
     <url>https://guidatv.sky.it/programmi-tv/societa/le-debat/24b35c6c-87c6-42c0-98cd-eee8b41bac28</url>
     <image>https://guidatv.sky.it/uuid/News_Cover_HavWCIHQw.png</image>
-  </programme>
-  <programme start="20261206100000 +0000" stop="20261206101000 +0000" channel="France24.fr@Spanish">
-    <title lang="es">Noticias</title>
-    <category lang="es">Noticiero</category>
-    <image>https://www.reportv.com.ar/buscador/img/Programas/4787687.jpg</image>
   </programme>
   <programme start="20261206101000 +0000" stop="20261206102400 +0000" channel="France24.fr@Spanish">
     <title lang="es">Ellas hoy</title>
