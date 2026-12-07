@@ -16163,10 +16163,6 @@
     <title lang="en">Am Mosleh S3 EP 10 - The Hard Worker Salim</title>
     <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20261206235500 +0000" stop="20261207001500 +0000" channel="BeJunior.qa@SD">
-    <title lang="en">SuperKitties - The SuperKitties and Sparks vs. Sparks/ The SuperKitties and the Poocy Playdate</title>
-    <category lang="en">Kids</category>
-  </programme>
   <programme start="20261207001500 +0000" stop="20261207003000 +0000" channel="BeJunior.qa@SD">
     <title lang="en">SuperKitties: Su - Purr Adventures</title>
     <category lang="en">Kids</category>
@@ -17671,13 +17667,6 @@
   <programme start="20261207180500 +0000" stop="20261207190000 +0000" channel="BloombergTV.us@MiddleEast">
     <title lang="ar">الاتجاه المعاكس</title>
     <category lang="ar">ترفيه</category>
-  </programme>
-  <programme start="20261207000500 +0000" stop="20261207001500 +0000" channel="CBeebiesMiddleEast.uk@SD">
-    <title lang="en">Bluey</title>
-    <desc lang="en">The kids want Mum and Dad to play whale watching, but they’re tired after a late night.</desc>
-    <episode-num system="xmltv_ns">2.21.0/1</episode-num>
-    <episode-num system="onscreen">S03E22</episode-num>
-    <image>https://androme.melitacable.com/media/images/channel/5d/1a/9c9f5e3e-a78a-463e-b147-4cfc5207dba0_program_poster_atv1.png?form=epg-card-6</image>
   </programme>
   <programme start="20261207001500 +0000" stop="20261207002000 +0000" channel="CBeebiesMiddleEast.uk@SD">
     <title lang="en">Bluey</title>
@@ -21330,17 +21319,6 @@
     <episode-num system="xmltv_ns">0.15.0/1</episode-num>
     <episode-num system="onscreen">S01E16</episode-num>
     <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-PR1002015125/5f24ec1c7aba3bcf161d2f9db3d8a135.jpg</image>
-  </programme>
-  <programme start="20261207000500 +0000" stop="20261207001500 +0000" channel="CartoonNetworkMENA.uk@SD">
-    <title lang="ar">تين تايتنز، غو!</title>
-    <sub-title lang="ar">سناغل تايم</sub-title>
-    <desc lang="ar">يتحول أبطال التايتنز إلى أشرار ويفعلون ما يحلو لهم.</desc>
-    <date>20160101</date>
-    <category lang="ar">رسوم متحركة</category>
-    <category lang="ar">أكشن</category>
-    <episode-num system="xmltv_ns">2.42.0/1</episode-num>
-    <episode-num system="onscreen">S03E43</episode-num>
-    <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-PR693489/d902f797ab53897d3303056c8d1bfcea.jpg</image>
   </programme>
   <programme start="20261207001500 +0000" stop="20261207002500 +0000" channel="CartoonNetworkMENA.uk@SD">
     <title lang="ar">تين تايتنز، غو!</title>
@@ -30535,10 +30513,6 @@
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/1/4/15178412.jpg" />
     <image>http://static-cdn.tv.sfr.net/data/img/pl/2/1/4/15178412.jpg</image>
   </programme>
-  <programme start="20261207000000 +0000" stop="20261207001500 +0000" channel="EuronewsEnglish.fr@SD">
-    <title lang="ar">الأخبار</title>
-    <category lang="ar">أخبار</category>
-  </programme>
   <programme start="20261207001500 +0000" stop="20261207002000 +0000" channel="EuronewsEnglish.fr@SD">
     <title lang="ar">الاقتصاد</title>
     <category lang="ar">أخبار</category>
@@ -32560,13 +32534,6 @@
   <programme start="20261207165900 +0000" stop="20261207185900 +0000" channel="FoxMoviesMiddleEast.us@SD">
     <title lang="ar">ريزدنت إيفل</title>
     <category lang="ar">أفلام</category>
-  </programme>
-  <programme start="20261207000000 +0000" stop="20261207001500 +0000" channel="France24.fr@Arabic">
-    <title lang="ar">الأخبار</title><title lang="tr">News</title>
-    <desc lang="tr">Round of all the stock market news and share prices</desc>
-    <category lang="tr">Haber</category>
-    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202611/20261130/58/000615880998e87f1bca.jpg" />
-    <image>https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202611/20261130/77/000615880997e87f1bca.jpg</image>
   </programme>
   <programme start="20261207001500 +0000" stop="20261207003000 +0000" channel="France24.fr@Arabic">
     <title lang="tr">Reporters</title>
@@ -34809,11 +34776,6 @@
     <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261202/23/000619605649e87fbbce.jpg" />
     <image>https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261202/61/000619605648e87fbbce.jpg</image>
   </programme>
-  <programme start="20261207000000 +0000" stop="20261207001500 +0000" channel="France24.fr@English">
-    <title lang="ar">الأخبار</title><title lang="en">News</title>
-    <desc lang="en">News</desc>
-    <category lang="en">News</category>
-  </programme>
   <programme start="20261207001500 +0000" stop="20261207003000 +0000" channel="France24.fr@English">
     <title lang="en">Reporters</title>
     <desc lang="en">Reporters</desc>
@@ -35818,14 +35780,6 @@
     <title lang="en">Reporters</title>
     <desc lang="en">Reporters</desc>
     <category lang="en">Lifestyle</category>
-  </programme>
-  <programme start="20261207000000 +0000" stop="20261207001500 +0000" channel="France24.fr@EnglishHD">
-    <title lang="ar">الأخبار</title><title lang="en">News</title>
-    <desc lang="en">An international news bulletin, presented live from the newsroom.</desc>
-    <category lang="en">News</category>
-    <country lang="en">FR</country>
-    <episode-num system="xmltv_ns">44559999.560578853.0/1</episode-num>
-    <episode-num system="onscreen">S44560000E560578854</episode-num>
   </programme>
   <programme start="20261207001500 +0000" stop="20261207003000 +0000" channel="France24.fr@EnglishHD">
     <title lang="en">Reporters</title>
@@ -37798,9 +37752,6 @@
     <episode-num system="xmltv_ns">27969999.560578971.0/1</episode-num>
     <episode-num system="onscreen">S27970000E560578972</episode-num>
   </programme>
-  <programme start="20261207000000 +0000" stop="20261207001500 +0000" channel="France24.fr@French">
-    <title lang="bg">L'édition de nuit : le journal</title>
-  </programme>
   <programme start="20261207001500 +0000" stop="20261207003000 +0000" channel="France24.fr@French">
     <title lang="bg">Le journal de l'Afrique</title>
   </programme>
@@ -38658,13 +38609,6 @@
   </programme>
   <programme start="20261209213000 +0000" stop="20261209214400 +0000" channel="France24.fr@French">
     <title lang="bg">L'actu 360 : Le zoom</title>
-  </programme>
-  <programme start="20261207000000 +0000" stop="20261207001500 +0000" channel="France24.fr@FrenchHD">
-    <title lang="fr">L'edition de nuit : le journal</title>
-    <desc lang="fr">L'actualite ne dort jamais. Un journal complet sur l'information francaise et internationale pour rester informe a toute heure, partout dans le monde.</desc>
-    <category lang="fr">Informazione/Notiziario</category>
-    <url>https://guidatv.sky.it/programmi-tv/notiziario/ledition-de-nuit-le-journal/77951c61-6b01-4032-b756-039b0026af54</url>
-    <image>https://guidatv.sky.it/uuid/News_Cover_HavWCIHQw.png</image>
   </programme>
   <programme start="20261207001500 +0000" stop="20261207003000 +0000" channel="France24.fr@FrenchHD">
     <title lang="fr">Le journal de l'Afrique</title>
@@ -40058,12 +40002,6 @@
     <category lang="fr">Mondo e Tendenze/Societa</category>
     <url>https://guidatv.sky.it/programmi-tv/societa/le-debat/24b35c6c-87c6-42c0-98cd-eee8b41bac28</url>
     <image>https://guidatv.sky.it/uuid/News_Cover_HavWCIHQw.png</image>
-  </programme>
-  <programme start="20261207000000 +0000" stop="20261207001500 +0000" channel="France24.fr@Spanish">
-    <title lang="ar">الأخبار</title><title lang="es">News</title>
-    <desc lang="es">Programa informativo centrado en reseñar las noticias más impactantes transcurridas a nivel global, nacional y regional. Además, ofrece un amplio análisis de los acontecimientos actuales, debates y entrevistas a los principales actores de la vida política, social y económica del país. Todo esto reportado por distinguidos profesionales del periodismo francés.</desc>
-    <category lang="es">Variedades</category>
-    <image>https://zpapi.zetatv.com.uy/media/images/1651875ff9c69a123bcf9b57befeec9d_uK53Tuz.jpg</image>
   </programme>
   <programme start="20261207001500 +0000" stop="20261207003000 +0000" channel="France24.fr@Spanish">
     <title lang="es">Reporters</title>
@@ -42118,12 +42056,6 @@
     <category lang="ar">رياضة</category>
     <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-PR1938530430/d92ce4c7b11b0ec5094706a39c242118.jpg</image>
   </programme>
-  <programme start="20261206231000 +0000" stop="20261207001500 +0000" channel="Gametoon.nl@SD">
-    <title lang="ar">ستريم نايشن - دوم إترنل</title>
-    <desc lang="ar">انضم إلى غايمتون لتجربة ألعاب مميزة مع أشهر اللاعبين في العالم. تقدم سلسلة ستريم نايشن فرصة للتعرف أكثر على ألعاب مثل ريزيدنت إيفيل 2 وسبايدر مان وفورتنايت وأنرافل 2.</desc>
-    <category lang="ar">رياضة</category>
-    <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-PR1151855542/59836c3d7c26bcd3742d35bca0d0eccc.jpg</image>
-  </programme>
   <programme start="20261207001500 +0000" stop="20261207011500 +0000" channel="Gametoon.nl@SD">
     <title lang="ar">ستريم نايشن - دوم إترنل</title>
     <desc lang="ar">انضم إلى غايمتون لتجربة ألعاب مميزة مع أشهر اللاعبين في العالم. تقدم سلسلة ستريم نايشن فرصة للتعرف أكثر على ألعاب مثل ريزيدنت إيفيل 2 وسبايدر مان وفورتنايت وأنرافل 2.</desc>
@@ -43747,18 +43679,6 @@
     <category lang="fr">Magazine d'information</category>
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/6/8/15184862.jpg" />
     <image>http://static-cdn.tv.sfr.net/data/img/pl/2/6/8/15184862.jpg</image>
-  </programme>
-  <programme start="20261207001000 +0000" stop="20261207001400 +0000" channel="JeemTV.qa@SD">
-    <title lang="en">Close your Eyes - Nightfall 1</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20261207001100 +0000" stop="20261207001400 +0000" channel="JeemTV.qa@SD">
-    <title lang="en">Close your Eyes - After Hours 1</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20261207001400 +0000" stop="20261207001700 +0000" channel="JeemTV.qa@SD">
-    <title lang="en">Close your Eyes - Nightfall 1</title>
-    <category lang="en">Kids</category>
   </programme>
   <programme start="20261207001700 +0000" stop="20261207002100 +0000" channel="JeemTV.qa@SD">
     <title lang="en">Close your Eyes - Nap Time 1</title>
@@ -46507,16 +46427,6 @@
     <desc lang="en">Taking place in a Syrian rural village, the story deals with human relations, the concerns of countryside residents, the daily issues and problems of the youth and the elderly, and the various life challenges they face.</desc>
     <category lang="en">Series - Normal</category>
     <image>https://media0110.elcinema.com/uploads/_150x200_54f66df4de6d9eaf84d1bccc156f96aabeb989a8fef5cb7c9847640e77a24874.jpg</image>
-  </programme>
-  <programme start="20261206233500 +0000" stop="20261207001500 +0000" channel="MBC1.ae@SD">
-    <title lang="ar">أحلى نصيب موسم 1 حلقة 44</title>
-    <desc lang="ar">تستدعي مسألة الميراث بعض التلاعب بالأوراق، فتزداد كذبة ركان ونورة الكبرى ضخامة. أما فلاح، فيستدير على موقفه القديم... إذ بعد أن كان يتفنن في إبعاد هيلة، ها هو يحاول إقناعها بالبقاء.</desc>
-    <category lang="ar">دراما</category>
-    <category lang="ar">كوميدي</category>
-    <category lang="ar">رومانسي</category>
-    <episode-num system="xmltv_ns">0.43.0/1</episode-num>
-    <episode-num system="onscreen">S01E44</episode-num>
-    <image>https://shahid.mbc.net/mediaObject/7ca27411-feaa-4b92-988f-954c7fd0defe</image>
   </programme>
   <programme start="20261207001500 +0000" stop="20261207010500 +0000" channel="MBC1.ae@SD">
     <title lang="ar">الست موناليزا موسم 1 حلقة 15</title>
@@ -51782,14 +51692,6 @@
     <episode-num system="xmltv_ns">2.2.0/1</episode-num>
     <episode-num system="onscreen">S03E03</episode-num>
     <image>https://shahid.mbc.net/mediaObject/c1df211c-1f7c-4885-a353-30d229d416a8</image>
-  </programme>
-  <programme start="20261206234000 +0000" stop="20261207001500 +0000" channel="MBC4.ae@SD">
-    <title lang="ar">المتوحش موسم 1 حلقة 136</title>
-    <desc lang="ar">بعد مرور سنوات على اختطافه عندما كان طفلا من عائلته الثرية والعيش في الزقاق والشوارع، يجد يمان نفسه مجبرا على إعادة تعريف حياته عندما يعود إلى منزله.</desc>
-    <category lang="ar">دراما</category>
-    <episode-num system="xmltv_ns">0.135.0/1</episode-num>
-    <episode-num system="onscreen">S01E136</episode-num>
-    <image>https://shahid.mbc.net/mediaObject/Curation_2024/Hero/FEB/Thump_almotawahesh_AR-(1)0/original/Thump_almotawahesh_AR-(1)0.jpg</image>
   </programme>
   <programme start="20261207001600 +0000" stop="20261207004500 +0000" channel="MBC4.ae@SD">
     <title lang="ar">أنت من أحببت موسم 2 حلقة 51</title>
@@ -64150,15 +64052,6 @@
     <episode-num system="onscreen">S01E08</episode-num>
     <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-PR1604001688/de6b455bed128249e90c429af4e3046d.jpg</image>
   </programme>
-  <programme start="20261206235500 +0000" stop="20261207001500 +0000" channel="NicktoonsArabia.ae@SD">
-    <title lang="ar">باست أند باستر</title>
-    <sub-title lang="ar">بولينغ باور/ هوم سيكيوريتي</sub-title>
-    <desc lang="ar">بيست وبيستر هما توأمان يتمتعان بشخصية فريدة ومضحكة، ويعيشان في واقع بديل غريب ورائع حيث يمكن أن يكون جارك عبارة عن بنطال ساخط أو يكون صديقك المفضل عبارة عن سحابة عائمة من التجشؤ.</desc>
-    <category lang="ar">عائلي</category>
-    <episode-num system="xmltv_ns">0.24.0/1</episode-num>
-    <episode-num system="onscreen">S01E25</episode-num>
-    <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-PR159067799/305f58a9d757b9d47288db0d24855780.jpg</image>
-  </programme>
   <programme start="20261207001500 +0000" stop="20261207003500 +0000" channel="NicktoonsArabia.ae@SD">
     <title lang="ar">باست أند باستر</title>
     <sub-title lang="ar">وان باتير داي- الجزء 1/ وان باتير داي- الجزء 2</sub-title>
@@ -66949,16 +66842,6 @@
     <category lang="ar">رعب</category>
     <category lang="ar">تشويق</category>
     <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-PR188064/575cb011c490c8d4c4ff853c8599ea72.jpg</image>
-  </programme>
-  <programme start="20261206233000 +0000" stop="20261207001500 +0000" channel="OSNMoviesHollywood.ae@SD">
-    <title lang="ar">ذا فاميلي شانتال</title>
-    <sub-title lang="ar">دور الأخت</sub-title>
-    <desc lang="ar">يقوم بيدرو بمواجهة نيكول، ويتحدث كل من شانتيل وونتر حديث عاطفي.</desc>
-    <date>20200101</date>
-    <category lang="ar">واقعي</category>
-    <category lang="ar">أسلوب حياة</category>
-    <episode-num system="xmltv_ns">1.3.0/1</episode-num>
-    <episode-num system="onscreen">S02E04</episode-num>
   </programme>
   <programme start="20261207001500 +0000" stop="20261207010000 +0000" channel="OSNMoviesHollywood.ae@SD">
     <title lang="ar">ليتل سينجلز</title>
@@ -70431,6 +70314,12 @@
   </programme>
   <programme start="20261208193000 +0000" stop="20261208203000 +0000" channel="OmanTV.om">
     <title lang="ar">نظر عيني - الحلقة 27</title>
+  </programme>
+  <programme start="20261207000000 +0000" stop="20261207002000 +0000" channel="OmanTV.om@SD">
+    <title lang="ar">الأخبار</title>
+    <desc lang="ar">يقدم المذيعون آخر الأخبار وأبرز التحديثات والتطورات من مختلف أنحاء العالم.</desc>
+    <category lang="ar">رياضة</category>
+    <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-PR1356619072/779bb29d5949c4a2523715cbb304f6de.jpg</image>
   </programme>
   <programme start="20261206233000 +0000" stop="20261207002000 +0000" channel="OmanTVCultural.om">
     <title lang="ar">برنامج مساءات ثقافية - الحلقة 33</title>
@@ -75769,11 +75658,6 @@
     <desc lang="ar">اغاني تهدف الى تطوير ومساعدة المهارات التعليمية, التعريفية والإجتماعية لدى الطفل بالإضافة لتطوير الثقة بالنفس وتشجيع حب الاستطلاع. تقدم أغاني رؤيا كيدزعدد من النصائح الصحية والقيم التربوية بطريقة بسيطة وشيقة.</desc>
     <image>https://img.roya.tv/imagechanger/Size03Q40R169/storage/app/public/images/programs/723/4ELVoITJ2JQbSbw.webp</image>
   </programme>
-  <programme start="20261206235543 +0000" stop="20261207001839 +0000" channel="RoyaKitchen.jo@SD">
-    <title lang="ar">مطبخ رؤيا - نصائح صحية</title>
-    <desc lang="ar">فقرة نصائح صحية ضمن مطبخ رؤيا تتحدث عن أهم النصائح الصحية، وطريقة الاهتمام بالتغذية السليمة للحفاظ على الصحية والوقاية من الأمراض.</desc>
-    <image>https://img.roya.tv/imagechanger/Size03Q40R169/storage/app/public/images/programs/211/KFBsAt3SJInSKel.jpg</image>
-  </programme>
   <programme start="20261207001839 +0000" stop="20261207005007 +0000" channel="RoyaKitchen.jo@SD">
     <title lang="ar">مطبخ رؤيا</title>
     <desc lang="ar">برنامج يقدم مقادير وطرق تحضير المأكولات والأطباق المحلية والعربيه والعالمية .</desc>
@@ -77299,10 +77183,6 @@
   <programme start="20261208180000 +0000" stop="20261208201500 +0000" channel="StarMoviesMiddleEast.ae@SD">
     <title lang="ar">إيليانز</title>
     <category lang="ar">أفلام</category>
-  </programme>
-  <programme start="20261207000200 +0000" stop="20261207001300 +0000" channel="StarWorldMiddleEast.ae@SD">
-    <title lang="ar">PIRATA AND CAPITANO S2 S2 | E10</title>
-    <category lang="ar">ترفيه</category>
   </programme>
   <programme start="20261207001300 +0000" stop="20261207002500 +0000" channel="StarWorldMiddleEast.ae@SD">
     <title lang="ar">PIRATA AND CAPITANO S2 S2 | E11</title>
@@ -81387,10 +81267,6 @@
     <title lang="ar">سوبر موم S1</title>
     <category lang="ar">مسلسلات</category>
   </programme>
-  <programme start="20261206223000 +0000" stop="20261207001400 +0000" channel="beINMovies1Premiere.qa@SD">
-    <title lang="ar">أطفال أميليا</title>
-    <category lang="ar">أفلام</category>
-  </programme>
   <programme start="20261207001400 +0000" stop="20261207021400 +0000" channel="beINMovies1Premiere.qa@SD">
     <title lang="ar">حاكم الأشرار</title>
     <category lang="ar">أفلام</category>
@@ -84511,11 +84387,6 @@
   <programme start="20261209090000 +0000" stop="20261209110000 +0000" channel="beINSports2.qa@France">
     <title lang="fr">Football : Championnat du Portugal - Santa Clara / FC Porto</title>
   </programme>
-  <programme start="20261206235000 +0000" stop="20261207001500 +0000" channel="beINSports2.qa@HongKong">
-    <title lang="en">國際七人欖球系列賽2027 -開普敦站男子組準決賽1</title>
-    <category lang="en">Sports</category>
-    <category lang="en">Rugby/Match</category>
-  </programme>
   <programme start="20261207001500 +0000" stop="20261207004000 +0000" channel="beINSports2.qa@HongKong">
     <title lang="en">國際七人欖球系列賽2027 -開普敦站男子組準決賽2</title>
     <category lang="en">Sports</category>
@@ -86194,10 +86065,6 @@
   <programme start="20261207170000 +0000" stop="20261207190000 +0000" channel="beINSports4KHDR.qa">
     <title lang="ar">beIN SPORTS MAX</title>
     <category lang="ar">الرياضة العام</category>
-  </programme>
-  <programme start="20261206221500 +0000" stop="20261207001500 +0000" channel="beINSports5.qa@MENA">
-    <title lang="ar">Everton vs Fulham - English Premier League 2026/2027 - Week 14</title>
-    <category lang="ar">الدوري الإنجليزي الممتاز</category>
   </programme>
   <programme start="20261207001500 +0000" stop="20261207021500 +0000" channel="beINSports5.qa@MENA">
     <title lang="ar">Rennes vs Brest - French Ligue 1 2026/2027 - Week 13</title>
