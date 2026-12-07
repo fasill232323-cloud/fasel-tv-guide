@@ -2,7 +2,11 @@
 # FASEL installer, started by the owner's single hPanel cron line until the system is installed.
 #   no keys yet   -> (re)creates the one-time setup page https://fasel23.com/fasel-setup/ (removes itself after use)
 #   keys present  -> removes the setup page, downloads boot.sh with the read-only code key, starts the system
-# Published (non-secret) in the public fasel-tv-guide repo; the cron line verifies its SHA-256 before running it.
+# Published (non-secret) in the public fasel-tv-guide repo (as file "i"); the cron line verifies its full SHA-256
+# before running it. Cron line (hPanel counts length after shell escaping, limit 255):
+#   cd;bash .fr&&exit;curl -sfo .fi <raw url of i>&&sha256sum .fi|grep -q <sha256>&&bash .fi
+# ~/.fr is the launcher written below once the system is installed; while it is missing (or boot.sh is gone)
+# the line falls through to this installer, which repairs it.
 set -uo pipefail
 umask 077
 H="${HOME:-/home/u864882967}"; [ -d "$H/domains" ] || H=/home/u864882967
@@ -11,6 +15,7 @@ F="$H/.fasel"; ENVF="$F/env"; LOG="$H/fasel-runner/logs/install.log"
 SRC="https://raw.githubusercontent.com/fasill232323-cloud/fasel-tv-guide/main/installer"
 mkdir -p "$F" "$H/fasel-runner/logs" "$H/fasel-app"; chmod 700 "$F"
 log() { printf '%s %s\n' "$(date -u +%FT%TZ)" "$*" >> "$LOG"; }
+rm -f "$H/.fi"   # the verified copy of this installer; bash keeps reading it after unlink
 
 if [ -f "$ENVF" ] && grep -q '^FASEL_CODE_TOKEN=.' "$ENVF"; then
   chmod 600 "$ENVF"
@@ -21,6 +26,10 @@ if [ -f "$ENVF" ] && grep -q '^FASEL_CODE_TOKEN=.' "$ENVF"; then
        "https://api.github.com/repos/fasill232323-cloud/fasel-ai-newsroom/contents/ops/hostinger/boot.sh?ref=main" -o "$tmp" \
      && head -1 "$tmp" | grep -q '^#!/usr/bin/env bash'; then
     mv "$tmp" "$H/fasel-app/boot.sh"; chmod 700 "$H/fasel-app/boot.sh"
+    # launcher used by the cron line from now on: runs the system, exits 1 only if boot.sh is missing
+    printf '%s\n' '#!/bin/bash' '# FASEL cron launcher (written by the installer)' \
+      'B="${HOME:-/home/u864882967}/fasel-app/boot.sh"' '[ -s "$B" ] || exit 1' '/bin/bash "$B" tick' 'exit 0' > "$H/.fr.tmp"
+    chmod 700 "$H/.fr.tmp"; mv "$H/.fr.tmp" "$H/.fr"
     log "keys found: boot.sh installed, starting the system"
     exec /bin/bash "$H/fasel-app/boot.sh" tick
   fi
