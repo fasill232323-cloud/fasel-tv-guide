@@ -1,35 +1,33 @@
 #!/usr/bin/env bash
-# FASEL installer, started by the owner's single hPanel cron line until the system is installed.
-#   no keys yet   -> (re)creates the one-time setup page https://fasel23.com/fasel-setup/ (removes itself after use)
-#   keys present  -> removes the setup page, downloads boot.sh with the read-only code key, starts the system
-# Published (non-secret) in the public fasel-tv-guide repo (as file "i"); the cron line verifies its full SHA-256
-# before running it. Cron line (hPanel counts length after shell escaping, limit 255):
-#   cd;bash .fr&&exit;curl -sfo .fi <raw url of i>&&sha256sum .fi|grep -q <sha256>&&bash .fi
-# ~/.fr is the launcher written below once the system is installed; while it is missing (or boot.sh is gone)
-# the line falls through to this installer, which repairs it.
+# FASEL installer + launcher. hPanel cron does not accept special characters (; & | > $ quotes are escaped),
+# so the owner adds two plain cron commands (no special characters):
+#   5 * * * *     /usr/bin/curl -sfo /home/u864882967/.fi https://raw.githubusercontent.com/<owner>/fasel-tv-guide/<COMMIT>/i
+#   */10 * * * *  /bin/bash /home/u864882967/.fi
+# Integrity: the URL is pinned to an immutable git commit, so the file cannot change without changing the line.
+# A partially downloaded file never runs: everything is inside main(), called on the very last line.
+#   no keys yet          -> (re)creates the one-time setup page https://fasel23.com/fasel-setup/ (removes itself after use)
+#   keys, boot.sh exists -> runs the system (no network needed)
+#   keys, no boot.sh     -> removes the setup page, downloads boot.sh with the read-only code key, starts the system
 set -uo pipefail
 umask 077
+main() {
 H="${HOME:-/home/u864882967}"; [ -d "$H/domains" ] || H=/home/u864882967
 WEB="$H/domains/fasel23.com/public_html"
 F="$H/.fasel"; ENVF="$F/env"; LOG="$H/fasel-runner/logs/install.log"
 SRC="https://raw.githubusercontent.com/fasill232323-cloud/fasel-tv-guide/main/installer"
 mkdir -p "$F" "$H/fasel-runner/logs" "$H/fasel-app"; chmod 700 "$F"
 log() { printf '%s %s\n' "$(date -u +%FT%TZ)" "$*" >> "$LOG"; }
-rm -f "$H/.fi"   # the verified copy of this installer; bash keeps reading it after unlink
 
 if [ -f "$ENVF" ] && grep -q '^FASEL_CODE_TOKEN=.' "$ENVF"; then
   chmod 600 "$ENVF"
   rm -rf "$WEB/fasel-setup"
+  [ -s "$H/fasel-app/boot.sh" ] && exec /bin/bash "$H/fasel-app/boot.sh" tick
   set -a; . "$ENVF"; set +a
   tmp=$(mktemp)
   if curl -sfL -m 60 -H "Authorization: Bearer $FASEL_CODE_TOKEN" -H "Accept: application/vnd.github.raw" \
        "https://api.github.com/repos/fasill232323-cloud/fasel-ai-newsroom/contents/ops/hostinger/boot.sh?ref=main" -o "$tmp" \
      && head -1 "$tmp" | grep -q '^#!/usr/bin/env bash'; then
     mv "$tmp" "$H/fasel-app/boot.sh"; chmod 700 "$H/fasel-app/boot.sh"
-    # launcher used by the cron line from now on: runs the system, exits 1 only if boot.sh is missing
-    printf '%s\n' '#!/bin/bash' '# FASEL cron launcher (written by the installer)' \
-      'B="${HOME:-/home/u864882967}/fasel-app/boot.sh"' '[ -s "$B" ] || exit 1' '/bin/bash "$B" tick' 'exit 0' > "$H/.fr.tmp"
-    chmod 700 "$H/.fr.tmp"; mv "$H/.fr.tmp" "$H/.fr"
     log "keys found: boot.sh installed, starting the system"
     exec /bin/bash "$H/fasel-app/boot.sh" tick
   fi
@@ -55,3 +53,5 @@ if [ ! -f "$D/index.php" ] || [ $(( $(date +%s) - $(cat "$D/.created" 2>/dev/nul
   chmod 644 "$D/index.php" "$D/.htaccess"; chmod 600 "$D/.created"
   log "setup page ready at https://fasel23.com/fasel-setup/"
 fi
+}
+main "$@"; exit
