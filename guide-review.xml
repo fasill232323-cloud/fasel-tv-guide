@@ -15993,20 +15993,6 @@
   <programme start="20270103043000 +0000" stop="20270103050000 +0000" channel="BabyFirst.us@US">
     <title lang="es">Programas nocturnos para el bebé</title>
   </programme>
-  <programme start="20261231191000 +0000" stop="20261231191600 +0000" channel="BabyTV.uk@UK">
-    <title lang="tr">Mike'ın Bisikleti</title>
-    <desc lang="tr">Mike'ın bisiklet dükkânı, herkesin çözmesi gereken bir sorunu olduğunda gittiği bir yerdir. İster büyük olsun ister küçük, Mike herkesin yüzünü güldüren eşsiz, acayip ve eğlenceli icatlarıyla arkadaşlarına yardım etmek için her zaman oradadır. Dizi, 'ilk başta başaramazsan, tekrar tekrar dene' (defalarca) ifadesine yeni bir bakış açısı getiriyor.</desc>
-    <category lang="tr">Çocuk</category>
-    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261225/68/220559282949e87f1bca.jpg" />
-    <image>https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261225/29/220559282948e87f1bca.jpg</image>
-  </programme>
-  <programme start="20261231191600 +0000" stop="20261231192100 +0000" channel="BabyTV.uk@UK">
-    <title lang="tr">Mike'ın Bisikleti</title>
-    <desc lang="tr">Mike'ın bisiklet dükkânı, herkesin çözmesi gereken bir sorunu olduğunda gittiği bir yerdir. İster büyük olsun ister küçük, Mike herkesin yüzünü güldüren eşsiz, acayip ve eğlenceli icatlarıyla arkadaşlarına yardım etmek için her zaman oradadır. Dizi, 'ilk başta başaramazsan, tekrar tekrar dene' (defalarca) ifadesine yeni bir bakış açısı getiriyor.</desc>
-    <category lang="tr">Çocuk</category>
-    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261225/28/220559283957e87f1bca.jpg" />
-    <image>https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261225/42/220559283956e87f1bca.jpg</image>
-  </programme>
   <programme start="20261231192100 +0000" stop="20261231192700 +0000" channel="BabyTV.uk@UK">
     <title lang="tr">Mike'ın Bisikleti</title>
     <desc lang="tr">Mike'ın bisiklet dükkânı, herkesin çözmesi gereken bir sorunu olduğunda gittiği bir yerdir. İster büyük olsun ister küçük, Mike herkesin yüzünü güldüren eşsiz, acayip ve eğlenceli icatlarıyla arkadaşlarına yardım etmek için her zaman oradadır. Dizi, 'ilk başta başaramazsan, tekrar tekrar dene' (defalarca) ifadesine yeni bir bakış açısı getiriyor.</desc>
@@ -23180,10 +23166,6 @@
     <category lang="ar">ترفيه</category>
     <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-PR271563641/6bd7180e640ef59e87ea9efaec38af0e.jpg</image>
   </programme>
-  <programme start="20261231191000 +0000" stop="20261231191700 +0000" channel="Baraem.qa@SD">
-    <title lang="en">Mini Pet Pals Start School S1 | E6</title>
-    <category lang="en">Entertainment</category>
-  </programme>
   <programme start="20261231191700 +0000" stop="20261231192300 +0000" channel="Baraem.qa@SD">
     <title lang="en">Mini Pet Pals Start School S1 | E7</title>
     <category lang="en">Entertainment</category>
@@ -23691,10 +23673,6 @@
   <programme start="20270101194900 +0000" stop="20270101200000 +0000" channel="Baraem.qa@SD">
     <title lang="en">Am Mosleh S2 EP 2 - Pinocchio</title>
     <category lang="en">Entertainment</category>
-  </programme>
-  <programme start="20261231191000 +0000" stop="20261231191500 +0000" channel="BeJunior.qa@SD">
-    <title lang="en">Bluey - Taxi</title>
-    <category lang="en">Kids</category>
   </programme>
   <programme start="20261231191500 +0000" stop="20261231192500 +0000" channel="BeJunior.qa@SD">
     <title lang="en">Bluey - See Saw</title>
@@ -25345,13 +25323,6 @@
   </programme>
   <programme start="20270102013000 +0000" stop="20270102020000 +0000" channel="CBC.eg@SD">
     <title lang="ru">Это Азербайджан!</title>
-  </programme>
-  <programme start="20261231190000 +0000" stop="20261231191500 +0000" channel="CBeebiesMiddleEast.uk@SD">
-    <title lang="en">Grace's Amazing Machines</title>
-    <desc lang="en">Motorbike rider Grace shows off three machines that are all designed to race. Grace drives a rally car in the forest.</desc>
-    <episode-num system="xmltv_ns">0.5.0/1</episode-num>
-    <episode-num system="onscreen">S01E06</episode-num>
-    <image>https://androme.melitacable.com/media/images/epg/5d/78/853db2c70d757d27b41ceb4961850973?form=epg-card-6</image>
   </programme>
   <programme start="20261231191500 +0000" stop="20261231192500 +0000" channel="CBeebiesMiddleEast.uk@SD">
     <title lang="en">JoJo &amp; Gran Gran</title>
@@ -28008,10 +27979,6 @@
     <episode-num system="onscreen">S01E50</episode-num>
     <image>https://androme.melitacable.com/media/images/epg/7e/54/472a5e16fd166aaf56db4748831737c2?form=epg-card-6</image>
   </programme>
-  <programme start="20261231190000 +0000" stop="20261231191500 +0000" channel="CNNArabic.ae@SD">
-    <title lang="ar">الأخبار</title>
-    <category lang="ar">أخبار</category>
-  </programme>
   <programme start="20261231191500 +0000" stop="20261231193000 +0000" channel="CNNArabic.ae@SD">
     <title lang="ar">مجلة المراسل</title>
     <category lang="ar">ترفيه</category>
@@ -28688,15 +28655,6 @@
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/4/4/15195448.jpg" />
     <image>http://static-cdn.tv.sfr.net/data/img/pl/8/4/4/15195448.jpg</image>
   </programme>
-  <programme start="20261231175000 +0000" stop="20261231191500 +0000" channel="CartoonNetworkArabic.ae@SD">
-    <title lang="ar">أدفنتشر تايم</title>
-    <sub-title lang="ar">أدفنتشر تايم</sub-title>
-    <desc lang="ar">حان وقت المغامرة! هيا اصطحبوا أصدقاءكم، سنذهب إلى بلاد بعيدة جدًا. مع جيك الكلب وفين الإنسان، لن تنتهي المتعة أبدًا.</desc>
-    <category lang="ar">عائلي</category>
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-SN660439510/57f982ccd6b429b544141632da7c5069.jpg</image>
-  </programme>
   <programme start="20261231191500 +0000" stop="20261231200000 +0000" channel="CartoonNetworkArabic.ae@SD">
     <title lang="ar">تيني تيونز لونيفيرسيتي</title>
     <sub-title lang="ar">تيني تيونز لونيفيرسيتي</sub-title>
@@ -29149,16 +29107,6 @@
     <episode-num system="xmltv_ns">2.11.0/1</episode-num>
     <episode-num system="onscreen">S03E12</episode-num>
     <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-SN20207/efbeb238aa00f087f71247decdaff205.jpg</image>
-  </programme>
-  <programme start="20261231190000 +0000" stop="20261231191500 +0000" channel="CartoonNetworkMENA.uk@SD">
-    <title lang="ar">وقت المغامرة</title>
-    <sub-title lang="ar">بيلي أوف ذا بيست</sub-title>
-    <desc lang="ar">من أجل علاج ألم المعدة لدى العملاق، يجب على فين وجايك أن يوقفا حفلة تحدث داخل بطنه.</desc>
-    <date>20090101</date>
-    <category lang="ar">عائلي</category>
-    <episode-num system="xmltv_ns">1.12.0/1</episode-num>
-    <episode-num system="onscreen">S02E13</episode-num>
-    <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-PR693489/d902f797ab53897d3303056c8d1bfcea.jpg</image>
   </programme>
   <programme start="20261231191500 +0000" stop="20261231192500 +0000" channel="CartoonNetworkMENA.uk@SD">
     <title lang="ar">وقت المغامرة</title>
@@ -30601,11 +30549,6 @@
     <episode-num system="onscreen">S05E12</episode-num>
     <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-PR167462604/dd5b723d734aa0be70a45c3d71b5b2b7.jpg</image>
   </programme>
-  <programme start="20261231185000 +0000" stop="20261231191500 +0000" channel="CartoonitoMENA.uk@SD">
-    <title lang="de">Weasy Family</title>
-    <date>20250101</date>
-    <category lang="de">seriál</category>
-  </programme>
   <programme start="20261231191500 +0000" stop="20261231194500 +0000" channel="CartoonitoMENA.uk@SD">
     <title lang="de">Mr. Bean (10)</title>
     <date>19900101</date>
@@ -31368,12 +31311,6 @@
   </programme>
   <programme start="20270102234000 +0000" stop="20270103043000 +0000" channel="CartoonitoMENA.uk@SD">
     <title lang="de">Teleshoppingsendung</title>
-  </programme>
-  <programme start="20261231190000 +0000" stop="20261231191500 +0000" channel="ChadaTV.ma@SD">
-    <title lang="fr">Capsule mode</title>
-    <category lang="fr">Divertissement</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/4/1/15183149.jpg" />
-    <image>http://static-cdn.tv.sfr.net/data/img/pl/9/4/1/15183149.jpg</image>
   </programme>
   <programme start="20261231191500 +0000" stop="20261231193000 +0000" channel="ChadaTV.ma@SD">
     <title lang="fr">H'tari</title>
@@ -32191,9 +32128,6 @@
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/9/8/15177892.jpg" />
     <image>http://static-cdn.tv.sfr.net/data/img/pl/2/9/8/15177892.jpg</image>
   </programme>
-  <programme start="20261231190200 +0000" stop="20261231191500 +0000" channel="DW.de@Deutsch">
-    <title lang="bg">DW News Focus</title>
-  </programme>
   <programme start="20261231191500 +0000" stop="20261231193000 +0000" channel="DW.de@Deutsch">
     <title lang="bg">DW Classical Music</title>
   </programme>
@@ -32955,12 +32889,6 @@
   </programme>
   <programme start="20270104044500 +0000" stop="20270104051500 +0000" channel="DW.de@Deutsch">
     <title lang="bg">Reporter: On Location</title>
-  </programme>
-  <programme start="20261231190200 +0000" stop="20261231191500 +0000" channel="DW.de@English">
-    <title lang="en">DW News Focus</title>
-    <desc lang="en">news</desc>
-    <date>20260101</date>
-    <category lang="en">Novinky</category>
   </programme>
   <programme start="20261231191500 +0000" stop="20261231193000 +0000" channel="DW.de@English">
     <title lang="en">DW Classical Music</title>
@@ -33924,13 +33852,6 @@
     <desc lang="en">news</desc>
     <date>20270101</date>
     <category lang="en">Novinky</category>
-  </programme>
-  <programme start="20261231190200 +0000" stop="20261231191500 +0000" channel="DW.de@Espanol">
-    <title lang="es">DW News Focus</title>
-    <desc lang="es">In-depth reports and expert commentary examine political, economic and social developments in Germany and around the world, covering major global issues alongside offbeat stories.</desc>
-    <category lang="es">Programa</category>
-    <category lang="es">Informativo</category>
-    <icon src="https://pc.orangetv.orange.es/pc/api/rtv/v1/images/epg/COVER/COVER_5098543.jpg" />
   </programme>
   <programme start="20261231191500 +0000" stop="20261231193000 +0000" channel="DW.de@Espanol">
     <title lang="es">DW Classical Music</title>
@@ -40637,13 +40558,6 @@
     <title lang="ar">سبايدر مان: يوم جديد تمامًا</title>
     <category lang="ar">أفلام</category>
   </programme>
-  <programme start="20261231190000 +0000" stop="20261231191500 +0000" channel="France24.fr@Arabic">
-    <title lang="ar">الأخبار</title><title lang="tr">News</title>
-    <desc lang="tr">Every hour on the hour, 24 hours a day, a 15-minute news program live from the newsroom.</desc>
-    <category lang="tr">Haber</category>
-    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261224/32/000604961485e87f1bca.jpg" />
-    <image>https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261224/74/000604961484e87f1bca.jpg</image>
-  </programme>
   <programme start="20261231191500 +0000" stop="20261231193000 +0000" channel="France24.fr@Arabic">
     <title lang="tr">Mag correspondants</title>
     <category lang="tr">Magazin</category>
@@ -45884,11 +45798,6 @@
     <url>https://guidatv.sky.it/programmi-tv/societa/reporters-plus/96a32a20-d8b7-46d5-8263-f47d49ac0e40</url>
     <image>https://guidatv.sky.it/uuid/News_Cover_HavWCIHQw.png</image>
   </programme>
-  <programme start="20261231190000 +0000" stop="20261231191500 +0000" channel="France24.fr@Spanish">
-    <title lang="es">Noticias</title>
-    <category lang="es">Noticiero</category>
-    <image>https://www.reportv.com.ar/buscador/img/Programas/4787687.jpg</image>
-  </programme>
   <programme start="20261231191500 +0000" stop="20261231193000 +0000" channel="France24.fr@Spanish">
     <title lang="es">As es Asia</title>
     <category lang="es">Magazine</category>
@@ -48932,22 +48841,6 @@
     <category lang="fr">Magazine d'information</category>
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/6/1/15193164.jpg" />
     <image>http://static-cdn.tv.sfr.net/data/img/pl/4/6/1/15193164.jpg</image>
-  </programme>
-  <programme start="20261231190600 +0000" stop="20261231191000 +0000" channel="JeemTV.qa@SD">
-    <title lang="en">Zeina's Detective Agency - The Broom with a Voom</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20261231191000 +0000" stop="20261231191300 +0000" channel="JeemTV.qa@SD">
-    <title lang="en">Mike's Bikes - Johnny and the Bike Seat</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20261231191300 +0000" stop="20261231191600 +0000" channel="JeemTV.qa@SD">
-    <title lang="en">Songs and Rhymes - Ten Green Bottles</title>
-    <category lang="en">Kids</category>
-  </programme>
-  <programme start="20261231191600 +0000" stop="20261231192100 +0000" channel="JeemTV.qa@SD">
-    <title lang="en">Mike's Bikes - Petite and the Wheel</title>
-    <category lang="en">Kids</category>
   </programme>
   <programme start="20261231192100 +0000" stop="20261231192200 +0000" channel="JeemTV.qa@SD">
     <title lang="en">Mike's Bikes - Hal the Astronaut</title>
@@ -56679,15 +56572,6 @@
     <episode-num system="xmltv_ns">0.2.0/1</episode-num>
     <episode-num system="onscreen">S01E03</episode-num>
   </programme>
-  <programme start="20261231183000 +0000" stop="20261231191800 +0000" channel="MBCMasr2.eg@SD">
-    <title lang="ar">الثمن موسم 1 حلقة 73</title>
-    <desc lang="ar">يقوم زين وميا بتأجيل زواجهما. أما تيما، فيجمعها حديث صريح بكرم الذي تتدهور صحته أكثر بعد.</desc>
-    <category lang="ar">رومانسي</category>
-    <category lang="ar">دراما</category>
-    <episode-num system="xmltv_ns">0.72.0/1</episode-num>
-    <episode-num system="onscreen">S01E73</episode-num>
-    <image>https://shahid.mbc.net/mediaObject/Curation_2023/Redesign/NOV/Ar_Al_thaman_thump_AR/original/Ar_Al_thaman_thump_AR.jpg</image>
-  </programme>
   <programme start="20261231191800 +0000" stop="20261231200000 +0000" channel="MBCMasr2.eg@SD">
     <title lang="ar">جدول البرامج غير متاح</title>
   </programme>
@@ -58390,14 +58274,6 @@
     <category lang="ar">أكشن</category>
     <category lang="ar">أجنبي</category>
     <image>https://shahid.mbc.net/mediaObject/2020/MO_2/25_april/CONAN_Thumbnail/original/CONAN_Thumbnail.jpg</image>
-  </programme>
-  <programme start="20261231183000 +0000" stop="20261231191500 +0000" channel="MBCPlusDrama.sa@SD">
-    <title lang="ar">بارينيتي</title>
-    <desc lang="ar">قصة معقدة تأسر القلوب تدور حول صديقين مقربين تتشابك حياتهما بطريقة غير متوقعة.</desc>
-    <category lang="ar">دراما</category>
-    <category lang="ar">رومانسي</category>
-    <episode-num system="xmltv_ns">0.473.0/1</episode-num>
-    <episode-num system="onscreen">S01E474</episode-num>
   </programme>
   <programme start="20261231191500 +0000" stop="20261231202200 +0000" channel="MBCPlusDrama.sa@SD">
     <title lang="ar">شجر الحور</title>
@@ -60372,10 +60248,6 @@
     <title lang="ar">كوينز (موسم 1، حلقة6)</title>
     <category lang="ar">برامج واقعية</category>
   </programme>
-  <programme start="20261231180000 +0000" stop="20261231192000 +0000" channel="MTV90s.uk@SD">
-    <title lang="ar">ذا لاست آيس</title>
-    <category lang="ar">برامج واقعية</category>
-  </programme>
   <programme start="20270101003000 +0000" stop="20270101011500 +0000" channel="MTV90s.uk@SD">
     <title lang="ar">برايمال سيرفايفر (موسم 2، حلقة3)</title>
     <category lang="ar">برامج واقعية</category>
@@ -62243,28 +62115,6 @@
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/6/2/15178260.jpg" />
     <image>http://static-cdn.tv.sfr.net/data/img/pl/0/6/2/15178260.jpg</image>
   </programme>
-  <programme start="20261231191000 +0000" stop="20261231191500 +0000" channel="NickJrArabia.ae@SD">
-    <title lang="ar">بيبا بيغ</title>
-    <sub-title lang="ar">فاني ميوزك</sub-title>
-    <desc lang="ar">بابا بيغ لديه جهاز مزج جديد. بيبا وجورج وماما بيغ يستمتعون باكتشاف وتجربة أصوات مختلفة من حول المنزل!</desc>
-    <date>20190101</date>
-    <category lang="ar">رسوم متحركة</category>
-    <category lang="ar">مغامرات</category>
-    <episode-num system="xmltv_ns">7.8.0/1</episode-num>
-    <episode-num system="onscreen">S08E09</episode-num>
-    <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-PR694259/53fc0a49c48108dd37286dbf603266bd.jpg</image>
-  </programme>
-  <programme start="20261231191500 +0000" stop="20261231192000 +0000" channel="NickJrArabia.ae@SD">
-    <title lang="ar">بيبا بيغ</title>
-    <sub-title lang="ar">باتركبس، ديزيس و دانديليونز</sub-title>
-    <desc lang="ar">كوزين كلوي، بيبا وجورج يجمعون الزهور، يصنعون سلاسل من الزهور ويحولو جورج إلى أسد مخيف.</desc>
-    <date>20190101</date>
-    <category lang="ar">رسوم متحركة</category>
-    <category lang="ar">مغامرات</category>
-    <episode-num system="xmltv_ns">7.9.0/1</episode-num>
-    <episode-num system="onscreen">S08E10</episode-num>
-    <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-PR694259/53fc0a49c48108dd37286dbf603266bd.jpg</image>
-  </programme>
   <programme start="20261231192000 +0000" stop="20261231192500 +0000" channel="NickJrArabia.ae@SD">
     <title lang="ar">بيبا بيغ</title>
     <sub-title lang="ar">ذا ماربل رن</sub-title>
@@ -63273,17 +63123,6 @@
     <episode-num system="xmltv_ns">1.16.0/1</episode-num>
     <episode-num system="onscreen">S02E17</episode-num>
     <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-SN20148/7f154b25ce2a95152b6427f3d106c947.jpg</image>
-  </programme>
-  <programme start="20261231185000 +0000" stop="20261231191500 +0000" channel="NickelodeonArabia.ae@SD">
-    <title lang="ar">دنجر فورس</title>
-    <sub-title lang="ar">ذا غيرل هو كرايد دينجر</sub-title>
-    <desc lang="ar">يخطط فولت و شاوتأوت لإيقاف معجبيهم المتمرسين من إجراء مكالمات طوارئ كاذبة.</desc>
-    <date>20200101</date>
-    <category lang="ar">لايف أكشن</category>
-    <category lang="ar">مغامرات</category>
-    <episode-num system="xmltv_ns">1.8.0/1</episode-num>
-    <episode-num system="onscreen">S02E09</episode-num>
-    <image>https://osn-artwork.anghcdn.co/program_landscape_tt_LIN-PR1604001688/de6b455bed128249e90c429af4e3046d.jpg</image>
   </programme>
   <programme start="20261231191500 +0000" stop="20261231193500 +0000" channel="NickelodeonArabia.ae@SD">
     <title lang="ar">دنجر فورس</title>
@@ -73329,21 +73168,6 @@
     <title lang="ar">Suzy's Zoo</title>
     <image>https://img.roya.tv/imagechanger/Size03Q40R169/storage/app/public/images/channels/hXQhKXpnJRW2O6V.png</image>
   </programme>
-  <programme start="20261231191203 +0000" stop="20261231191436 +0000" channel="RoyaKitchen.jo@SD">
-    <title lang="ar">مطبخ رؤيا - المطبخ الأمريكي</title>
-    <desc lang="ar">مجموعة من وصفات المطبخ الامريكي.</desc>
-    <image>https://img.roya.tv/imagechanger/Size03Q40R169/storage/app/public/images/programs/174/kszuObf84rhS3v5.jpg</image>
-  </programme>
-  <programme start="20261231191436 +0000" stop="20261231191644 +0000" channel="RoyaKitchen.jo@SD">
-    <title lang="ar">مطبخ رؤيا - مطبخ بلاد الشام</title>
-    <desc lang="ar">وصفات متنوعة لاطباق بلاد الشام ضمن مطبخ رؤيا.</desc>
-    <image>https://img.roya.tv/imagechanger/Size03Q40R169/storage/app/public/images/programs/185/mCOegSlUjtHgZ0c.jpg</image>
-  </programme>
-  <programme start="20261231191644 +0000" stop="20261231191947 +0000" channel="RoyaKitchen.jo@SD">
-    <title lang="ar">مطبخ رؤيا - مطبخ بلاد الشام</title>
-    <desc lang="ar">وصفات متنوعة لاطباق بلاد الشام ضمن مطبخ رؤيا.</desc>
-    <image>https://img.roya.tv/imagechanger/Size03Q40R169/storage/app/public/images/programs/185/mCOegSlUjtHgZ0c.jpg</image>
-  </programme>
   <programme start="20261231191947 +0000" stop="20261231192300 +0000" channel="RoyaKitchen.jo@SD">
     <title lang="ar">مطبخ رؤيا - مطبخ بلاد الشام</title>
     <desc lang="ar">وصفات متنوعة لاطباق بلاد الشام ضمن مطبخ رؤيا.</desc>
@@ -78942,10 +78766,6 @@
   <programme start="20270102180000 +0000" stop="20270102193000 +0000" channel="StarMoviesMiddleEast.ae@SD">
     <title lang="ar">تيكن</title>
     <category lang="ar">أفلام</category>
-  </programme>
-  <programme start="20261231191000 +0000" stop="20261231192100 +0000" channel="StarWorldMiddleEast.ae@SD">
-    <title lang="ar">Story Zoo Adventures - In Space S1 | E10</title>
-    <category lang="ar">ترفيه</category>
   </programme>
   <programme start="20261231192100 +0000" stop="20261231193600 +0000" channel="StarWorldMiddleEast.ae@SD">
     <title lang="ar">The Flute</title>
@@ -86185,10 +86005,6 @@
   <programme start="20270102151000 +0000" stop="20270102170000 +0000" channel="beINSports1.qa@Indonesia">
     <title lang="id">LaLiga 2026/27</title>
   </programme>
-  <programme start="20261231173000 +0000" stop="20261231191500 +0000" channel="beINSports1.qa@MENA">
-    <title lang="en">Review FIFA World Cup 2026</title>
-    <desc lang="en">All the best moments if the FIFA World Cup 2026</desc>
-  </programme>
   <programme start="20261231191500 +0000" stop="20261231194500 +0000" channel="beINSports1.qa@MENA">
     <title lang="en">Ligue 1 Show - 2026/2027</title>
     <desc lang="en">All of the greatest moments from a weekend full of action in Ligue 1, with reviews of table and results. Also discusses players of the week, best play, best save, worst blooper, who is in the hot seat, and who was the revelation of the round.</desc>
@@ -90192,10 +90008,6 @@
   </programme>
   <programme start="20270103080000 +0000" stop="20270103120000 +0000" channel="beINSportsMax9.qa@France">
     <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
-  </programme>
-  <programme start="20261231190000 +0000" stop="20261231191500 +0000" channel="beINSportsNews.qa@SD">
-    <title lang="en">Al Jawla</title>
-    <desc lang="en">Al Jawla covers the latest news and stories from sporting events across the planet. Including latest results and latest scores from the most recent games taking place. This daily look at the latest stories provides a fast paced update to sporting events.</desc>
   </programme>
   <programme start="20261231191500 +0000" stop="20261231193000 +0000" channel="beINSportsNews.qa@SD">
     <title lang="en">The summary 1 - 31/12/26</title>
