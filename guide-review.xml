@@ -51816,10 +51816,6 @@
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/6/1/15193164.jpg" />
     <image>http://static-cdn.tv.sfr.net/data/img/pl/4/6/1/15193164.jpg</image>
   </programme>
-  <programme start="20270101173100 +0000" stop="20270101173800 +0000" channel="JeemTV.qa@SD">
-    <title lang="en">Hippa Hippa Hey - Birthday Cake</title>
-    <category lang="en">Kids</category>
-  </programme>
   <programme start="20270101173800 +0000" stop="20270101174600 +0000" channel="JeemTV.qa@SD">
     <title lang="en">Hippa Hippa Hey - Hippa’s Picnic</title>
     <category lang="en">Kids</category>
@@ -57415,15 +57411,6 @@
     <episode-num system="onscreen">S01E11</episode-num>
     <image>https://shahid.mbc.net/mediaObject/2024/Amjad/May/Thump_Fantasy_patrol_The_Chronicles/original/Thump_Fantasy_patrol_The_Chronicles.jpg</image>
   </programme>
-  <programme start="20270101164500 +0000" stop="20270101173700 +0000" channel="MBC5.ae@SD">
-    <title lang="ar">فريد موسم 2 حلقة 240</title>
-    <desc lang="ar">لتلقين حفيده الطائش والمتهور درسا، يقرر كبير العائلة الغني هاليس آغا أن يزوجه بابنة عائلة من مسقط رأسه.</desc>
-    <category lang="ar">دراما</category>
-    <category lang="ar">رومانسي</category>
-    <episode-num system="xmltv_ns">1.239.0/1</episode-num>
-    <episode-num system="onscreen">S02E240</episode-num>
-    <image>https://shahid.mbc.net/mediaObject/2022/Amr/Thumps/AMRJUL/ThumpAR_FareedS2/original/ThumpAR_FareedS2.jpg</image>
-  </programme>
   <programme start="20270101163000 +0000" stop="20270101190000 +0000" channel="MBCBollywood.ae@SD">
     <title lang="ar">جولمال ريترنز</title>
     <desc lang="ar">تصاب إكتا بهوس المسلسلات التلفزيونية التي تشاهدها، وهو الأمر الذي يدفعها إلى الشك بوجود علاقة غرامية بين زوجها وبين امرأة مجهولة، حيث أنها لا تقتنع بتبريراته وتقرر التقصي للتأكد بنفسها من شكوكها التي تؤرقها، والتي تؤدي إلى وقوع سلسلة أحداث مضحكة.</desc>
@@ -59439,16 +59426,6 @@
     <episode-num system="onscreen">S01E59</episode-num>
     <image>https://shahid.mbc.net/mediaObject/2021/Amr/Ramadan-Program/untitled/Jun2022/Thump_Saherat_Al_Janoub/original/Thump_Saherat_Al_Janoub.jpg</image>
   </programme>
-  <programme start="20270101170000 +0000" stop="20270101173700 +0000" channel="MBCMasrDrama.sa@SD">
-    <title lang="ar">الحلال الموسم 1 الحلقة 4</title>
-    <desc lang="ar">يحاول حسن التودد إلى دهبية ولكن حظه لن يكون أفضل من حظ أنس ورأفت، فيما يحاول طارق الحصول على وظيفة ويرفض العمل مع والده. أما عز، فيتقصى سراً حول جريمة القتل.</desc>
-    <category lang="ar">دراما</category>
-    <category lang="ar">إجتماعي</category>
-    <category lang="ar">كوميدي</category>
-    <episode-num system="xmltv_ns">0.3.0/1</episode-num>
-    <episode-num system="onscreen">S01E04</episode-num>
-    <image>https://shahid.mbc.net/mediaObject/2021/MARCH/amr/alhalal_thump_ar/original/alhalal_thump_ar.jpg</image>
-  </programme>
   <programme start="20270101173700 +0000" stop="20270101180000 +0000" channel="MBCMasrDrama.sa@SD">
     <title lang="ar">جدول البرامج غير متاح</title>
   </programme>
@@ -60475,16 +60452,6 @@
     <desc lang="ar">يسلط الفيلم الضوء على كل من "كي جي" و "جيه بي" اللذين يكونان فرقة روك موسيقية، والرحلة التي أوصلتهما إلى الشهرة، ليصبحا أعظم فرقة روك آند رول في العالم.</desc>
     <category lang="ar">كوميدي</category>
     <category lang="ar">عمل غنائي</category>
-  </programme>
-  <programme start="20270101170000 +0000" stop="20270101173800 +0000" channel="MBCPlusDrama.sa@SD">
-    <title lang="ar">لعبة حب موسم 1 حلقة 53</title>
-    <desc lang="ar">مثقلا بالذنب، يميل رامي إلى فض شراكته مع مالك، الذي يتبين أن لديه خططا أخرى بشأنهما.</desc>
-    <category lang="ar">كوميدي</category>
-    <category lang="ar">رومانسي</category>
-    <category lang="ar">دراما</category>
-    <episode-num system="xmltv_ns">0.52.0/1</episode-num>
-    <episode-num system="onscreen">S01E53</episode-num>
-    <image>https://shahid.mbc.net/mediaObject/2024/Hanin/Aug/thump_Loabet_Hob_ar/original/thump_Loabet_Hob_ar.jpg</image>
   </programme>
   <programme start="20270101173800 +0000" stop="20270101181900 +0000" channel="MBCPlusDrama.sa@SD">
     <title lang="ar">لعبة حب موسم 1 حلقة 54</title>
@@ -80161,11 +80128,6 @@
   <programme start="20270103204314 +0000" stop="20270103210000 +0000" channel="RoyaKids.jo@SD">
     <title lang="ar">Babies and the Bear S3</title>
     <image>https://img.roya.tv/imagechanger/Size03Q40R169/storage/app/public/images/channels/hXQhKXpnJRW2O6V.png</image>
-  </programme>
-  <programme start="20270101173206 +0000" stop="20270101173642 +0000" channel="RoyaKitchen.jo@SD">
-    <title lang="ar">مطبخ رؤيا - المطبخ الأوروبي</title>
-    <desc lang="ar">أكبر تشكيلة من وصفات الطبخ والأكلات الجديدة من المطبخ الأوروبى ضمن مطبخ رؤيا.</desc>
-    <image>https://img.roya.tv/imagechanger/Size03Q40R169/storage/app/public/images/programs/180/4HTNtPcCvdpy5w0.jpg</image>
   </programme>
   <programme start="20270101173642 +0000" stop="20270101174028 +0000" channel="RoyaKitchen.jo@SD">
     <title lang="ar">مطبخ رؤيا - المطبخ الأمريكي</title>
